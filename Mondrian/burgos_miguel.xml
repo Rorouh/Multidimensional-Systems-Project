@@ -1,0 +1,44 @@
+<Schema name="Burgos">
+  <Cube name="Padron" visible="true" description="Burgos" cache="true" enabled="true">
+    <Table name="fact_padron" schema="public" alias="">
+    </Table>
+    <Dimension type="StandardDimension" visible="true" foreignKey="cuando_miguel_key" name="Cuando" description="Burgos">
+      <Hierarchy name="Jerarquia Decenio" visible="true" hasAll="true" allMemberName="Todo Cuando" allLevelName="Todo Cuando" primaryKey="cuando_miguel_key" description="Burgos">
+        <Table name="cuando_ft_burgos" schema="public">
+        </Table>
+        <Level name="Decenio" visible="true" column="decenio" type="String" uniqueMembers="true">
+        </Level>
+        <Level name="Periodo" visible="true" column="periodo" type="String" uniqueMembers="true">
+        </Level>
+      </Hierarchy>
+    </Dimension>
+    <Dimension type="StandardDimension" visible="true" foreignKey="donde_miguel_key" name="Donde">
+      <Hierarchy name="Geografia" visible="true" hasAll="true" allMemberName="Todo Donde" allLevelName="Todo Donde" primaryKey="donde_miguel_key" description="Burgos">
+        <Table name="donde_ft_burgos" schema="public" alias="">
+        </Table>
+        <Level name="Provincia" visible="true" column="provincia" type="String" uniqueMembers="true">
+          <Property name="Comunidad Autonoma" column="comunidad_autonoma" type="String">
+          </Property>
+        </Level>
+        <Level name="Comarca" visible="true" column="comarca" type="String" uniqueMembers="true" description="Comarca Burgos">
+        </Level>
+        <Level name="Municipio" visible="true" column="municipio" type="String" uniqueMembers="true" description="Municipio Burgos">
+          <Property name="Codigo" column="cod_municipio" type="String" description="Codigo Municipio Burgos">
+          </Property>
+        </Level>
+      </Hierarchy>
+    </Dimension>
+    <Measure name="Mujeres" column="mujeres" datatype="Integer" aggregator="sum" description="Medida de mujeres" visible="true">
+    </Measure>
+    <Measure name="Hombres" column="hombres" datatype="Integer" aggregator="sum" visible="true">
+    </Measure>
+    <Measure name="Superficie Ha" column="superficie_ha" datatype="Integer" aggregator="sum" visible="true">
+    </Measure>
+    <CalculatedMember name="Habitantes" description="Suma de mujeres y hombres " formula="[Measures].[Mujeres]+[Measures].[Hombres]" dimension="Measures" visible="true">
+    </CalculatedMember>
+    <CalculatedMember name="Densidad Ha" description="Calculo de la densidad Ha" formula="Iif([Measures].[Superficie Ha] = 0, NULL, [Measures].[Habitantes] / [Measures].[Superficie Ha])" dimension="Measures" visible="true">
+    </CalculatedMember>
+    <CalculatedMember name="Densidad Km2" description="Calculo de la densidad Km2" formula="Iif([Measures].[Superficie Ha] = 0, NULL, ([Measures].[Habitantes] / [Measures].[Superficie Ha]) * 100)" dimension="Measures" visible="true">
+    </CalculatedMember>
+  </Cube>
+</Schema>

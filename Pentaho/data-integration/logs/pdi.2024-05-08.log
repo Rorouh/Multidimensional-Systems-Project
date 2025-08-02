@@ -1,0 +1,6 @@
+2024-05-08 14:19:20.570 WARN  <Thread-13> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_ft_burgos.kjb]  Start of job execution
+2024-05-08 14:19:20.608 INFO  <Thread-13> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_ft_burgos.kjb]  Starting entry [Transformation]
+2024-05-08 14:19:20.621 INFO  <Thread-13> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_ft_burgos.kjb]  Using run configuration [Pentaho local]
+2024-05-08 14:19:20.630 INFO  <Thread-13> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_ft_burgos.kjb  C:/Users/super/Desktop/3ºCurso 2023-2024/2ºCuatri/Practicas SMD/Pentaho/practicas/tabla_plana.ktr]  Iniciado despacho de la transformaci�n [tabla_plana]
+2024-05-08 14:19:20.643 INFO  <Thread-13> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_ft_burgos.kjb]  Finished job entry [Transformation] (result=[true])
+2024-05-08 14:19:20.643 WARN  <Thread-13> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_ft_burgos.kjb]  Job execution finished

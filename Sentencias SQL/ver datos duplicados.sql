@@ -1,0 +1,1 @@
+select count(*), periodo, municipio from ft_burgos group by periodo, municipio

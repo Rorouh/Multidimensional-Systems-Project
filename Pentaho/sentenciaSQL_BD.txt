@@ -1,0 +1,66 @@
+CREATE TABLE ft_burgos
+(
+  capital VARCHAR(40)
+, cod_comarca VARCHAR(4)
+, comarca VARCHAR(40)
+, cod_provincia VARCHAR(2)
+, provincia VARCHAR(40)
+, cod_comunidad_autonoma VARCHAR(2)
+, comunidad_autonoma VARCHAR(40)
+, altitud_m BIGINT
+, nivel_altitud VARCHAR(40)
+, superficie_ha NUMERIC(14, 4)
+, cod_municipio VARCHAR(5)
+, periodo VARCHAR(4)
+, mujeres DOUBLE PRECISION
+, hombres DOUBLE PRECISION
+, municipio VARCHAR(40)
+, nivel_habitantes VARCHAR(100)
+)
+;
+
+Alter table ft_burgos alter column nivel_habitantes type character varying(100);
+--------------------------------------------------------------------
+-- CREACION DIMENSION DONDE--
+
+DROP TABLE IF EXISTS donde_ft_burgos;
+CREATE TABLE donde_ft_burgos
+(
+  donde_miguel_key SERIAL PRIMARY KEY
+, cod_municipio VARCHAR(5)
+, capital VARCHAR(40)
+, comarca VARCHAR(40)
+, provincia VARCHAR(40)
+, comunidad_autonoma VARCHAR(40)
+, nivel_altitud VARCHAR(40)
+, nivel_habitantes VARCHAR(40)
+, nivel_superficie VARCHAR(40)
+)
+;
+
+-- SELECCION DIMENSION DONDE---
+SELECT
+ cod_municipio
+, municipio
+, capital
+, comarca
+, provincia
+, comunidad_autonoma
+, nivel_altitud
+, nivel_habitantes
+, nivel_superficie
+FROM ft_burgos
+GROUP BY
+ cod_municipio
+, municipio
+, capital
+, comarca
+, provincia
+, comunidad_autonoma
+, nivel_altitud
+, nivel_habitantes
+, nivel_superficie
+ORDER BY
+ cod_municipio
+
+--------------------------------------------------------------------

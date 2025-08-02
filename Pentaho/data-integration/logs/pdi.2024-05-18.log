@@ -1,0 +1,516 @@
+2024-05-18 13:16:40.702 INFO  <Thread-20> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Iniciado despacho de la transformaci�n [tabla_plana]
+2024-05-18 13:16:41.041 INFO  <init of Table-output.0 (Thread-40)> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Connected to database [burgos-miguel] (commit=1000)
+2024-05-18 13:16:41.099 INFO  <tabla_plana - cod-habitantes> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Header row skipped in file 'C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\datos-comunes\cod-habitantes.csv'
+2024-05-18 13:16:41.099 INFO  <tabla_plana - Burgos> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Header row skipped in file 'C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\2862.csv'
+2024-05-18 13:16:41.100 INFO  <tabla_plana - municipios> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Header row skipped in file 'C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\datos-comunes\municipios.csv'
+2024-05-18 13:16:41.101 INFO  <tabla_plana - cod-habitantes> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=10, O=0, R=0, W=9, U=0, E=0)
+2024-05-18 13:16:41.311 INFO  <tabla_plana - municipios> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=8132, O=0, R=0, W=8131, U=0, E=0)
+2024-05-18 13:16:41.316 INFO  <tabla_plana - cod_municipio> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=8131, W=8131, U=0, E=0)
+2024-05-18 13:16:41.346 INFO  <tabla_plana - Sort rows 4> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=8131, W=8131, U=0, E=0)
+2024-05-18 13:16:41.371 INFO  <tabla_plana - Burgos> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=31249, O=0, R=0, W=31248, U=0, E=0)
+2024-05-18 13:16:41.412 INFO  <tabla_plana - Seleccionar no-agregados> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=31248, W=20832, U=0, E=0)
+2024-05-18 13:16:41.417 INFO  <tabla_plana - Eliminar separador miles> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=20832, W=20832, U=0, E=0)
+2024-05-18 13:16:41.422 INFO  <tabla_plana - Seleccionar no-NULL> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=20832, W=20088, U=0, E=0)
+2024-05-18 13:16:41.514 INFO  <tabla_plana - Sort rows> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=20088, W=20088, U=0, E=0)
+2024-05-18 13:16:41.546 INFO  <tabla_plana - Row denormaliser> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=20088, W=10044, U=0, E=0)
+2024-05-18 13:16:41.631 INFO  <tabla_plana - Calcular habitantes> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=10044, W=10044, U=0, E=0)
+2024-05-18 13:16:41.653 INFO  <tabla_plana - cod_habitantes> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=10044, W=10044, U=0, E=0)
+2024-05-18 13:16:41.658 INFO  <tabla_plana - cod+municipio> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=10044, W=10044, U=0, E=0)
+2024-05-18 13:16:41.672 INFO  <tabla_plana - Sort rows 2> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=10044, W=7, U=0, E=0)
+2024-05-18 13:16:41.980 INFO  <tabla_plana - Merge-join> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=16, W=7, U=0, E=0)
+2024-05-18 13:16:41.983 INFO  <tabla_plana - Sort rows 3 > [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=7, W=7, U=0, E=0)
+2024-05-18 13:16:41.989 ERROR <tabla_plana - Select values> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  No se ha podido encontrar el campo 'municipio' en la fila!
+2024-05-18 13:16:41.989 INFO  <tabla_plana - Select values> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=1, W=0, U=0, E=1)
+2024-05-18 13:16:41.989 WARN  <tabla_plana - Select values> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Transformaci�n detectada 
+2024-05-18 13:16:41.989 WARN  <tabla_plana - Select values> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Transformaci�n est� matando los otros pasos!
+2024-05-18 13:16:41.992 INFO  <tabla_plana - nivel_habitantes> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=2, W=2, U=0, E=0)
+2024-05-18 13:16:42.088 INFO  <tabla_plana - Merge-join 2> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=1226, W=5, U=0, E=0)
+2024-05-18 13:16:42.404 ERROR <tabla_plana - nivel_habitantes> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Errores detectados!
+2024-05-18 13:16:42.405 ERROR <tabla_plana - nivel_habitantes> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Errores detectados!
+2024-05-18 13:16:42.413 ERROR <tabla_plana - nivel_habitantes> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Errores detectados!
+2024-05-18 13:18:20.956 INFO  <Thread-67> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Iniciado despacho de la transformaci�n [tabla_plana]
+2024-05-18 13:18:20.998 INFO  <init of Table-output.0 (Thread-87)> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Connected to database [burgos-miguel] (commit=1000)
+2024-05-18 13:18:21.003 INFO  <tabla_plana - municipios> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Header row skipped in file 'C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\datos-comunes\municipios.csv'
+2024-05-18 13:18:21.003 INFO  <tabla_plana - Burgos> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Header row skipped in file 'C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\2862.csv'
+2024-05-18 13:18:21.003 INFO  <tabla_plana - cod-habitantes> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Header row skipped in file 'C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\datos-comunes\cod-habitantes.csv'
+2024-05-18 13:18:21.004 INFO  <tabla_plana - cod-habitantes> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=10, O=0, R=0, W=9, U=0, E=0)
+2024-05-18 13:18:21.132 INFO  <tabla_plana - municipios> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=8132, O=0, R=0, W=8131, U=0, E=0)
+2024-05-18 13:18:21.136 INFO  <tabla_plana - cod_municipio> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=8131, W=8131, U=0, E=0)
+2024-05-18 13:18:21.148 INFO  <tabla_plana - Burgos> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=31249, O=0, R=0, W=31248, U=0, E=0)
+2024-05-18 13:18:21.148 INFO  <tabla_plana - Sort rows 4> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=8131, W=8131, U=0, E=0)
+2024-05-18 13:18:21.170 INFO  <tabla_plana - Seleccionar no-agregados> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=31248, W=20832, U=0, E=0)
+2024-05-18 13:18:21.175 INFO  <tabla_plana - Eliminar separador miles> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=20832, W=20832, U=0, E=0)
+2024-05-18 13:18:21.180 INFO  <tabla_plana - Seleccionar no-NULL> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=20832, W=20088, U=0, E=0)
+2024-05-18 13:18:21.220 INFO  <tabla_plana - Sort rows> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=20088, W=20088, U=0, E=0)
+2024-05-18 13:18:21.239 INFO  <tabla_plana - Row denormaliser> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=20088, W=10044, U=0, E=0)
+2024-05-18 13:18:21.245 INFO  <tabla_plana - Calcular habitantes> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=10044, W=10044, U=0, E=0)
+2024-05-18 13:18:21.250 INFO  <tabla_plana - cod_habitantes> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=10044, W=10044, U=0, E=0)
+2024-05-18 13:18:21.255 INFO  <tabla_plana - cod+municipio> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=10044, W=10044, U=0, E=0)
+2024-05-18 13:18:21.266 INFO  <tabla_plana - Sort rows 2> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=10044, W=7, U=0, E=0)
+2024-05-18 13:18:21.574 INFO  <tabla_plana - Merge-join> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=16, W=7, U=0, E=0)
+2024-05-18 13:18:21.576 INFO  <tabla_plana - Sort rows 3 > [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=7, W=7, U=0, E=0)
+2024-05-18 13:18:21.577 ERROR <tabla_plana - Select values> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  No se ha podido encontrar el campo 'municipio' en la fila!
+2024-05-18 13:18:21.577 INFO  <tabla_plana - Select values> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=1, W=0, U=0, E=1)
+2024-05-18 13:18:21.577 WARN  <tabla_plana - Select values> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Transformaci�n detectada 
+2024-05-18 13:18:21.577 WARN  <tabla_plana - Select values> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Transformaci�n est� matando los otros pasos!
+2024-05-18 13:18:21.579 INFO  <tabla_plana - nivel_habitantes> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=1, W=1, U=0, E=0)
+2024-05-18 13:18:21.678 INFO  <tabla_plana - Merge-join 2> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=1226, W=5, U=0, E=0)
+2024-05-18 13:18:21.990 ERROR <tabla_plana - nivel_habitantes> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Errores detectados!
+2024-05-18 13:18:21.991 ERROR <tabla_plana - nivel_habitantes> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Errores detectados!
+2024-05-18 13:18:21.998 ERROR <tabla_plana - nivel_habitantes> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Errores detectados!
+2024-05-18 13:19:42.359 INFO  <Thread-113> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Iniciado despacho de la transformaci�n [tabla_plana]
+2024-05-18 13:19:42.408 INFO  <init of Table-output.0 (Thread-133)> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Connected to database [burgos-miguel] (commit=1000)
+2024-05-18 13:19:42.414 INFO  <tabla_plana - Burgos> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Header row skipped in file 'C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\2862.csv'
+2024-05-18 13:19:42.414 INFO  <tabla_plana - municipios> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Header row skipped in file 'C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\datos-comunes\municipios.csv'
+2024-05-18 13:19:42.415 INFO  <tabla_plana - cod-habitantes> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Header row skipped in file 'C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\datos-comunes\cod-habitantes.csv'
+2024-05-18 13:19:42.415 INFO  <tabla_plana - cod-habitantes> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=10, O=0, R=0, W=9, U=0, E=0)
+2024-05-18 13:19:42.441 INFO  <tabla_plana - municipios> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=8132, O=0, R=0, W=8131, U=0, E=0)
+2024-05-18 13:19:42.446 INFO  <tabla_plana - cod_municipio> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=8131, W=8131, U=0, E=0)
+2024-05-18 13:19:42.458 INFO  <tabla_plana - Sort rows 4> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=8131, W=8131, U=0, E=0)
+2024-05-18 13:19:42.460 INFO  <tabla_plana - Burgos> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=31249, O=0, R=0, W=31248, U=0, E=0)
+2024-05-18 13:19:42.476 INFO  <tabla_plana - Seleccionar no-agregados> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=31248, W=20832, U=0, E=0)
+2024-05-18 13:19:42.482 INFO  <tabla_plana - Eliminar separador miles> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=20832, W=20832, U=0, E=0)
+2024-05-18 13:19:42.487 INFO  <tabla_plana - Seleccionar no-NULL> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=20832, W=20088, U=0, E=0)
+2024-05-18 13:19:42.526 INFO  <tabla_plana - Sort rows> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=20088, W=20088, U=0, E=0)
+2024-05-18 13:19:42.544 INFO  <tabla_plana - Row denormaliser> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=20088, W=10044, U=0, E=0)
+2024-05-18 13:19:42.548 INFO  <tabla_plana - Calcular habitantes> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=10044, W=10044, U=0, E=0)
+2024-05-18 13:19:42.554 INFO  <tabla_plana - cod_habitantes> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=10044, W=10044, U=0, E=0)
+2024-05-18 13:19:42.559 INFO  <tabla_plana - cod+municipio> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=10044, W=10044, U=0, E=0)
+2024-05-18 13:19:42.573 INFO  <tabla_plana - Sort rows 2> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=10044, W=7, U=0, E=0)
+2024-05-18 13:19:42.878 INFO  <tabla_plana - Merge-join> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=16, W=7, U=0, E=0)
+2024-05-18 13:19:42.881 INFO  <tabla_plana - Sort rows 3 > [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=7, W=7, U=0, E=0)
+2024-05-18 13:19:43.192 INFO  <tabla_plana - Merge-join 2> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=8138, W=6, U=0, E=0)
+2024-05-18 13:19:43.195 INFO  <tabla_plana - nivel_habitantes> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=6, W=6, U=0, E=0)
+2024-05-18 13:19:43.199 INFO  <tabla_plana - Select values> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=6, W=6, U=0, E=0)
+2024-05-18 13:19:43.221 ERROR <tabla_plana - Table-output> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Unexpected batch update error committing the database connection.
+2024-05-18 13:19:43.222 ERROR <tabla_plana - Table-output> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  org.pentaho.di.core.exception.KettleDatabaseBatchException: 
+Error updating batch
+Batch entry 0 INSERT INTO ft_burgos (capital, cod_comarca, comarca, cod_provincia, provincia, cod_comunidad_autonoma, comunidad_autonoma, altitud_m, nivel_altitud, superficie_ha, cod_municipio, periodo, mujeres, hombres, municipio, nivel_habitantes) VALUES ( 'Abajas',  '902',  'Bureba-Ebro',  '09',  'Burgos',  '07',  'Castilla y Le�n',  839,  '4 - alto: 803 a menos de 1045 m.',  3507.3063,  '09001',  '1996',  19,  18,  'Abajas',  '1              -hasta 100 habitantes           ') was aborted: ERROR: no existe la columna «municipio» en la relación «ft_burgos»
+  Position: 208  Call getNextException to see other errors in the batch.
+
+	at org.pentaho.di.core.database.Database.createKettleDatabaseBatchException(Database.java:1440)
+	at org.pentaho.di.core.database.Database.emptyAndCommit(Database.java:1429)
+	at org.pentaho.di.trans.steps.tableoutput.TableOutput.dispose(TableOutput.java:590)
+	at org.pentaho.di.trans.step.RunThread.run(RunThread.java:97)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+Caused by: java.sql.BatchUpdateException: Batch entry 0 INSERT INTO ft_burgos (capital, cod_comarca, comarca, cod_provincia, provincia, cod_comunidad_autonoma, comunidad_autonoma, altitud_m, nivel_altitud, superficie_ha, cod_municipio, periodo, mujeres, hombres, municipio, nivel_habitantes) VALUES ( 'Abajas',  '902',  'Bureba-Ebro',  '09',  'Burgos',  '07',  'Castilla y Le�n',  839,  '4 - alto: 803 a menos de 1045 m.',  3507.3063,  '09001',  '1996',  19,  18,  'Abajas',  '1              -hasta 100 habitantes           ') was aborted: ERROR: no existe la columna «municipio» en la relación «ft_burgos»
+  Position: 208  Call getNextException to see other errors in the batch.
+	at org.postgresql.jdbc.BatchResultHandler.handleError(BatchResultHandler.java:169)
+	at org.postgresql.jdbc.PgStatement.internalExecuteBatch(PgStatement.java:862)
+	at org.postgresql.jdbc.PgStatement.executeBatch(PgStatement.java:901)
+	at org.postgresql.jdbc.PgPreparedStatement.executeBatch(PgPreparedStatement.java:1644)
+	at org.pentaho.di.core.database.Database.emptyAndCommit(Database.java:1416)
+	... 3 more
+Caused by: org.postgresql.util.PSQLException: ERROR: no existe la columna «municipio» en la relación «ft_burgos»
+  Position: 208
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2552)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2284)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:322)
+	at org.postgresql.jdbc.PgStatement.internalExecuteBatch(PgStatement.java:859)
+	... 6 more
+
+2024-05-18 13:19:43.223 INFO  <tabla_plana - Table-output> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=6, W=0, U=0, E=1)
+2024-05-18 13:19:43.224 ERROR <tabla_plana - Table-output> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Errores detectados!
+2024-05-18 13:19:43.225 ERROR <tabla_plana - Table-output> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Errores detectados!
+2024-05-18 13:19:43.232 ERROR <tabla_plana - Table-output> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Errores detectados!
+2024-05-18 13:19:43.262 WARN  <tabla_plana - Table-output> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Transformaci�n detectada 
+2024-05-18 13:19:43.263 WARN  <tabla_plana - Table-output> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Transformaci�n est� matando los otros pasos!
+2024-05-18 13:20:29.684 INFO  <Thread-158> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Iniciado despacho de la transformaci�n [tabla_plana]
+2024-05-18 13:20:29.725 INFO  <init of Table-output.0 (Thread-178)> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Connected to database [burgos-miguel] (commit=1000)
+2024-05-18 13:20:29.730 INFO  <tabla_plana - municipios> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Header row skipped in file 'C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\datos-comunes\municipios.csv'
+2024-05-18 13:20:29.731 INFO  <tabla_plana - cod-habitantes> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Header row skipped in file 'C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\datos-comunes\cod-habitantes.csv'
+2024-05-18 13:20:29.731 INFO  <tabla_plana - Burgos> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Header row skipped in file 'C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\2862.csv'
+2024-05-18 13:20:29.731 INFO  <tabla_plana - cod-habitantes> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=10, O=0, R=0, W=9, U=0, E=0)
+2024-05-18 13:20:29.754 INFO  <tabla_plana - municipios> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=8132, O=0, R=0, W=8131, U=0, E=0)
+2024-05-18 13:20:29.759 INFO  <tabla_plana - cod_municipio> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=8131, W=8131, U=0, E=0)
+2024-05-18 13:20:29.773 INFO  <tabla_plana - Sort rows 4> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=8131, W=8131, U=0, E=0)
+2024-05-18 13:20:29.785 INFO  <tabla_plana - Burgos> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=31249, O=0, R=0, W=31248, U=0, E=0)
+2024-05-18 13:20:29.800 INFO  <tabla_plana - Seleccionar no-agregados> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=31248, W=20832, U=0, E=0)
+2024-05-18 13:20:29.805 INFO  <tabla_plana - Eliminar separador miles> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=20832, W=20832, U=0, E=0)
+2024-05-18 13:20:29.810 INFO  <tabla_plana - Seleccionar no-NULL> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=20832, W=20088, U=0, E=0)
+2024-05-18 13:20:29.842 INFO  <tabla_plana - Sort rows> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=20088, W=20088, U=0, E=0)
+2024-05-18 13:20:29.855 INFO  <tabla_plana - Row denormaliser> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=20088, W=10044, U=0, E=0)
+2024-05-18 13:20:29.861 INFO  <tabla_plana - Calcular habitantes> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=10044, W=10044, U=0, E=0)
+2024-05-18 13:20:29.866 INFO  <tabla_plana - cod_habitantes> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=10044, W=10044, U=0, E=0)
+2024-05-18 13:20:29.872 INFO  <tabla_plana - cod+municipio> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=10044, W=10044, U=0, E=0)
+2024-05-18 13:20:29.881 INFO  <tabla_plana - Sort rows 2> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=10044, W=7, U=0, E=0)
+2024-05-18 13:20:30.187 INFO  <tabla_plana - Merge-join> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=16, W=7, U=0, E=0)
+2024-05-18 13:20:30.190 INFO  <tabla_plana - Sort rows 3 > [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=7, W=7, U=0, E=0)
+2024-05-18 13:20:30.499 INFO  <tabla_plana - Merge-join 2> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=8138, W=6, U=0, E=0)
+2024-05-18 13:20:30.503 INFO  <tabla_plana - nivel_habitantes> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=6, W=6, U=0, E=0)
+2024-05-18 13:20:30.506 INFO  <tabla_plana - Select values> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=6, W=6, U=0, E=0)
+2024-05-18 13:20:30.518 ERROR <tabla_plana - Table-output> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Unexpected batch update error committing the database connection.
+2024-05-18 13:20:30.518 ERROR <tabla_plana - Table-output> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  org.pentaho.di.core.exception.KettleDatabaseBatchException: 
+Error updating batch
+Batch entry 2 INSERT INTO ft_burgos (capital, cod_comarca, comarca, cod_provincia, provincia, cod_comunidad_autonoma, comunidad_autonoma, altitud_m, nivel_altitud, superficie_ha, cod_municipio, periodo, mujeres, hombres, municipio, nivel_habitantes) VALUES ( 'Aranda de Duero',  '904',  'La Ribera',  '09',  'Burgos',  '07',  'Castilla y Le�n',  798,  '3 - medio: 556 a menos de 803 m.',  12727.5752,  '09018',  '1996',  14704,  14518,  'Aranda de Duero',  '6              -de 10.001 a 50.000 habitantes  ') was aborted: ERROR: el valor es demasiado largo para el tipo character varying(40)  Call getNextException to see other errors in the batch.
+
+	at org.pentaho.di.core.database.Database.createKettleDatabaseBatchException(Database.java:1440)
+	at org.pentaho.di.core.database.Database.emptyAndCommit(Database.java:1429)
+	at org.pentaho.di.trans.steps.tableoutput.TableOutput.dispose(TableOutput.java:590)
+	at org.pentaho.di.trans.step.RunThread.run(RunThread.java:97)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+Caused by: java.sql.BatchUpdateException: Batch entry 2 INSERT INTO ft_burgos (capital, cod_comarca, comarca, cod_provincia, provincia, cod_comunidad_autonoma, comunidad_autonoma, altitud_m, nivel_altitud, superficie_ha, cod_municipio, periodo, mujeres, hombres, municipio, nivel_habitantes) VALUES ( 'Aranda de Duero',  '904',  'La Ribera',  '09',  'Burgos',  '07',  'Castilla y Le�n',  798,  '3 - medio: 556 a menos de 803 m.',  12727.5752,  '09018',  '1996',  14704,  14518,  'Aranda de Duero',  '6              -de 10.001 a 50.000 habitantes  ') was aborted: ERROR: el valor es demasiado largo para el tipo character varying(40)  Call getNextException to see other errors in the batch.
+	at org.postgresql.jdbc.BatchResultHandler.handleError(BatchResultHandler.java:169)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2285)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:520)
+	at org.postgresql.jdbc.PgStatement.internalExecuteBatch(PgStatement.java:878)
+	at org.postgresql.jdbc.PgStatement.executeBatch(PgStatement.java:901)
+	at org.postgresql.jdbc.PgPreparedStatement.executeBatch(PgPreparedStatement.java:1644)
+	at org.pentaho.di.core.database.Database.emptyAndCommit(Database.java:1416)
+	... 3 more
+Caused by: org.postgresql.util.PSQLException: ERROR: el valor es demasiado largo para el tipo character varying(40)
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2552)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2284)
+	... 8 more
+
+2024-05-18 13:20:30.518 INFO  <tabla_plana - Table-output> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=6, W=0, U=0, E=1)
+2024-05-18 13:20:30.519 ERROR <tabla_plana - Table-output> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Errores detectados!
+2024-05-18 13:20:30.520 ERROR <tabla_plana - Table-output> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Errores detectados!
+2024-05-18 13:20:30.528 ERROR <tabla_plana - Table-output> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Errores detectados!
+2024-05-18 13:20:30.562 WARN  <tabla_plana - Table-output> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Transformaci�n detectada 
+2024-05-18 13:20:30.562 WARN  <tabla_plana - Table-output> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Transformaci�n est� matando los otros pasos!
+2024-05-18 13:25:21.400 INFO  <Thread-202> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Iniciado despacho de la transformaci�n [tabla_plana]
+2024-05-18 13:25:21.444 INFO  <init of Table-output.0 (Thread-222)> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Connected to database [burgos-miguel] (commit=1000)
+2024-05-18 13:25:21.449 INFO  <tabla_plana - municipios> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Header row skipped in file 'C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\datos-comunes\municipios.csv'
+2024-05-18 13:25:21.449 INFO  <tabla_plana - cod-habitantes> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Header row skipped in file 'C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\datos-comunes\cod-habitantes.csv'
+2024-05-18 13:25:21.450 INFO  <tabla_plana - Burgos> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Header row skipped in file 'C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\2862.csv'
+2024-05-18 13:25:21.450 INFO  <tabla_plana - cod-habitantes> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=10, O=0, R=0, W=9, U=0, E=0)
+2024-05-18 13:25:21.467 INFO  <tabla_plana - municipios> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=8132, O=0, R=0, W=8131, U=0, E=0)
+2024-05-18 13:25:21.471 INFO  <tabla_plana - cod_municipio> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=8131, W=8131, U=0, E=0)
+2024-05-18 13:25:21.483 INFO  <tabla_plana - Sort rows 4> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=8131, W=8131, U=0, E=0)
+2024-05-18 13:25:21.485 INFO  <tabla_plana - Burgos> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=31249, O=0, R=0, W=31248, U=0, E=0)
+2024-05-18 13:25:21.499 INFO  <tabla_plana - Seleccionar no-agregados> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=31248, W=20832, U=0, E=0)
+2024-05-18 13:25:21.503 INFO  <tabla_plana - Eliminar separador miles> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=20832, W=20832, U=0, E=0)
+2024-05-18 13:25:21.507 INFO  <tabla_plana - Seleccionar no-NULL> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=20832, W=20088, U=0, E=0)
+2024-05-18 13:25:21.539 INFO  <tabla_plana - Sort rows> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=20088, W=20088, U=0, E=0)
+2024-05-18 13:25:21.552 INFO  <tabla_plana - Row denormaliser> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=20088, W=10044, U=0, E=0)
+2024-05-18 13:25:21.556 INFO  <tabla_plana - Calcular habitantes> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=10044, W=10044, U=0, E=0)
+2024-05-18 13:25:21.560 INFO  <tabla_plana - cod_habitantes> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=10044, W=10044, U=0, E=0)
+2024-05-18 13:25:21.565 INFO  <tabla_plana - cod+municipio> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=10044, W=10044, U=0, E=0)
+2024-05-18 13:25:21.575 INFO  <tabla_plana - Sort rows 2> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=10044, W=7, U=0, E=0)
+2024-05-18 13:25:21.884 INFO  <tabla_plana - Merge-join> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=16, W=7, U=0, E=0)
+2024-05-18 13:25:21.887 INFO  <tabla_plana - Sort rows 3 > [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=7, W=7, U=0, E=0)
+2024-05-18 13:25:22.195 INFO  <tabla_plana - Merge-join 2> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=8138, W=6, U=0, E=0)
+2024-05-18 13:25:22.197 INFO  <tabla_plana - nivel_habitantes> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=6, W=6, U=0, E=0)
+2024-05-18 13:25:22.199 INFO  <tabla_plana - Select values> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=6, W=6, U=0, E=0)
+2024-05-18 13:25:22.206 ERROR <tabla_plana - Table-output> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Unexpected batch update error committing the database connection.
+2024-05-18 13:25:22.207 ERROR <tabla_plana - Table-output> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  org.pentaho.di.core.exception.KettleDatabaseBatchException: 
+Error updating batch
+Batch entry 2 INSERT INTO ft_burgos (capital, cod_comarca, comarca, cod_provincia, provincia, cod_comunidad_autonoma, comunidad_autonoma, altitud_m, nivel_altitud, superficie_ha, cod_municipio, periodo, mujeres, hombres, municipio, nivel_habitantes) VALUES ( 'Aranda de Duero',  '904',  'La Ribera',  '09',  'Burgos',  '07',  'Castilla y Le�n',  798,  '3 - medio: 556 a menos de 803 m.',  12727.5752,  '09018',  '1996',  14704,  14518,  'Aranda de Duero',  '6              -de 10.001 a 50.000 habitantes  ') was aborted: ERROR: el valor es demasiado largo para el tipo character varying(40)  Call getNextException to see other errors in the batch.
+
+	at org.pentaho.di.core.database.Database.createKettleDatabaseBatchException(Database.java:1440)
+	at org.pentaho.di.core.database.Database.emptyAndCommit(Database.java:1429)
+	at org.pentaho.di.trans.steps.tableoutput.TableOutput.dispose(TableOutput.java:590)
+	at org.pentaho.di.trans.step.RunThread.run(RunThread.java:97)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+Caused by: java.sql.BatchUpdateException: Batch entry 2 INSERT INTO ft_burgos (capital, cod_comarca, comarca, cod_provincia, provincia, cod_comunidad_autonoma, comunidad_autonoma, altitud_m, nivel_altitud, superficie_ha, cod_municipio, periodo, mujeres, hombres, municipio, nivel_habitantes) VALUES ( 'Aranda de Duero',  '904',  'La Ribera',  '09',  'Burgos',  '07',  'Castilla y Le�n',  798,  '3 - medio: 556 a menos de 803 m.',  12727.5752,  '09018',  '1996',  14704,  14518,  'Aranda de Duero',  '6              -de 10.001 a 50.000 habitantes  ') was aborted: ERROR: el valor es demasiado largo para el tipo character varying(40)  Call getNextException to see other errors in the batch.
+	at org.postgresql.jdbc.BatchResultHandler.handleError(BatchResultHandler.java:169)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2285)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:520)
+	at org.postgresql.jdbc.PgStatement.internalExecuteBatch(PgStatement.java:878)
+	at org.postgresql.jdbc.PgStatement.executeBatch(PgStatement.java:901)
+	at org.postgresql.jdbc.PgPreparedStatement.executeBatch(PgPreparedStatement.java:1644)
+	at org.pentaho.di.core.database.Database.emptyAndCommit(Database.java:1416)
+	... 3 more
+Caused by: org.postgresql.util.PSQLException: ERROR: el valor es demasiado largo para el tipo character varying(40)
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2552)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2284)
+	... 8 more
+
+2024-05-18 13:25:22.207 INFO  <tabla_plana - Table-output> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=6, W=0, U=0, E=1)
+2024-05-18 13:25:22.208 ERROR <tabla_plana - Table-output> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Errores detectados!
+2024-05-18 13:25:22.209 ERROR <tabla_plana - Table-output> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Errores detectados!
+2024-05-18 13:25:22.216 ERROR <tabla_plana - Table-output> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Errores detectados!
+2024-05-18 13:25:22.247 WARN  <tabla_plana - Table-output> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Transformaci�n detectada 
+2024-05-18 13:25:22.247 WARN  <tabla_plana - Table-output> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Transformaci�n est� matando los otros pasos!
+2024-05-18 13:29:04.790 INFO  <Thread-249> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Iniciado despacho de la transformaci�n [tabla_plana]
+2024-05-18 13:29:04.836 INFO  <init of Table output.0 (Thread-269)> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Connected to database [burgos-miguel] (commit=1000)
+2024-05-18 13:29:04.840 INFO  <tabla_plana - cod-habitantes> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Header row skipped in file 'C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\datos-comunes\cod-habitantes.csv'
+2024-05-18 13:29:04.840 INFO  <tabla_plana - Burgos> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Header row skipped in file 'C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\2862.csv'
+2024-05-18 13:29:04.840 INFO  <tabla_plana - municipios> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Header row skipped in file 'C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\datos-comunes\municipios.csv'
+2024-05-18 13:29:04.841 INFO  <tabla_plana - cod-habitantes> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=10, O=0, R=0, W=9, U=0, E=0)
+2024-05-18 13:29:04.856 INFO  <tabla_plana - municipios> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=8132, O=0, R=0, W=8131, U=0, E=0)
+2024-05-18 13:29:04.860 INFO  <tabla_plana - cod_municipio> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=8131, W=8131, U=0, E=0)
+2024-05-18 13:29:04.871 INFO  <tabla_plana - Sort rows 4> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=8131, W=8131, U=0, E=0)
+2024-05-18 13:29:04.877 INFO  <tabla_plana - Burgos> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=31249, O=0, R=0, W=31248, U=0, E=0)
+2024-05-18 13:29:04.892 INFO  <tabla_plana - Seleccionar no-agregados> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=31248, W=20832, U=0, E=0)
+2024-05-18 13:29:04.898 INFO  <tabla_plana - Eliminar separador miles> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=20832, W=20832, U=0, E=0)
+2024-05-18 13:29:04.903 INFO  <tabla_plana - Seleccionar no-NULL> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=20832, W=20088, U=0, E=0)
+2024-05-18 13:29:04.933 INFO  <tabla_plana - Sort rows> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=20088, W=20088, U=0, E=0)
+2024-05-18 13:29:04.946 INFO  <tabla_plana - Row denormaliser> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=20088, W=10044, U=0, E=0)
+2024-05-18 13:29:04.951 INFO  <tabla_plana - Calcular habitantes> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=10044, W=10044, U=0, E=0)
+2024-05-18 13:29:04.955 INFO  <tabla_plana - cod_habitantes> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=10044, W=10044, U=0, E=0)
+2024-05-18 13:29:04.959 INFO  <tabla_plana - cod+municipio> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=10044, W=10044, U=0, E=0)
+2024-05-18 13:29:04.969 INFO  <tabla_plana - Sort rows 2> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=10044, W=7, U=0, E=0)
+2024-05-18 13:29:05.275 INFO  <tabla_plana - Merge-join> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=16, W=7, U=0, E=0)
+2024-05-18 13:29:05.278 INFO  <tabla_plana - Sort rows 3 > [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=7, W=7, U=0, E=0)
+2024-05-18 13:29:05.586 INFO  <tabla_plana - Merge-join 2> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=8138, W=6, U=0, E=0)
+2024-05-18 13:29:05.589 INFO  <tabla_plana - nivel_habitantes> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=6, W=6, U=0, E=0)
+2024-05-18 13:29:05.593 INFO  <tabla_plana - Select values> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=6, W=6, U=0, E=0)
+2024-05-18 13:29:05.600 ERROR <tabla_plana - Table output> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Unexpected batch update error committing the database connection.
+2024-05-18 13:29:05.600 ERROR <tabla_plana - Table output> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  org.pentaho.di.core.exception.KettleDatabaseBatchException: 
+Error updating batch
+Batch entry 2 INSERT INTO ft_burgos (capital, cod_comarca, comarca, cod_provincia, provincia, cod_comunidad_autonoma, comunidad_autonoma, altitud_m, nivel_altitud, superficie_ha, cod_municipio, periodo, mujeres, hombres, municipio, nivel_habitantes) VALUES ( 'Aranda de Duero',  '904',  'La Ribera',  '09',  'Burgos',  '07',  'Castilla y Le�n',  798,  '3 - medio: 556 a menos de 803 m.',  12727.5752,  '09018',  '1996',  14704,  14518,  'Aranda de Duero',  '6              -de 10.001 a 50.000 habitantes  ') was aborted: ERROR: el valor es demasiado largo para el tipo character varying(40)  Call getNextException to see other errors in the batch.
+
+	at org.pentaho.di.core.database.Database.createKettleDatabaseBatchException(Database.java:1440)
+	at org.pentaho.di.core.database.Database.emptyAndCommit(Database.java:1429)
+	at org.pentaho.di.trans.steps.tableoutput.TableOutput.dispose(TableOutput.java:590)
+	at org.pentaho.di.trans.step.RunThread.run(RunThread.java:97)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+Caused by: java.sql.BatchUpdateException: Batch entry 2 INSERT INTO ft_burgos (capital, cod_comarca, comarca, cod_provincia, provincia, cod_comunidad_autonoma, comunidad_autonoma, altitud_m, nivel_altitud, superficie_ha, cod_municipio, periodo, mujeres, hombres, municipio, nivel_habitantes) VALUES ( 'Aranda de Duero',  '904',  'La Ribera',  '09',  'Burgos',  '07',  'Castilla y Le�n',  798,  '3 - medio: 556 a menos de 803 m.',  12727.5752,  '09018',  '1996',  14704,  14518,  'Aranda de Duero',  '6              -de 10.001 a 50.000 habitantes  ') was aborted: ERROR: el valor es demasiado largo para el tipo character varying(40)  Call getNextException to see other errors in the batch.
+	at org.postgresql.jdbc.BatchResultHandler.handleError(BatchResultHandler.java:169)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2285)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:520)
+	at org.postgresql.jdbc.PgStatement.internalExecuteBatch(PgStatement.java:878)
+	at org.postgresql.jdbc.PgStatement.executeBatch(PgStatement.java:901)
+	at org.postgresql.jdbc.PgPreparedStatement.executeBatch(PgPreparedStatement.java:1644)
+	at org.pentaho.di.core.database.Database.emptyAndCommit(Database.java:1416)
+	... 3 more
+Caused by: org.postgresql.util.PSQLException: ERROR: el valor es demasiado largo para el tipo character varying(40)
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2552)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2284)
+	... 8 more
+
+2024-05-18 13:29:05.601 INFO  <tabla_plana - Table output> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=6, W=0, U=0, E=1)
+2024-05-18 13:29:05.601 ERROR <tabla_plana - Table output> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Errores detectados!
+2024-05-18 13:29:05.602 ERROR <tabla_plana - Table output> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Errores detectados!
+2024-05-18 13:29:05.609 ERROR <tabla_plana - Table output> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Errores detectados!
+2024-05-18 13:29:05.640 WARN  <tabla_plana - Table output> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Transformaci�n detectada 
+2024-05-18 13:29:05.640 WARN  <tabla_plana - Table output> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Transformaci�n est� matando los otros pasos!
+2024-05-18 13:32:24.294 INFO  <Thread-297> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Iniciado despacho de la transformaci�n [tabla_plana]
+2024-05-18 13:32:24.342 INFO  <init of Table output.0 (Thread-317)> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Connected to database [burgos-miguel] (commit=1000)
+2024-05-18 13:32:24.347 INFO  <tabla_plana - Burgos> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Header row skipped in file 'C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\2862.csv'
+2024-05-18 13:32:24.347 INFO  <tabla_plana - municipios> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Header row skipped in file 'C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\datos-comunes\municipios.csv'
+2024-05-18 13:32:24.347 INFO  <tabla_plana - cod-habitantes> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Header row skipped in file 'C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\datos-comunes\cod-habitantes.csv'
+2024-05-18 13:32:24.347 INFO  <tabla_plana - cod-habitantes> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=10, O=0, R=0, W=9, U=0, E=0)
+2024-05-18 13:32:24.362 INFO  <tabla_plana - municipios> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=8132, O=0, R=0, W=8131, U=0, E=0)
+2024-05-18 13:32:24.366 INFO  <tabla_plana - cod_municipio> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=8131, W=8131, U=0, E=0)
+2024-05-18 13:32:24.378 INFO  <tabla_plana - Burgos> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=31249, O=0, R=0, W=31248, U=0, E=0)
+2024-05-18 13:32:24.379 INFO  <tabla_plana - Sort rows 4> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=8131, W=8131, U=0, E=0)
+2024-05-18 13:32:24.391 INFO  <tabla_plana - Seleccionar no-agregados> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=31248, W=20832, U=0, E=0)
+2024-05-18 13:32:24.394 INFO  <tabla_plana - Eliminar separador miles> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=20832, W=20832, U=0, E=0)
+2024-05-18 13:32:24.399 INFO  <tabla_plana - Seleccionar no-NULL> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=20832, W=20088, U=0, E=0)
+2024-05-18 13:32:24.426 INFO  <tabla_plana - Sort rows> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=20088, W=20088, U=0, E=0)
+2024-05-18 13:32:24.438 INFO  <tabla_plana - Row denormaliser> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=20088, W=10044, U=0, E=0)
+2024-05-18 13:32:24.442 INFO  <tabla_plana - Calcular habitantes> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=10044, W=10044, U=0, E=0)
+2024-05-18 13:32:24.448 INFO  <tabla_plana - cod_habitantes> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=10044, W=10044, U=0, E=0)
+2024-05-18 13:32:24.454 INFO  <tabla_plana - cod+municipio> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=10044, W=10044, U=0, E=0)
+2024-05-18 13:32:24.463 INFO  <tabla_plana - Sort rows 2> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=10044, W=7, U=0, E=0)
+2024-05-18 13:32:24.769 INFO  <tabla_plana - Merge-join> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=16, W=7, U=0, E=0)
+2024-05-18 13:32:24.772 INFO  <tabla_plana - Sort rows 3 > [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=7, W=7, U=0, E=0)
+2024-05-18 13:32:25.079 INFO  <tabla_plana - Merge-join 2> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=8138, W=6, U=0, E=0)
+2024-05-18 13:32:25.081 INFO  <tabla_plana - nivel_habitantes> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=6, W=6, U=0, E=0)
+2024-05-18 13:32:25.084 INFO  <tabla_plana - Select values> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=6, W=6, U=0, E=0)
+2024-05-18 13:32:25.089 ERROR <tabla_plana - Table output> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Unexpected batch update error committing the database connection.
+2024-05-18 13:32:25.090 ERROR <tabla_plana - Table output> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  org.pentaho.di.core.exception.KettleDatabaseBatchException: 
+Error updating batch
+Batch entry 2 INSERT INTO ft_burgos (capital, cod_comarca, comarca, cod_provincia, provincia, cod_comunidad_autonoma, comunidad_autonoma, altitud_m, nivel_altitud, superficie_ha, cod_municipio, periodo, mujeres, hombres, municipio, nivel_habitantes) VALUES ( 'Aranda de Duero',  '904',  'La Ribera',  '09',  'Burgos',  '07',  'Castilla y Le�n',  798,  '3 - medio: 556 a menos de 803 m.',  12727.5752,  '09018',  '1996',  14704,  14518,  'Aranda de Duero',  '6              -de 10.001 a 50.000 habitantes  ') was aborted: ERROR: el valor es demasiado largo para el tipo character varying(40)  Call getNextException to see other errors in the batch.
+
+	at org.pentaho.di.core.database.Database.createKettleDatabaseBatchException(Database.java:1440)
+	at org.pentaho.di.core.database.Database.emptyAndCommit(Database.java:1429)
+	at org.pentaho.di.trans.steps.tableoutput.TableOutput.dispose(TableOutput.java:590)
+	at org.pentaho.di.trans.step.RunThread.run(RunThread.java:97)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+Caused by: java.sql.BatchUpdateException: Batch entry 2 INSERT INTO ft_burgos (capital, cod_comarca, comarca, cod_provincia, provincia, cod_comunidad_autonoma, comunidad_autonoma, altitud_m, nivel_altitud, superficie_ha, cod_municipio, periodo, mujeres, hombres, municipio, nivel_habitantes) VALUES ( 'Aranda de Duero',  '904',  'La Ribera',  '09',  'Burgos',  '07',  'Castilla y Le�n',  798,  '3 - medio: 556 a menos de 803 m.',  12727.5752,  '09018',  '1996',  14704,  14518,  'Aranda de Duero',  '6              -de 10.001 a 50.000 habitantes  ') was aborted: ERROR: el valor es demasiado largo para el tipo character varying(40)  Call getNextException to see other errors in the batch.
+	at org.postgresql.jdbc.BatchResultHandler.handleError(BatchResultHandler.java:169)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2285)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:520)
+	at org.postgresql.jdbc.PgStatement.internalExecuteBatch(PgStatement.java:878)
+	at org.postgresql.jdbc.PgStatement.executeBatch(PgStatement.java:901)
+	at org.postgresql.jdbc.PgPreparedStatement.executeBatch(PgPreparedStatement.java:1644)
+	at org.pentaho.di.core.database.Database.emptyAndCommit(Database.java:1416)
+	... 3 more
+Caused by: org.postgresql.util.PSQLException: ERROR: el valor es demasiado largo para el tipo character varying(40)
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2552)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2284)
+	... 8 more
+
+2024-05-18 13:32:25.091 INFO  <tabla_plana - Table output> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=6, W=0, U=0, E=1)
+2024-05-18 13:32:25.092 ERROR <tabla_plana - Table output> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Errores detectados!
+2024-05-18 13:32:25.093 ERROR <tabla_plana - Table output> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Errores detectados!
+2024-05-18 13:32:25.099 ERROR <tabla_plana - Table output> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Errores detectados!
+2024-05-18 13:32:25.128 WARN  <tabla_plana - Table output> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Transformaci�n detectada 
+2024-05-18 13:32:25.128 WARN  <tabla_plana - Table output> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Transformaci�n est� matando los otros pasos!
+2024-05-18 13:33:49.958 INFO  <Thread-341> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Iniciado despacho de la transformaci�n [tabla_plana]
+2024-05-18 13:33:50.000 INFO  <init of Table output.0 (Thread-361)> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Connected to database [burgos-miguel] (commit=1000)
+2024-05-18 13:33:50.003 INFO  <tabla_plana - Burgos> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Header row skipped in file 'C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\2862.csv'
+2024-05-18 13:33:50.004 INFO  <tabla_plana - municipios> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Header row skipped in file 'C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\datos-comunes\municipios.csv'
+2024-05-18 13:33:50.006 INFO  <tabla_plana - cod-habitantes> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Header row skipped in file 'C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\datos-comunes\cod-habitantes.csv'
+2024-05-18 13:33:50.006 INFO  <tabla_plana - cod-habitantes> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=10, O=0, R=0, W=9, U=0, E=0)
+2024-05-18 13:33:50.018 INFO  <tabla_plana - municipios> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=8132, O=0, R=0, W=8131, U=0, E=0)
+2024-05-18 13:33:50.023 INFO  <tabla_plana - cod_municipio> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=8131, W=8131, U=0, E=0)
+2024-05-18 13:33:50.032 INFO  <tabla_plana - Sort rows 4> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=8131, W=8131, U=0, E=0)
+2024-05-18 13:33:50.038 INFO  <tabla_plana - Burgos> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=31249, O=0, R=0, W=31248, U=0, E=0)
+2024-05-18 13:33:50.052 INFO  <tabla_plana - Seleccionar no-agregados> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=31248, W=20832, U=0, E=0)
+2024-05-18 13:33:50.058 INFO  <tabla_plana - Eliminar separador miles> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=20832, W=20832, U=0, E=0)
+2024-05-18 13:33:50.062 INFO  <tabla_plana - Seleccionar no-NULL> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=20832, W=20088, U=0, E=0)
+2024-05-18 13:33:50.090 INFO  <tabla_plana - Sort rows> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=20088, W=20088, U=0, E=0)
+2024-05-18 13:33:50.102 INFO  <tabla_plana - Row denormaliser> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=20088, W=10044, U=0, E=0)
+2024-05-18 13:33:50.107 INFO  <tabla_plana - Calcular habitantes> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=10044, W=10044, U=0, E=0)
+2024-05-18 13:33:50.111 INFO  <tabla_plana - cod_habitantes> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=10044, W=10044, U=0, E=0)
+2024-05-18 13:33:50.115 INFO  <tabla_plana - cod+municipio> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=10044, W=10044, U=0, E=0)
+2024-05-18 13:33:50.126 INFO  <tabla_plana - Sort rows 2> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=10044, W=7, U=0, E=0)
+2024-05-18 13:33:50.430 INFO  <tabla_plana - Merge-join> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=16, W=7, U=0, E=0)
+2024-05-18 13:33:50.433 INFO  <tabla_plana - Sort rows 3 > [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=7, W=7, U=0, E=0)
+2024-05-18 13:33:50.739 INFO  <tabla_plana - Merge-join 2> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=8138, W=6, U=0, E=0)
+2024-05-18 13:33:50.742 INFO  <tabla_plana - nivel_habitantes> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=6, W=6, U=0, E=0)
+2024-05-18 13:33:50.745 INFO  <tabla_plana - Select values> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=6, W=6, U=0, E=0)
+2024-05-18 13:33:50.751 ERROR <tabla_plana - Table output> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Unexpected batch update error committing the database connection.
+2024-05-18 13:33:50.752 ERROR <tabla_plana - Table output> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  org.pentaho.di.core.exception.KettleDatabaseBatchException: 
+Error updating batch
+Batch entry 2 INSERT INTO ft_burgos (capital, cod_comarca, comarca, cod_provincia, provincia, cod_comunidad_autonoma, comunidad_autonoma, altitud_m, nivel_altitud, superficie_ha, cod_municipio, periodo, mujeres, hombres, municipio, nivel_habitantes) VALUES ( 'Aranda de Duero',  '904',  'La Ribera',  '09',  'Burgos',  '07',  'Castilla y Le�n',  798,  '3 - medio: 556 a menos de 803 m.',  12727.5752,  '09018',  '1996',  14704,  14518,  'Aranda de Duero',  '6              -de 10.001 a 50.000 habitantes  ') was aborted: ERROR: el valor es demasiado largo para el tipo character varying(40)  Call getNextException to see other errors in the batch.
+
+	at org.pentaho.di.core.database.Database.createKettleDatabaseBatchException(Database.java:1440)
+	at org.pentaho.di.core.database.Database.emptyAndCommit(Database.java:1429)
+	at org.pentaho.di.trans.steps.tableoutput.TableOutput.dispose(TableOutput.java:590)
+	at org.pentaho.di.trans.step.RunThread.run(RunThread.java:97)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+Caused by: java.sql.BatchUpdateException: Batch entry 2 INSERT INTO ft_burgos (capital, cod_comarca, comarca, cod_provincia, provincia, cod_comunidad_autonoma, comunidad_autonoma, altitud_m, nivel_altitud, superficie_ha, cod_municipio, periodo, mujeres, hombres, municipio, nivel_habitantes) VALUES ( 'Aranda de Duero',  '904',  'La Ribera',  '09',  'Burgos',  '07',  'Castilla y Le�n',  798,  '3 - medio: 556 a menos de 803 m.',  12727.5752,  '09018',  '1996',  14704,  14518,  'Aranda de Duero',  '6              -de 10.001 a 50.000 habitantes  ') was aborted: ERROR: el valor es demasiado largo para el tipo character varying(40)  Call getNextException to see other errors in the batch.
+	at org.postgresql.jdbc.BatchResultHandler.handleError(BatchResultHandler.java:169)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2285)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:520)
+	at org.postgresql.jdbc.PgStatement.internalExecuteBatch(PgStatement.java:878)
+	at org.postgresql.jdbc.PgStatement.executeBatch(PgStatement.java:901)
+	at org.postgresql.jdbc.PgPreparedStatement.executeBatch(PgPreparedStatement.java:1644)
+	at org.pentaho.di.core.database.Database.emptyAndCommit(Database.java:1416)
+	... 3 more
+Caused by: org.postgresql.util.PSQLException: ERROR: el valor es demasiado largo para el tipo character varying(40)
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2552)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2284)
+	... 8 more
+
+2024-05-18 13:33:50.752 INFO  <tabla_plana - Table output> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=6, W=0, U=0, E=1)
+2024-05-18 13:33:50.753 ERROR <tabla_plana - Table output> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Errores detectados!
+2024-05-18 13:33:50.754 ERROR <tabla_plana - Table output> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Errores detectados!
+2024-05-18 13:33:50.762 ERROR <tabla_plana - Table output> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Errores detectados!
+2024-05-18 13:33:50.791 WARN  <tabla_plana - Table output> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Transformaci�n detectada 
+2024-05-18 13:33:50.792 WARN  <tabla_plana - Table output> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Transformaci�n est� matando los otros pasos!
+2024-05-18 13:36:02.766 INFO  <Thread-385> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Iniciado despacho de la transformaci�n [tabla_plana]
+2024-05-18 13:36:02.807 INFO  <init of Table output.0 (Thread-405)> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Connected to database [burgos-miguel] (commit=1000)
+2024-05-18 13:36:02.810 INFO  <tabla_plana - Burgos> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Header row skipped in file 'C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\2862.csv'
+2024-05-18 13:36:02.811 INFO  <tabla_plana - municipios> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Header row skipped in file 'C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\datos-comunes\municipios.csv'
+2024-05-18 13:36:02.811 INFO  <tabla_plana - cod-habitantes> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Header row skipped in file 'C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\datos-comunes\cod-habitantes.csv'
+2024-05-18 13:36:02.812 INFO  <tabla_plana - cod-habitantes> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=10, O=0, R=0, W=9, U=0, E=0)
+2024-05-18 13:36:02.827 INFO  <tabla_plana - municipios> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=8132, O=0, R=0, W=8131, U=0, E=0)
+2024-05-18 13:36:02.831 INFO  <tabla_plana - cod_municipio> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=8131, W=8131, U=0, E=0)
+2024-05-18 13:36:02.840 INFO  <tabla_plana - Sort rows 4> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=8131, W=8131, U=0, E=0)
+2024-05-18 13:36:02.842 INFO  <tabla_plana - Burgos> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=31249, O=0, R=0, W=31248, U=0, E=0)
+2024-05-18 13:36:02.855 INFO  <tabla_plana - Seleccionar no-agregados> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=31248, W=20832, U=0, E=0)
+2024-05-18 13:36:02.859 INFO  <tabla_plana - Eliminar separador miles> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=20832, W=20832, U=0, E=0)
+2024-05-18 13:36:02.866 INFO  <tabla_plana - Seleccionar no-NULL> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=20832, W=20088, U=0, E=0)
+2024-05-18 13:36:02.893 INFO  <tabla_plana - Sort rows> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=20088, W=20088, U=0, E=0)
+2024-05-18 13:36:02.906 INFO  <tabla_plana - Row denormaliser> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=20088, W=10044, U=0, E=0)
+2024-05-18 13:36:02.912 INFO  <tabla_plana - Calcular habitantes> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=10044, W=10044, U=0, E=0)
+2024-05-18 13:36:02.917 INFO  <tabla_plana - cod_habitantes> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=10044, W=10044, U=0, E=0)
+2024-05-18 13:36:02.923 INFO  <tabla_plana - cod+municipio> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=10044, W=10044, U=0, E=0)
+2024-05-18 13:36:02.933 INFO  <tabla_plana - Sort rows 2> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=10044, W=7, U=0, E=0)
+2024-05-18 13:36:03.241 INFO  <tabla_plana - Merge-join> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=16, W=7, U=0, E=0)
+2024-05-18 13:36:03.244 INFO  <tabla_plana - Sort rows 3 > [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=7, W=7, U=0, E=0)
+2024-05-18 13:36:03.552 INFO  <tabla_plana - Merge-join 2> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=8138, W=6, U=0, E=0)
+2024-05-18 13:36:03.554 INFO  <tabla_plana - nivel_habitantes> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=6, W=6, U=0, E=0)
+2024-05-18 13:36:03.556 INFO  <tabla_plana - Select values> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=6, W=6, U=0, E=0)
+2024-05-18 13:36:03.563 ERROR <tabla_plana - Table output> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Unexpected batch update error committing the database connection.
+2024-05-18 13:36:03.564 ERROR <tabla_plana - Table output> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  org.pentaho.di.core.exception.KettleDatabaseBatchException: 
+Error updating batch
+Batch entry 2 INSERT INTO ft_burgos (capital, cod_comarca, comarca, cod_provincia, provincia, cod_comunidad_autonoma, comunidad_autonoma, altitud_m, nivel_altitud, superficie_ha, cod_municipio, periodo, mujeres, hombres, municipio, nivel_habitantes) VALUES ( 'Aranda de Duero',  '904',  'La Ribera',  '09',  'Burgos',  '07',  'Castilla y Le�n',  798,  '3 - medio: 556 a menos de 803 m.',  12727.5752,  '09018',  '1996',  14704,  14518,  'Aranda de Duero',  '6              -de 10.001 a 50.000 habitantes  ') was aborted: ERROR: el valor es demasiado largo para el tipo character varying(40)  Call getNextException to see other errors in the batch.
+
+	at org.pentaho.di.core.database.Database.createKettleDatabaseBatchException(Database.java:1440)
+	at org.pentaho.di.core.database.Database.emptyAndCommit(Database.java:1429)
+	at org.pentaho.di.trans.steps.tableoutput.TableOutput.dispose(TableOutput.java:590)
+	at org.pentaho.di.trans.step.RunThread.run(RunThread.java:97)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+Caused by: java.sql.BatchUpdateException: Batch entry 2 INSERT INTO ft_burgos (capital, cod_comarca, comarca, cod_provincia, provincia, cod_comunidad_autonoma, comunidad_autonoma, altitud_m, nivel_altitud, superficie_ha, cod_municipio, periodo, mujeres, hombres, municipio, nivel_habitantes) VALUES ( 'Aranda de Duero',  '904',  'La Ribera',  '09',  'Burgos',  '07',  'Castilla y Le�n',  798,  '3 - medio: 556 a menos de 803 m.',  12727.5752,  '09018',  '1996',  14704,  14518,  'Aranda de Duero',  '6              -de 10.001 a 50.000 habitantes  ') was aborted: ERROR: el valor es demasiado largo para el tipo character varying(40)  Call getNextException to see other errors in the batch.
+	at org.postgresql.jdbc.BatchResultHandler.handleError(BatchResultHandler.java:169)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2285)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:520)
+	at org.postgresql.jdbc.PgStatement.internalExecuteBatch(PgStatement.java:878)
+	at org.postgresql.jdbc.PgStatement.executeBatch(PgStatement.java:901)
+	at org.postgresql.jdbc.PgPreparedStatement.executeBatch(PgPreparedStatement.java:1644)
+	at org.pentaho.di.core.database.Database.emptyAndCommit(Database.java:1416)
+	... 3 more
+Caused by: org.postgresql.util.PSQLException: ERROR: el valor es demasiado largo para el tipo character varying(40)
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2552)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2284)
+	... 8 more
+
+2024-05-18 13:36:03.564 INFO  <tabla_plana - Table output> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=6, W=0, U=0, E=1)
+2024-05-18 13:36:03.565 ERROR <tabla_plana - Table output> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Errores detectados!
+2024-05-18 13:36:03.566 ERROR <tabla_plana - Table output> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Errores detectados!
+2024-05-18 13:36:03.572 ERROR <tabla_plana - Table output> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Errores detectados!
+2024-05-18 13:36:03.604 WARN  <tabla_plana - Table output> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Transformaci�n detectada 
+2024-05-18 13:36:03.604 WARN  <tabla_plana - Table output> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Transformaci�n est� matando los otros pasos!
+2024-05-18 13:38:34.515 INFO  <Thread-431> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Iniciado despacho de la transformaci�n [tabla_plana]
+2024-05-18 13:38:34.558 INFO  <init of Table output.0 (Thread-451)> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Connected to database [burgos-miguel] (commit=1000)
+2024-05-18 13:38:34.562 INFO  <tabla_plana - cod-habitantes> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Header row skipped in file 'C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\datos-comunes\cod-habitantes.csv'
+2024-05-18 13:38:34.563 INFO  <tabla_plana - municipios> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Header row skipped in file 'C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\datos-comunes\municipios.csv'
+2024-05-18 13:38:34.563 INFO  <tabla_plana - Burgos> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Header row skipped in file 'C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\2862.csv'
+2024-05-18 13:38:34.563 INFO  <tabla_plana - cod-habitantes> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=10, O=0, R=0, W=9, U=0, E=0)
+2024-05-18 13:38:34.577 INFO  <tabla_plana - municipios> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=8132, O=0, R=0, W=8131, U=0, E=0)
+2024-05-18 13:38:34.580 INFO  <tabla_plana - cod_municipio> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=8131, W=8131, U=0, E=0)
+2024-05-18 13:38:34.590 INFO  <tabla_plana - Sort rows 4> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=8131, W=8131, U=0, E=0)
+2024-05-18 13:38:34.596 INFO  <tabla_plana - Burgos> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=31249, O=0, R=0, W=31248, U=0, E=0)
+2024-05-18 13:38:34.610 INFO  <tabla_plana - Seleccionar no-agregados> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=31248, W=20832, U=0, E=0)
+2024-05-18 13:38:34.615 INFO  <tabla_plana - Eliminar separador miles> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=20832, W=20832, U=0, E=0)
+2024-05-18 13:38:34.620 INFO  <tabla_plana - Seleccionar no-NULL> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=20832, W=20088, U=0, E=0)
+2024-05-18 13:38:34.650 INFO  <tabla_plana - Sort rows> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=20088, W=20088, U=0, E=0)
+2024-05-18 13:38:34.661 INFO  <tabla_plana - Row denormaliser> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=20088, W=10044, U=0, E=0)
+2024-05-18 13:38:34.666 INFO  <tabla_plana - Calcular habitantes> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=10044, W=10044, U=0, E=0)
+2024-05-18 13:38:34.672 INFO  <tabla_plana - cod_habitantes> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=10044, W=10044, U=0, E=0)
+2024-05-18 13:38:34.677 INFO  <tabla_plana - cod+municipio> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=10044, W=10044, U=0, E=0)
+2024-05-18 13:38:34.689 INFO  <tabla_plana - Sort rows 2> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=10044, W=7, U=0, E=0)
+2024-05-18 13:38:34.996 INFO  <tabla_plana - Merge-join> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=16, W=7, U=0, E=0)
+2024-05-18 13:38:35.000 INFO  <tabla_plana - Sort rows 3 > [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=7, W=7, U=0, E=0)
+2024-05-18 13:38:35.308 INFO  <tabla_plana - Merge-join 2> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=8138, W=6, U=0, E=0)
+2024-05-18 13:38:35.312 INFO  <tabla_plana - nivel_habitantes> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=6, W=6, U=0, E=0)
+2024-05-18 13:38:35.315 INFO  <tabla_plana - Select values> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=6, W=6, U=0, E=0)
+2024-05-18 13:38:35.321 INFO  <tabla_plana - Table output> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=0, O=6, R=6, W=6, U=0, E=0)
+2024-05-18 14:10:13.751 INFO  <Thread-474> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Iniciado despacho de la transformaci�n [tabla_plana]
+2024-05-18 14:10:13.795 INFO  <init of Table output.0 (Thread-494)> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Connected to database [burgos-miguel] (commit=1000)
+2024-05-18 14:10:13.798 INFO  <tabla_plana - Burgos> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Header row skipped in file 'C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\2862.csv'
+2024-05-18 14:10:13.798 INFO  <tabla_plana - municipios> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Header row skipped in file 'C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\datos-comunes\municipios.csv'
+2024-05-18 14:10:13.799 INFO  <tabla_plana - cod-habitantes> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Header row skipped in file 'C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\datos-comunes\cod-habitantes.csv'
+2024-05-18 14:10:13.799 INFO  <tabla_plana - cod-habitantes> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=10, O=0, R=0, W=9, U=0, E=0)
+2024-05-18 14:10:13.818 INFO  <tabla_plana - municipios> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=8132, O=0, R=0, W=8131, U=0, E=0)
+2024-05-18 14:10:13.825 INFO  <tabla_plana - cod_municipio> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=8131, W=8131, U=0, E=0)
+2024-05-18 14:10:13.847 INFO  <tabla_plana - Sort rows 4> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=8131, W=8131, U=0, E=0)
+2024-05-18 14:10:13.849 INFO  <tabla_plana - Burgos> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=31249, O=0, R=0, W=31248, U=0, E=0)
+2024-05-18 14:10:13.863 INFO  <tabla_plana - Seleccionar no-agregados> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=31248, W=20832, U=0, E=0)
+2024-05-18 14:10:13.869 INFO  <tabla_plana - Eliminar separador miles> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=20832, W=20832, U=0, E=0)
+2024-05-18 14:10:13.875 INFO  <tabla_plana - Seleccionar no-NULL> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=20832, W=20088, U=0, E=0)
+2024-05-18 14:10:13.902 INFO  <tabla_plana - Sort rows> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=20088, W=20088, U=0, E=0)
+2024-05-18 14:10:13.913 INFO  <tabla_plana - Row denormaliser> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=20088, W=10044, U=0, E=0)
+2024-05-18 14:10:13.918 INFO  <tabla_plana - Calcular habitantes> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=10044, W=10044, U=0, E=0)
+2024-05-18 14:10:13.921 INFO  <tabla_plana - cod_habitantes> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=10044, W=10044, U=0, E=0)
+2024-05-18 14:10:13.925 INFO  <tabla_plana - cod+municipio> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=10044, W=10044, U=0, E=0)
+2024-05-18 14:10:13.934 INFO  <tabla_plana - Sort rows 2> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=10044, W=7, U=0, E=0)
+2024-05-18 14:10:14.241 INFO  <tabla_plana - Merge-join> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=16, W=7, U=0, E=0)
+2024-05-18 14:10:14.244 INFO  <tabla_plana - Sort rows 3 > [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=7, W=7, U=0, E=0)
+2024-05-18 14:10:14.551 INFO  <tabla_plana - Merge-join 2> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=8138, W=6, U=0, E=0)
+2024-05-18 14:10:14.554 INFO  <tabla_plana - nivel_habitantes> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=6, W=6, U=0, E=0)
+2024-05-18 14:10:14.558 INFO  <tabla_plana - Select values> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=6, W=6, U=0, E=0)
+2024-05-18 14:10:14.565 INFO  <tabla_plana - Table output> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=0, O=6, R=6, W=6, U=0, E=0)
+2024-05-18 14:11:06.264 INFO  <Thread-518> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Iniciado despacho de la transformaci�n [tabla_plana]
+2024-05-18 14:11:06.302 INFO  <init of Table output.0 (Thread-538)> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Connected to database [burgos-miguel] (commit=1000)
+2024-05-18 14:11:06.306 INFO  <tabla_plana - Burgos> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Header row skipped in file 'C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\2862.csv'
+2024-05-18 14:11:06.306 INFO  <tabla_plana - municipios> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Header row skipped in file 'C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\datos-comunes\municipios.csv'
+2024-05-18 14:11:06.306 INFO  <tabla_plana - cod-habitantes> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Header row skipped in file 'C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\datos-comunes\cod-habitantes.csv'
+2024-05-18 14:11:06.307 INFO  <tabla_plana - cod-habitantes> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=10, O=0, R=0, W=9, U=0, E=0)
+2024-05-18 14:11:06.322 INFO  <tabla_plana - municipios> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=8132, O=0, R=0, W=8131, U=0, E=0)
+2024-05-18 14:11:06.327 INFO  <tabla_plana - cod_municipio> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=8131, W=8131, U=0, E=0)
+2024-05-18 14:11:06.336 INFO  <tabla_plana - Sort rows 4> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=8131, W=8131, U=0, E=0)
+2024-05-18 14:11:06.343 INFO  <tabla_plana - Burgos> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=31249, O=0, R=0, W=31248, U=0, E=0)
+2024-05-18 14:11:06.355 INFO  <tabla_plana - Seleccionar no-agregados> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=31248, W=20832, U=0, E=0)
+2024-05-18 14:11:06.359 INFO  <tabla_plana - Eliminar separador miles> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=20832, W=20832, U=0, E=0)
+2024-05-18 14:11:06.364 INFO  <tabla_plana - Seleccionar no-NULL> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=20832, W=20088, U=0, E=0)
+2024-05-18 14:11:06.390 INFO  <tabla_plana - Sort rows> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=20088, W=20088, U=0, E=0)
+2024-05-18 14:11:06.404 INFO  <tabla_plana - Row denormaliser> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=20088, W=10044, U=0, E=0)
+2024-05-18 14:11:06.410 INFO  <tabla_plana - Calcular habitantes> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=10044, W=10044, U=0, E=0)
+2024-05-18 14:11:06.416 INFO  <tabla_plana - cod_habitantes> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=10044, W=10044, U=0, E=0)
+2024-05-18 14:11:06.420 INFO  <tabla_plana - cod+municipio> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=10044, W=10044, U=0, E=0)
+2024-05-18 14:11:06.428 INFO  <tabla_plana - Sort rows 2> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=10044, W=7, U=0, E=0)
+2024-05-18 14:11:06.737 INFO  <tabla_plana - Merge-join> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=16, W=7, U=0, E=0)
+2024-05-18 14:11:06.741 INFO  <tabla_plana - Sort rows 3 > [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=7, W=7, U=0, E=0)
+2024-05-18 14:11:07.048 INFO  <tabla_plana - Merge-join 2> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=8138, W=6, U=0, E=0)
+2024-05-18 14:11:07.052 INFO  <tabla_plana - nivel_habitantes> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=6, W=6, U=0, E=0)
+2024-05-18 14:11:07.056 INFO  <tabla_plana - Select values> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=6, W=6, U=0, E=0)
+2024-05-18 14:11:07.062 INFO  <tabla_plana - Table output> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\tabla_plana.ktr]  Procesamiento finalizado (I=0, O=6, R=6, W=6, U=0, E=0)

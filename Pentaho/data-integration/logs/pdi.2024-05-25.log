@@ -1,0 +1,42 @@
+2024-05-25 20:32:29.687 INFO  <Thread-29> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  Iniciado despacho de la transformaci�n [generar_dimension_hechos]
+2024-05-25 20:32:30.189 INFO  <init of Salida Tabla.0 (Thread-34)> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  Connected to database [burgos-miguel] (commit=1000)
+2024-05-25 20:32:30.476 INFO  <generar_dimension_hechos - Entrada Tabla Plana> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  Finished reading query, closing connection
+2024-05-25 20:32:30.488 INFO  <generar_dimension_hechos - Entrada Tabla Plana> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  Procesamiento finalizado (I=371, O=0, R=0, W=371, U=0, E=0)
+2024-05-25 20:32:30.575 INFO  <generar_dimension_hechos - lookup-cuando> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  Procesamiento finalizado (I=371, O=0, R=371, W=371, U=0, E=0)
+2024-05-25 20:32:30.602 INFO  <generar_dimension_hechos - lookup-donde> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  Procesamiento finalizado (I=371, O=0, R=371, W=371, U=0, E=0)
+2024-05-25 20:32:30.608 INFO  <generar_dimension_hechos - Selecciona/Renombra valores> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  Procesamiento finalizado (I=0, O=0, R=371, W=371, U=0, E=0)
+2024-05-25 20:32:30.634 ERROR <generar_dimension_hechos - Salida Tabla> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  Unexpected batch update error committing the database connection.
+2024-05-25 20:32:30.635 ERROR <generar_dimension_hechos - Salida Tabla> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  org.pentaho.di.core.exception.KettleDatabaseBatchException: 
+Error updating batch
+Batch entry 0 INSERT INTO "public".fact_padron (cuando_miguel_key, donde_miguel_key, hombres, mujeres, superficie_ha) VALUES ( 1,  1,  18.0,  19.0,  3507.3063) was aborted: ERROR: llave duplicada viola restricción de unicidad «fact_padron_pkey»
+  Detail: Ya existe la llave (cuando_miguel_key, donde_miguel_key)=(1, 1).  Call getNextException to see other errors in the batch.
+
+	at org.pentaho.di.core.database.Database.createKettleDatabaseBatchException(Database.java:1440)
+	at org.pentaho.di.core.database.Database.emptyAndCommit(Database.java:1429)
+	at org.pentaho.di.trans.steps.tableoutput.TableOutput.dispose(TableOutput.java:590)
+	at org.pentaho.di.trans.step.RunThread.run(RunThread.java:97)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+Caused by: java.sql.BatchUpdateException: Batch entry 0 INSERT INTO "public".fact_padron (cuando_miguel_key, donde_miguel_key, hombres, mujeres, superficie_ha) VALUES ( 1,  1,  18.0,  19.0,  3507.3063) was aborted: ERROR: llave duplicada viola restricción de unicidad «fact_padron_pkey»
+  Detail: Ya existe la llave (cuando_miguel_key, donde_miguel_key)=(1, 1).  Call getNextException to see other errors in the batch.
+	at org.postgresql.jdbc.BatchResultHandler.handleError(BatchResultHandler.java:169)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2285)
+	at org.postgresql.core.v3.QueryExecutorImpl.flushIfDeadlockRisk(QueryExecutorImpl.java:1403)
+	at org.postgresql.core.v3.QueryExecutorImpl.sendQuery(QueryExecutorImpl.java:1428)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:506)
+	at org.postgresql.jdbc.PgStatement.internalExecuteBatch(PgStatement.java:878)
+	at org.postgresql.jdbc.PgStatement.executeBatch(PgStatement.java:901)
+	at org.postgresql.jdbc.PgPreparedStatement.executeBatch(PgPreparedStatement.java:1644)
+	at org.pentaho.di.core.database.Database.emptyAndCommit(Database.java:1416)
+	... 3 more
+Caused by: org.postgresql.util.PSQLException: ERROR: llave duplicada viola restricción de unicidad «fact_padron_pkey»
+  Detail: Ya existe la llave (cuando_miguel_key, donde_miguel_key)=(1, 1).
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2552)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2284)
+	... 10 more
+
+2024-05-25 20:32:30.637 INFO  <generar_dimension_hechos - Salida Tabla> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  Procesamiento finalizado (I=0, O=0, R=371, W=0, U=0, E=1)
+2024-05-25 20:32:30.639 ERROR <generar_dimension_hechos - Salida Tabla> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  Errores detectados!
+2024-05-25 20:32:30.640 ERROR <generar_dimension_hechos - Salida Tabla> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  Errores detectados!
+2024-05-25 20:32:30.648 ERROR <generar_dimension_hechos - Salida Tabla> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  Errores detectados!
+2024-05-25 20:32:30.662 WARN  <generar_dimension_hechos - Salida Tabla> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  Transformaci�n detectada 
+2024-05-25 20:32:30.662 WARN  <generar_dimension_hechos - Salida Tabla> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  Transformaci�n est� matando los otros pasos!

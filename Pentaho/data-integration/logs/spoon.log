@@ -1,0 +1,517 @@
+Graphics2D from BufferedImage lacks BUFFERED_IMAGE hint
+2024/05/29 16:07:05 - Spoon - Transformaci�n abierta.
+2024/05/29 16:07:05 - Spoon - Ejecutando transformaci�n [tabla_plana]...
+2024/05/29 16:07:05 - Spoon - Se ha iniciado la ejecuci�n de la transformaci�n.
+2024/05/29 16:07:06 - tabla_plana - Iniciado despacho de la transformaci�n [tabla_plana]
+2024/05/29 16:07:06 - Table output.0 - Connected to database [burgos-miguel] (commit=1000)
+2024/05/29 16:07:06 - Burgos.0 - Header row skipped in file 'C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\2862.csv'
+2024/05/29 16:07:06 - cod-habitantes.0 - Header row skipped in file 'C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\datos-comunes\cod-habitantes.csv'
+2024/05/29 16:07:06 - municipios.0 - Header row skipped in file 'C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\datos-comunes\municipios.csv'
+2024/05/29 16:07:06 - cod-habitantes.0 - Procesamiento finalizado (I=10, O=0, R=0, W=9, U=0, E=0)
+2024/05/29 16:07:06 - municipios.0 - Procesamiento finalizado (I=8132, O=0, R=0, W=8131, U=0, E=0)
+2024/05/29 16:07:06 - cod_municipio.0 - Procesamiento finalizado (I=0, O=0, R=8131, W=8131, U=0, E=0)
+2024/05/29 16:07:06 - Sort rows 4.0 - Procesamiento finalizado (I=0, O=0, R=8131, W=8131, U=0, E=0)
+2024/05/29 16:07:06 - Burgos.0 - Procesamiento finalizado (I=31249, O=0, R=0, W=31248, U=0, E=0)
+2024/05/29 16:07:06 - Seleccionar no-agregados.0 - Procesamiento finalizado (I=0, O=0, R=31248, W=20832, U=0, E=0)
+2024/05/29 16:07:06 - Eliminar separador miles.0 - Procesamiento finalizado (I=0, O=0, R=20832, W=20832, U=0, E=0)
+2024/05/29 16:07:06 - Seleccionar no-NULL.0 - Procesamiento finalizado (I=0, O=0, R=20832, W=20088, U=0, E=0)
+2024/05/29 16:07:06 - Sort rows.0 - Procesamiento finalizado (I=0, O=0, R=20088, W=20088, U=0, E=0)
+2024/05/29 16:07:06 - Row denormaliser.0 - Procesamiento finalizado (I=0, O=0, R=20088, W=10044, U=0, E=0)
+2024/05/29 16:07:07 - Calcular habitantes.0 - Procesamiento finalizado (I=0, O=0, R=10044, W=10044, U=0, E=0)
+2024/05/29 16:07:07 - cod_habitantes.0 - Procesamiento finalizado (I=0, O=0, R=10044, W=10044, U=0, E=0)
+2024/05/29 16:07:07 - cod+municipio.0 - Procesamiento finalizado (I=0, O=0, R=10044, W=10044, U=0, E=0)
+2024/05/29 16:07:07 - Sort rows 2.0 - Procesamiento finalizado (I=0, O=0, R=10044, W=10044, U=0, E=0)
+2024/05/29 16:07:07 - Merge-join.0 - Procesamiento finalizado (I=0, O=0, R=10053, W=10044, U=0, E=0)
+2024/05/29 16:07:07 - Sort rows 3 .0 - Procesamiento finalizado (I=0, O=0, R=10044, W=10044, U=0, E=0)
+2024/05/29 16:07:07 - Merge-join 2.0 - Procesamiento finalizado (I=0, O=0, R=18175, W=10017, U=0, E=0)
+2024/05/29 16:07:07 - nivel_habitantes.0 - Procesamiento finalizado (I=0, O=0, R=10017, W=10017, U=0, E=0)
+2024/05/29 16:07:07 - Number range.0 - Procesamiento finalizado (I=0, O=0, R=10017, W=10017, U=0, E=0)
+2024/05/29 16:07:07 - Select values.0 - Procesamiento finalizado (I=0, O=0, R=10017, W=10017, U=0, E=0)
+2024/05/29 16:07:07 - Table output.0 - Procesamiento finalizado (I=0, O=10017, R=10017, W=10017, U=0, E=0)
+2024/05/29 16:07:07 - Spoon - La transformaci�n ha finalizado!!
+2024/05/29 16:10:07 - Spoon - Transformaci�n abierta.
+2024/05/29 16:10:07 - Spoon - Ejecutando transformaci�n [tabla_plana]...
+2024/05/29 16:10:07 - Spoon - Se ha iniciado la ejecuci�n de la transformaci�n.
+2024/05/29 16:10:07 - tabla_plana - Iniciado despacho de la transformaci�n [tabla_plana]
+2024/05/29 16:10:07 - Table output.0 - Connected to database [burgos-miguel] (commit=1000)
+2024/05/29 16:10:07 - Burgos.0 - Header row skipped in file 'C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\2862.csv'
+2024/05/29 16:10:07 - cod-habitantes.0 - Header row skipped in file 'C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\datos-comunes\cod-habitantes.csv'
+2024/05/29 16:10:07 - municipios.0 - Header row skipped in file 'C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\datos-comunes\municipios.csv'
+2024/05/29 16:10:07 - cod-habitantes.0 - Procesamiento finalizado (I=10, O=0, R=0, W=9, U=0, E=0)
+2024/05/29 16:10:07 - municipios.0 - Procesamiento finalizado (I=8132, O=0, R=0, W=8131, U=0, E=0)
+2024/05/29 16:10:07 - cod_municipio.0 - Procesamiento finalizado (I=0, O=0, R=8131, W=8131, U=0, E=0)
+2024/05/29 16:10:08 - Burgos.0 - Procesamiento finalizado (I=31249, O=0, R=0, W=31248, U=0, E=0)
+2024/05/29 16:10:08 - Sort rows 4.0 - Procesamiento finalizado (I=0, O=0, R=8131, W=8131, U=0, E=0)
+2024/05/29 16:10:08 - Seleccionar no-agregados.0 - Procesamiento finalizado (I=0, O=0, R=31248, W=20832, U=0, E=0)
+2024/05/29 16:10:08 - Eliminar separador miles.0 - Procesamiento finalizado (I=0, O=0, R=20832, W=20832, U=0, E=0)
+2024/05/29 16:10:08 - Seleccionar no-NULL.0 - Procesamiento finalizado (I=0, O=0, R=20832, W=20088, U=0, E=0)
+2024/05/29 16:10:08 - Sort rows.0 - Procesamiento finalizado (I=0, O=0, R=20088, W=20088, U=0, E=0)
+2024/05/29 16:10:08 - Row denormaliser.0 - Procesamiento finalizado (I=0, O=0, R=20088, W=10044, U=0, E=0)
+2024/05/29 16:10:08 - Calcular habitantes.0 - Procesamiento finalizado (I=0, O=0, R=10044, W=10044, U=0, E=0)
+2024/05/29 16:10:08 - cod_habitantes.0 - Procesamiento finalizado (I=0, O=0, R=10044, W=10044, U=0, E=0)
+2024/05/29 16:10:08 - cod+municipio.0 - Procesamiento finalizado (I=0, O=0, R=10044, W=10044, U=0, E=0)
+2024/05/29 16:10:08 - Sort rows 2.0 - Procesamiento finalizado (I=0, O=0, R=10044, W=10044, U=0, E=0)
+2024/05/29 16:10:08 - Merge-join.0 - Procesamiento finalizado (I=0, O=0, R=10053, W=10044, U=0, E=0)
+2024/05/29 16:10:08 - Sort rows 3 .0 - Procesamiento finalizado (I=0, O=0, R=10044, W=10044, U=0, E=0)
+2024/05/29 16:10:08 - Merge-join 2.0 - Procesamiento finalizado (I=0, O=0, R=18175, W=10017, U=0, E=0)
+2024/05/29 16:10:08 - nivel_habitantes.0 - Procesamiento finalizado (I=0, O=0, R=10017, W=10017, U=0, E=0)
+2024/05/29 16:10:08 - Number range.0 - Procesamiento finalizado (I=0, O=0, R=10017, W=10017, U=0, E=0)
+2024/05/29 16:10:08 - Select values.0 - Procesamiento finalizado (I=0, O=0, R=10017, W=10017, U=0, E=0)
+2024/05/29 16:10:08 - Table output.0 - Procesamiento finalizado (I=0, O=10017, R=10017, W=10017, U=0, E=0)
+2024/05/29 16:10:08 - Spoon - La transformaci�n ha finalizado!!
+2024/05/29 16:12:04 - Spoon - Transformaci�n abierta.
+2024/05/29 16:12:04 - Spoon - Ejecutando transformaci�n [tabla_plana]...
+2024/05/29 16:12:04 - Spoon - Se ha iniciado la ejecuci�n de la transformaci�n.
+2024/05/29 16:12:04 - tabla_plana - Iniciado despacho de la transformaci�n [tabla_plana]
+2024/05/29 16:12:04 - Table output.0 - Connected to database [burgos-miguel] (commit=1000)
+2024/05/29 16:12:04 - Burgos.0 - Header row skipped in file 'C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\2862.csv'
+2024/05/29 16:12:04 - municipios.0 - Header row skipped in file 'C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\datos-comunes\municipios.csv'
+2024/05/29 16:12:04 - cod-habitantes.0 - Header row skipped in file 'C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\datos-comunes\cod-habitantes.csv'
+2024/05/29 16:12:04 - cod-habitantes.0 - Procesamiento finalizado (I=10, O=0, R=0, W=9, U=0, E=0)
+2024/05/29 16:12:04 - municipios.0 - Procesamiento finalizado (I=8132, O=0, R=0, W=8131, U=0, E=0)
+2024/05/29 16:12:04 - cod_municipio.0 - Procesamiento finalizado (I=0, O=0, R=8131, W=8131, U=0, E=0)
+2024/05/29 16:12:04 - Burgos.0 - Procesamiento finalizado (I=31249, O=0, R=0, W=31248, U=0, E=0)
+2024/05/29 16:12:04 - Sort rows 4.0 - Procesamiento finalizado (I=0, O=0, R=8131, W=8131, U=0, E=0)
+2024/05/29 16:12:04 - Seleccionar no-agregados.0 - Procesamiento finalizado (I=0, O=0, R=31248, W=20832, U=0, E=0)
+2024/05/29 16:12:04 - Eliminar separador miles.0 - Procesamiento finalizado (I=0, O=0, R=20832, W=20832, U=0, E=0)
+2024/05/29 16:12:04 - Seleccionar no-NULL.0 - Procesamiento finalizado (I=0, O=0, R=20832, W=20088, U=0, E=0)
+2024/05/29 16:12:04 - Sort rows.0 - Procesamiento finalizado (I=0, O=0, R=20088, W=20088, U=0, E=0)
+2024/05/29 16:12:04 - Row denormaliser.0 - Procesamiento finalizado (I=0, O=0, R=20088, W=10044, U=0, E=0)
+2024/05/29 16:12:04 - Calcular habitantes.0 - Procesamiento finalizado (I=0, O=0, R=10044, W=10044, U=0, E=0)
+2024/05/29 16:12:04 - cod_habitantes.0 - Procesamiento finalizado (I=0, O=0, R=10044, W=10044, U=0, E=0)
+2024/05/29 16:12:04 - cod+municipio.0 - Procesamiento finalizado (I=0, O=0, R=10044, W=10044, U=0, E=0)
+2024/05/29 16:12:04 - Sort rows 2.0 - Procesamiento finalizado (I=0, O=0, R=10044, W=10044, U=0, E=0)
+2024/05/29 16:12:05 - Merge-join.0 - Procesamiento finalizado (I=0, O=0, R=10053, W=10044, U=0, E=0)
+2024/05/29 16:12:05 - Sort rows 3 .0 - Procesamiento finalizado (I=0, O=0, R=10044, W=10044, U=0, E=0)
+2024/05/29 16:12:05 - Merge-join 2.0 - Procesamiento finalizado (I=0, O=0, R=18175, W=10017, U=0, E=0)
+2024/05/29 16:12:05 - nivel_habitantes.0 - Procesamiento finalizado (I=0, O=0, R=10017, W=10017, U=0, E=0)
+2024/05/29 16:12:05 - Number range.0 - Procesamiento finalizado (I=0, O=0, R=10017, W=10017, U=0, E=0)
+2024/05/29 16:12:05 - Select values.0 - Procesamiento finalizado (I=0, O=0, R=10017, W=10017, U=0, E=0)
+2024/05/29 16:12:05 - Table output.0 - Procesamiento finalizado (I=0, O=10017, R=10017, W=10017, U=0, E=0)
+2024/05/29 16:12:05 - Spoon - La transformaci�n ha finalizado!!
+2024/05/29 16:13:47 - Spoon - Transformaci�n abierta.
+2024/05/29 16:13:47 - Spoon - Ejecutando transformaci�n [tabla_plana]...
+2024/05/29 16:13:47 - Spoon - Se ha iniciado la ejecuci�n de la transformaci�n.
+2024/05/29 16:13:47 - tabla_plana - Iniciado despacho de la transformaci�n [tabla_plana]
+2024/05/29 16:13:47 - Table output.0 - Connected to database [burgos-miguel] (commit=1000)
+2024/05/29 16:13:47 - Burgos.0 - Header row skipped in file 'C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\2862.csv'
+2024/05/29 16:13:47 - cod-habitantes.0 - Header row skipped in file 'C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\datos-comunes\cod-habitantes.csv'
+2024/05/29 16:13:47 - municipios.0 - Header row skipped in file 'C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\datos-comunes\municipios.csv'
+2024/05/29 16:13:47 - cod-habitantes.0 - Procesamiento finalizado (I=10, O=0, R=0, W=9, U=0, E=0)
+2024/05/29 16:13:47 - municipios.0 - Procesamiento finalizado (I=8132, O=0, R=0, W=8131, U=0, E=0)
+2024/05/29 16:13:47 - cod_municipio.0 - Procesamiento finalizado (I=0, O=0, R=8131, W=8131, U=0, E=0)
+2024/05/29 16:13:47 - Burgos.0 - Procesamiento finalizado (I=31249, O=0, R=0, W=31248, U=0, E=0)
+2024/05/29 16:13:47 - Sort rows 4.0 - Procesamiento finalizado (I=0, O=0, R=8131, W=8131, U=0, E=0)
+2024/05/29 16:13:47 - Seleccionar no-agregados.0 - Procesamiento finalizado (I=0, O=0, R=31248, W=20832, U=0, E=0)
+2024/05/29 16:13:47 - Eliminar separador miles.0 - Procesamiento finalizado (I=0, O=0, R=20832, W=20832, U=0, E=0)
+2024/05/29 16:13:47 - Seleccionar no-NULL.0 - Procesamiento finalizado (I=0, O=0, R=20832, W=20088, U=0, E=0)
+2024/05/29 16:13:47 - Sort rows.0 - Procesamiento finalizado (I=0, O=0, R=20088, W=20088, U=0, E=0)
+2024/05/29 16:13:47 - Row denormaliser.0 - Procesamiento finalizado (I=0, O=0, R=20088, W=10044, U=0, E=0)
+2024/05/29 16:13:47 - Calcular habitantes.0 - Procesamiento finalizado (I=0, O=0, R=10044, W=10044, U=0, E=0)
+2024/05/29 16:13:47 - cod_habitantes.0 - Procesamiento finalizado (I=0, O=0, R=10044, W=10044, U=0, E=0)
+2024/05/29 16:13:47 - cod+municipio.0 - Procesamiento finalizado (I=0, O=0, R=10044, W=10044, U=0, E=0)
+2024/05/29 16:13:47 - Sort rows 2.0 - Procesamiento finalizado (I=0, O=0, R=10044, W=10044, U=0, E=0)
+2024/05/29 16:13:47 - Merge-join.0 - Procesamiento finalizado (I=0, O=0, R=10053, W=10044, U=0, E=0)
+2024/05/29 16:13:47 - Sort rows 3 .0 - Procesamiento finalizado (I=0, O=0, R=10044, W=10044, U=0, E=0)
+2024/05/29 16:13:48 - Merge-join 2.0 - Procesamiento finalizado (I=0, O=0, R=18175, W=10017, U=0, E=0)
+2024/05/29 16:13:48 - nivel_habitantes.0 - Procesamiento finalizado (I=0, O=0, R=10017, W=10017, U=0, E=0)
+2024/05/29 16:13:48 - Number range.0 - Procesamiento finalizado (I=0, O=0, R=10017, W=10017, U=0, E=0)
+2024/05/29 16:13:48 - Select values.0 - Procesamiento finalizado (I=0, O=0, R=10017, W=10017, U=0, E=0)
+2024/05/29 16:13:48 - Table output.0 - Procesamiento finalizado (I=0, O=10017, R=10017, W=10017, U=0, E=0)
+2024/05/29 16:13:48 - Spoon - La transformaci�n ha finalizado!!
+2024/05/29 16:16:20 - Spoon - Transformaci�n abierta.
+2024/05/29 16:16:20 - Spoon - Ejecutando transformaci�n [tabla_plana]...
+2024/05/29 16:16:20 - Spoon - Se ha iniciado la ejecuci�n de la transformaci�n.
+2024/05/29 16:16:20 - tabla_plana - Iniciado despacho de la transformaci�n [tabla_plana]
+2024/05/29 16:16:20 - Table output.0 - Connected to database [burgos-miguel] (commit=1000)
+2024/05/29 16:16:20 - Burgos.0 - Header row skipped in file 'C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\2862.csv'
+2024/05/29 16:16:20 - municipios.0 - Header row skipped in file 'C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\datos-comunes\municipios.csv'
+2024/05/29 16:16:20 - cod-habitantes.0 - Header row skipped in file 'C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\datos-comunes\cod-habitantes.csv'
+2024/05/29 16:16:20 - cod-habitantes.0 - Procesamiento finalizado (I=10, O=0, R=0, W=9, U=0, E=0)
+2024/05/29 16:16:20 - municipios.0 - Procesamiento finalizado (I=8132, O=0, R=0, W=8131, U=0, E=0)
+2024/05/29 16:16:20 - cod_municipio.0 - Procesamiento finalizado (I=0, O=0, R=8131, W=8131, U=0, E=0)
+2024/05/29 16:16:20 - Sort rows 4.0 - Procesamiento finalizado (I=0, O=0, R=8131, W=8131, U=0, E=0)
+2024/05/29 16:16:20 - Burgos.0 - Procesamiento finalizado (I=31249, O=0, R=0, W=31248, U=0, E=0)
+2024/05/29 16:16:20 - Seleccionar no-agregados.0 - Procesamiento finalizado (I=0, O=0, R=31248, W=20832, U=0, E=0)
+2024/05/29 16:16:20 - Eliminar separador miles.0 - Procesamiento finalizado (I=0, O=0, R=20832, W=20832, U=0, E=0)
+2024/05/29 16:16:20 - Seleccionar no-NULL.0 - Procesamiento finalizado (I=0, O=0, R=20832, W=20088, U=0, E=0)
+2024/05/29 16:16:20 - Sort rows.0 - Procesamiento finalizado (I=0, O=0, R=20088, W=20088, U=0, E=0)
+2024/05/29 16:16:20 - Row denormaliser.0 - Procesamiento finalizado (I=0, O=0, R=20088, W=10044, U=0, E=0)
+2024/05/29 16:16:20 - Calcular habitantes.0 - Procesamiento finalizado (I=0, O=0, R=10044, W=10044, U=0, E=0)
+2024/05/29 16:16:20 - cod_habitantes.0 - Procesamiento finalizado (I=0, O=0, R=10044, W=10044, U=0, E=0)
+2024/05/29 16:16:20 - cod+municipio.0 - Procesamiento finalizado (I=0, O=0, R=10044, W=10044, U=0, E=0)
+2024/05/29 16:16:20 - Sort rows 2.0 - Procesamiento finalizado (I=0, O=0, R=10044, W=10044, U=0, E=0)
+2024/05/29 16:16:21 - Merge-join.0 - Procesamiento finalizado (I=0, O=0, R=10053, W=10044, U=0, E=0)
+2024/05/29 16:16:21 - Select values.0 - ERROR (version 9.4.0.0-343, build 0.0 from 2022-11-08 07.50.27 by buildguy) : No se ha podido encontrar el campo '﻿Municipios' en la fila!
+2024/05/29 16:16:21 - Number range.0 - Procesamiento finalizado (I=0, O=0, R=412, W=412, U=0, E=0)
+2024/05/29 16:16:21 - Sort rows 3 .0 - Procesamiento finalizado (I=0, O=0, R=10044, W=4819, U=0, E=0)
+2024/05/29 16:16:21 - nivel_habitantes.0 - Procesamiento finalizado (I=0, O=0, R=822, W=822, U=0, E=0)
+2024/05/29 16:16:21 - Select values.0 - Procesamiento finalizado (I=0, O=0, R=1, W=0, U=0, E=1)
+2024/05/29 16:16:21 - Merge-join 2.0 - Procesamiento finalizado (I=0, O=0, R=2602, W=1341, U=0, E=0)
+2024/05/29 16:16:21 - tabla_plana - Transformaci�n detectada 
+2024/05/29 16:16:21 - tabla_plana - Transformaci�n est� matando los otros pasos!
+2024/05/29 16:16:21 - tabla_plana - ERROR (version 9.4.0.0-343, build 0.0 from 2022-11-08 07.50.27 by buildguy) : Errores detectados!
+2024/05/29 16:16:21 - Spoon - La transformaci�n ha finalizado!!
+2024/05/29 16:16:21 - tabla_plana - ERROR (version 9.4.0.0-343, build 0.0 from 2022-11-08 07.50.27 by buildguy) : Errores detectados!
+2024/05/29 16:16:21 - tabla_plana - ERROR (version 9.4.0.0-343, build 0.0 from 2022-11-08 07.50.27 by buildguy) : Errores detectados!
+2024/05/29 16:17:21 - Spoon - Transformaci�n abierta.
+2024/05/29 16:17:21 - Spoon - Ejecutando transformaci�n [tabla_plana]...
+2024/05/29 16:17:21 - Spoon - Se ha iniciado la ejecuci�n de la transformaci�n.
+2024/05/29 16:17:21 - tabla_plana - Iniciado despacho de la transformaci�n [tabla_plana]
+2024/05/29 16:17:21 - Table output.0 - Connected to database [burgos-miguel] (commit=1000)
+2024/05/29 16:17:21 - Burgos.0 - Header row skipped in file 'C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\2862.csv'
+2024/05/29 16:17:21 - cod-habitantes.0 - Header row skipped in file 'C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\datos-comunes\cod-habitantes.csv'
+2024/05/29 16:17:21 - municipios.0 - Header row skipped in file 'C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\datos-comunes\municipios.csv'
+2024/05/29 16:17:21 - cod-habitantes.0 - Procesamiento finalizado (I=10, O=0, R=0, W=9, U=0, E=0)
+2024/05/29 16:17:21 - municipios.0 - Procesamiento finalizado (I=8132, O=0, R=0, W=8131, U=0, E=0)
+2024/05/29 16:17:21 - cod_municipio.0 - Procesamiento finalizado (I=0, O=0, R=8131, W=8131, U=0, E=0)
+2024/05/29 16:17:21 - Sort rows 4.0 - Procesamiento finalizado (I=0, O=0, R=8131, W=8131, U=0, E=0)
+2024/05/29 16:17:21 - Burgos.0 - Procesamiento finalizado (I=31249, O=0, R=0, W=31248, U=0, E=0)
+2024/05/29 16:17:21 - Seleccionar no-agregados.0 - Procesamiento finalizado (I=0, O=0, R=31248, W=20832, U=0, E=0)
+2024/05/29 16:17:21 - Eliminar separador miles.0 - Procesamiento finalizado (I=0, O=0, R=20832, W=20832, U=0, E=0)
+2024/05/29 16:17:21 - Seleccionar no-NULL.0 - Procesamiento finalizado (I=0, O=0, R=20832, W=20088, U=0, E=0)
+2024/05/29 16:17:21 - Sort rows.0 - Procesamiento finalizado (I=0, O=0, R=20088, W=20088, U=0, E=0)
+2024/05/29 16:17:21 - Row denormaliser.0 - Procesamiento finalizado (I=0, O=0, R=20088, W=10044, U=0, E=0)
+2024/05/29 16:17:21 - Calcular habitantes.0 - Procesamiento finalizado (I=0, O=0, R=10044, W=10044, U=0, E=0)
+2024/05/29 16:17:21 - cod_habitantes.0 - Procesamiento finalizado (I=0, O=0, R=10044, W=10044, U=0, E=0)
+2024/05/29 16:17:21 - cod+municipio.0 - Procesamiento finalizado (I=0, O=0, R=10044, W=10044, U=0, E=0)
+2024/05/29 16:17:21 - Sort rows 2.0 - Procesamiento finalizado (I=0, O=0, R=10044, W=10044, U=0, E=0)
+2024/05/29 16:17:21 - Merge-join.0 - Procesamiento finalizado (I=0, O=0, R=10053, W=10044, U=0, E=0)
+2024/05/29 16:17:21 - Sort rows 3 .0 - Procesamiento finalizado (I=0, O=0, R=10044, W=10044, U=0, E=0)
+2024/05/29 16:17:21 - Merge-join 2.0 - Procesamiento finalizado (I=0, O=0, R=18175, W=10017, U=0, E=0)
+2024/05/29 16:17:21 - nivel_habitantes.0 - Procesamiento finalizado (I=0, O=0, R=10017, W=10017, U=0, E=0)
+2024/05/29 16:17:21 - Number range.0 - Procesamiento finalizado (I=0, O=0, R=5009, W=5009, U=0, E=0)
+2024/05/29 16:17:21 - Select values.0 - Procesamiento finalizado (I=0, O=0, R=10017, W=10017, U=0, E=0)
+2024/05/29 16:17:21 - Table output.0 - Procesamiento finalizado (I=0, O=10017, R=10017, W=10017, U=0, E=0)
+2024/05/29 16:17:21 - Spoon - La transformaci�n ha finalizado!!
+2024/05/29 16:24:29 - Spoon - Transformaci�n abierta.
+2024/05/29 16:24:29 - Spoon - Ejecutando transformaci�n [crear_ft_hechos]...
+2024/05/29 16:24:29 - Spoon - Se ha iniciado la ejecuci�n de la transformaci�n.
+2024/05/29 16:24:29 - crear_ft_hechos - Iniciado despacho de la transformaci�n [crear_ft_hechos]
+2024/05/29 16:24:29 - Ejecutar script SQL.0 - Terminado la lectura de la consulta, cerrando conexi�n.
+2024/05/29 16:24:29 - Ejecutar script SQL.0 - Procesamiento finalizado (I=0, O=0, R=0, W=1, U=0, E=0)
+2024/05/29 16:24:29 - Spoon - La transformaci�n ha finalizado!!
+2024/05/29 16:24:35 - Spoon - Transformaci�n abierta.
+2024/05/29 16:24:35 - Spoon - Ejecutando transformaci�n [generar_dimension_hechos]...
+2024/05/29 16:24:35 - Spoon - Se ha iniciado la ejecuci�n de la transformaci�n.
+2024/05/29 16:24:35 - generar_dimension_hechos - Iniciado despacho de la transformaci�n [generar_dimension_hechos]
+2024/05/29 16:24:35 - Salida Tabla.0 - Connected to database [burgos-miguel] (commit=1000)
+2024/05/29 16:24:35 - Salida Tabla.0 - ERROR (version 9.4.0.0-343, build 0.0 from 2022-11-08 07.50.27 by buildguy) : Because of an error, this step can't continue: 
+2024/05/29 16:24:36 - Salida Tabla.0 - ERROR (version 9.4.0.0-343, build 0.0 from 2022-11-08 07.50.27 by buildguy) : org.pentaho.di.core.exception.KettleException: 
+2024/05/29 16:24:36 - Salida Tabla.0 - Error batch inserting rows into table [fact_padron].
+2024/05/29 16:24:36 - Salida Tabla.0 - Errors encountered (first 10):
+2024/05/29 16:24:36 - Salida Tabla.0 - ERROR: llave duplicada viola restricción de unicidad «fact_padron_pkey»
+  Detail: Ya existe la llave (cuando_miguel_key, donde_miguel_key)=(1, 1).
+2024/05/29 16:24:36 - Salida Tabla.0 - 
+2024/05/29 16:24:36 - Salida Tabla.0 - 
+2024/05/29 16:24:36 - Salida Tabla.0 - Error updating batch
+2024/05/29 16:24:36 - Salida Tabla.0 - Batch entry 372 INSERT INTO "public".fact_padron (cuando_miguel_key, donde_miguel_key, hombres, mujeres, superficie_ha) VALUES ( 1,  1,  18.0,  19.0,  3507.3063) was aborted: ERROR: llave duplicada viola restricción de unicidad «fact_padron_pkey»
+  Detail: Ya existe la llave (cuando_miguel_key, donde_miguel_key)=(1, 1).  Call getNextException to see other errors in the batch.
+2024/05/29 16:24:36 - Salida Tabla.0 - 
+2024/05/29 16:24:36 - Salida Tabla.0 - 
+2024/05/29 16:24:36 - Salida Tabla.0 - 	at org.pentaho.di.trans.steps.tableoutput.TableOutput.writeToTable(TableOutput.java:348)
+2024/05/29 16:24:36 - Salida Tabla.0 - 	at org.pentaho.di.trans.steps.tableoutput.TableOutput.processRow(TableOutput.java:125)
+2024/05/29 16:24:36 - Salida Tabla.0 - 	at org.pentaho.di.trans.step.RunThread.run(RunThread.java:62)
+2024/05/29 16:24:36 - Salida Tabla.0 - 	at java.base/java.lang.Thread.run(Thread.java:1583)
+2024/05/29 16:24:36 - Salida Tabla.0 - Caused by: org.pentaho.di.core.exception.KettleDatabaseBatchException: 
+2024/05/29 16:24:36 - Salida Tabla.0 - Error updating batch
+2024/05/29 16:24:36 - Salida Tabla.0 - Batch entry 372 INSERT INTO "public".fact_padron (cuando_miguel_key, donde_miguel_key, hombres, mujeres, superficie_ha) VALUES ( 1,  1,  18.0,  19.0,  3507.3063) was aborted: ERROR: llave duplicada viola restricción de unicidad «fact_padron_pkey»
+  Detail: Ya existe la llave (cuando_miguel_key, donde_miguel_key)=(1, 1).  Call getNextException to see other errors in the batch.
+2024/05/29 16:24:36 - Salida Tabla.0 - 
+2024/05/29 16:24:36 - Salida Tabla.0 - 	at org.pentaho.di.core.database.Database.createKettleDatabaseBatchException(Database.java:1440)
+2024/05/29 16:24:36 - Salida Tabla.0 - 	at org.pentaho.di.trans.steps.tableoutput.TableOutput.writeToTable(TableOutput.java:295)
+2024/05/29 16:24:36 - Salida Tabla.0 - 	... 3 more
+2024/05/29 16:24:36 - Salida Tabla.0 - Caused by: java.sql.BatchUpdateException: Batch entry 372 INSERT INTO "public".fact_padron (cuando_miguel_key, donde_miguel_key, hombres, mujeres, superficie_ha) VALUES ( 1,  1,  18.0,  19.0,  3507.3063) was aborted: ERROR: llave duplicada viola restricción de unicidad «fact_padron_pkey»
+  Detail: Ya existe la llave (cuando_miguel_key, donde_miguel_key)=(1, 1).  Call getNextException to see other errors in the batch.
+2024/05/29 16:24:36 - Salida Tabla.0 - 	at org.postgresql.jdbc.BatchResultHandler.handleError(BatchResultHandler.java:169)
+2024/05/29 16:24:36 - Salida Tabla.0 - 	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2285)
+2024/05/29 16:24:36 - Salida Tabla.0 - 	at org.postgresql.core.v3.QueryExecutorImpl.flushIfDeadlockRisk(QueryExecutorImpl.java:1403)
+2024/05/29 16:24:36 - Salida Tabla.0 - 	at org.postgresql.core.v3.QueryExecutorImpl.sendQuery(QueryExecutorImpl.java:1428)
+2024/05/29 16:24:36 - Salida Tabla.0 - 	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:506)
+2024/05/29 16:24:36 - Salida Tabla.0 - 	at org.postgresql.jdbc.PgStatement.internalExecuteBatch(PgStatement.java:878)
+2024/05/29 16:24:36 - Salida Tabla.0 - 	at org.postgresql.jdbc.PgStatement.executeBatch(PgStatement.java:901)
+2024/05/29 16:24:36 - Salida Tabla.0 - 	at org.postgresql.jdbc.PgPreparedStatement.executeBatch(PgPreparedStatement.java:1644)
+2024/05/29 16:24:36 - Salida Tabla.0 - 	at org.pentaho.di.trans.steps.tableoutput.TableOutput.writeToTable(TableOutput.java:291)
+2024/05/29 16:24:36 - Salida Tabla.0 - 	... 3 more
+2024/05/29 16:24:36 - Salida Tabla.0 - Caused by: org.postgresql.util.PSQLException: ERROR: llave duplicada viola restricción de unicidad «fact_padron_pkey»
+  Detail: Ya existe la llave (cuando_miguel_key, donde_miguel_key)=(1, 1).
+2024/05/29 16:24:36 - Salida Tabla.0 - 	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2552)
+2024/05/29 16:24:36 - Salida Tabla.0 - 	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2284)
+2024/05/29 16:24:36 - Salida Tabla.0 - 	... 10 more
+2024/05/29 16:24:36 - lookup-donde.0 - Procesamiento finalizado (I=1449, O=0, R=1449, W=1448, U=0, E=0)
+2024/05/29 16:24:36 - lookup-cuando.0 - Procesamiento finalizado (I=1906, O=0, R=1939, W=1938, U=0, E=0)
+2024/05/29 16:24:36 - Entrada Tabla Plana.0 - Finished reading query, closing connection
+2024/05/29 16:24:36 - Selecciona/Renombra valores.0 - Procesamiento finalizado (I=0, O=0, R=1345, W=1345, U=0, E=0)
+2024/05/29 16:24:36 - Entrada Tabla Plana.0 - Procesamiento finalizado (I=11837, O=0, R=0, W=11836, U=0, E=0)
+2024/05/29 16:24:36 - Salida Tabla.0 - Procesamiento finalizado (I=0, O=999, R=1000, W=0, U=0, E=1)
+2024/05/29 16:24:36 - generar_dimension_hechos - ERROR (version 9.4.0.0-343, build 0.0 from 2022-11-08 07.50.27 by buildguy) : Errores detectados!
+2024/05/29 16:24:36 - Spoon - La transformaci�n ha finalizado!!
+2024/05/29 16:24:36 - generar_dimension_hechos - ERROR (version 9.4.0.0-343, build 0.0 from 2022-11-08 07.50.27 by buildguy) : Errores detectados!
+2024/05/29 16:24:36 - generar_dimension_hechos - ERROR (version 9.4.0.0-343, build 0.0 from 2022-11-08 07.50.27 by buildguy) : Errores detectados!
+2024/05/29 16:24:36 - generar_dimension_hechos - Transformaci�n detectada 
+2024/05/29 16:24:36 - generar_dimension_hechos - Transformaci�n est� matando los otros pasos!
+2024/05/29 16:24:58 - Spoon - Transformaci�n abierta.
+2024/05/29 16:24:58 - Spoon - Ejecutando transformaci�n [crear_ft_hechos]...
+2024/05/29 16:24:58 - Spoon - Se ha iniciado la ejecuci�n de la transformaci�n.
+2024/05/29 16:24:58 - crear_ft_hechos - Iniciado despacho de la transformaci�n [crear_ft_hechos]
+2024/05/29 16:24:58 - Ejecutar script SQL.0 - Terminado la lectura de la consulta, cerrando conexi�n.
+2024/05/29 16:24:58 - Ejecutar script SQL.0 - Procesamiento finalizado (I=0, O=0, R=0, W=1, U=0, E=0)
+2024/05/29 16:24:58 - Spoon - La transformaci�n ha finalizado!!
+2024/05/29 16:26:29 - Spoon - Transformaci�n abierta.
+2024/05/29 16:26:29 - Spoon - Ejecutando transformaci�n [tabla_plana]...
+2024/05/29 16:26:29 - Spoon - Se ha iniciado la ejecuci�n de la transformaci�n.
+2024/05/29 16:26:29 - tabla_plana - Iniciado despacho de la transformaci�n [tabla_plana]
+2024/05/29 16:26:29 - Table output.0 - Connected to database [burgos-miguel] (commit=1000)
+2024/05/29 16:26:29 - Burgos.0 - Header row skipped in file 'C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\2862.csv'
+2024/05/29 16:26:29 - cod-habitantes.0 - Header row skipped in file 'C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\datos-comunes\cod-habitantes.csv'
+2024/05/29 16:26:29 - municipios.0 - Header row skipped in file 'C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\datos-comunes\municipios.csv'
+2024/05/29 16:26:29 - cod-habitantes.0 - Procesamiento finalizado (I=10, O=0, R=0, W=9, U=0, E=0)
+2024/05/29 16:26:29 - municipios.0 - Procesamiento finalizado (I=8132, O=0, R=0, W=8131, U=0, E=0)
+2024/05/29 16:26:29 - cod_municipio.0 - Procesamiento finalizado (I=0, O=0, R=8131, W=8131, U=0, E=0)
+2024/05/29 16:26:29 - Sort rows 4.0 - Procesamiento finalizado (I=0, O=0, R=8131, W=8131, U=0, E=0)
+2024/05/29 16:26:29 - Burgos.0 - Procesamiento finalizado (I=31249, O=0, R=0, W=31248, U=0, E=0)
+2024/05/29 16:26:29 - Seleccionar no-agregados.0 - Procesamiento finalizado (I=0, O=0, R=31248, W=20832, U=0, E=0)
+2024/05/29 16:26:29 - Eliminar separador miles.0 - Procesamiento finalizado (I=0, O=0, R=20832, W=20832, U=0, E=0)
+2024/05/29 16:26:29 - Seleccionar no-NULL.0 - Procesamiento finalizado (I=0, O=0, R=20832, W=20088, U=0, E=0)
+2024/05/29 16:26:29 - Sort rows.0 - Procesamiento finalizado (I=0, O=0, R=20088, W=20088, U=0, E=0)
+2024/05/29 16:26:29 - Row denormaliser.0 - Procesamiento finalizado (I=0, O=0, R=20088, W=10044, U=0, E=0)
+2024/05/29 16:26:29 - Calcular habitantes.0 - Procesamiento finalizado (I=0, O=0, R=10044, W=10044, U=0, E=0)
+2024/05/29 16:26:29 - cod_habitantes.0 - Procesamiento finalizado (I=0, O=0, R=10044, W=10044, U=0, E=0)
+2024/05/29 16:26:29 - cod+municipio.0 - Procesamiento finalizado (I=0, O=0, R=10044, W=10044, U=0, E=0)
+2024/05/29 16:26:29 - Sort rows 2.0 - Procesamiento finalizado (I=0, O=0, R=10044, W=10044, U=0, E=0)
+2024/05/29 16:26:29 - Merge-join.0 - Procesamiento finalizado (I=0, O=0, R=10053, W=10044, U=0, E=0)
+2024/05/29 16:26:29 - Sort rows 3 .0 - Procesamiento finalizado (I=0, O=0, R=10044, W=10044, U=0, E=0)
+2024/05/29 16:26:30 - Merge-join 2.0 - Procesamiento finalizado (I=0, O=0, R=18175, W=10017, U=0, E=0)
+2024/05/29 16:26:30 - nivel_habitantes.0 - Procesamiento finalizado (I=0, O=0, R=10017, W=10017, U=0, E=0)
+2024/05/29 16:26:30 - Number range.0 - Procesamiento finalizado (I=0, O=0, R=5009, W=5009, U=0, E=0)
+2024/05/29 16:26:30 - Select values.0 - Procesamiento finalizado (I=0, O=0, R=10017, W=10017, U=0, E=0)
+2024/05/29 16:26:30 - Table output.0 - Procesamiento finalizado (I=0, O=10017, R=10017, W=10017, U=0, E=0)
+2024/05/29 16:26:30 - Spoon - La transformaci�n ha finalizado!!
+2024/05/29 16:26:30 - Spoon - Transformaci�n abierta.
+2024/05/29 16:26:30 - Spoon - Ejecutando transformaci�n [tabla_plana]...
+2024/05/29 16:26:30 - Spoon - Se ha iniciado la ejecuci�n de la transformaci�n.
+2024/05/29 16:26:30 - tabla_plana - Iniciado despacho de la transformaci�n [tabla_plana]
+2024/05/29 16:26:30 - Table output.0 - Connected to database [burgos-miguel] (commit=1000)
+2024/05/29 16:26:30 - municipios.0 - Header row skipped in file 'C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\datos-comunes\municipios.csv'
+2024/05/29 16:26:30 - cod-habitantes.0 - Header row skipped in file 'C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\datos-comunes\cod-habitantes.csv'
+2024/05/29 16:26:30 - Burgos.0 - Header row skipped in file 'C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\2862.csv'
+2024/05/29 16:26:30 - cod-habitantes.0 - Procesamiento finalizado (I=10, O=0, R=0, W=9, U=0, E=0)
+2024/05/29 16:26:30 - municipios.0 - Procesamiento finalizado (I=8132, O=0, R=0, W=8131, U=0, E=0)
+2024/05/29 16:26:30 - Burgos.0 - Procesamiento finalizado (I=31249, O=0, R=0, W=31248, U=0, E=0)
+2024/05/29 16:26:30 - cod_municipio.0 - Procesamiento finalizado (I=0, O=0, R=8131, W=8131, U=0, E=0)
+2024/05/29 16:26:30 - Seleccionar no-agregados.0 - Procesamiento finalizado (I=0, O=0, R=31248, W=20832, U=0, E=0)
+2024/05/29 16:26:30 - Sort rows 4.0 - Procesamiento finalizado (I=0, O=0, R=8131, W=8131, U=0, E=0)
+2024/05/29 16:26:30 - Eliminar separador miles.0 - Procesamiento finalizado (I=0, O=0, R=20832, W=20832, U=0, E=0)
+2024/05/29 16:26:30 - Seleccionar no-NULL.0 - Procesamiento finalizado (I=0, O=0, R=20832, W=20088, U=0, E=0)
+2024/05/29 16:26:30 - Sort rows.0 - Procesamiento finalizado (I=0, O=0, R=20088, W=20088, U=0, E=0)
+2024/05/29 16:26:30 - Row denormaliser.0 - Procesamiento finalizado (I=0, O=0, R=20088, W=10044, U=0, E=0)
+2024/05/29 16:26:30 - Calcular habitantes.0 - Procesamiento finalizado (I=0, O=0, R=10044, W=10044, U=0, E=0)
+2024/05/29 16:26:30 - cod_habitantes.0 - Procesamiento finalizado (I=0, O=0, R=10044, W=10044, U=0, E=0)
+2024/05/29 16:26:30 - cod+municipio.0 - Procesamiento finalizado (I=0, O=0, R=10044, W=10044, U=0, E=0)
+2024/05/29 16:26:30 - Sort rows 2.0 - Procesamiento finalizado (I=0, O=0, R=10044, W=10044, U=0, E=0)
+2024/05/29 16:26:31 - Merge-join.0 - Procesamiento finalizado (I=0, O=0, R=10053, W=10044, U=0, E=0)
+2024/05/29 16:26:31 - Sort rows 3 .0 - Procesamiento finalizado (I=0, O=0, R=10044, W=10044, U=0, E=0)
+2024/05/29 16:26:31 - Merge-join 2.0 - Procesamiento finalizado (I=0, O=0, R=18175, W=10017, U=0, E=0)
+2024/05/29 16:26:31 - nivel_habitantes.0 - Procesamiento finalizado (I=0, O=0, R=10017, W=10017, U=0, E=0)
+2024/05/29 16:26:31 - Number range.0 - Procesamiento finalizado (I=0, O=0, R=5009, W=5009, U=0, E=0)
+2024/05/29 16:26:31 - Select values.0 - Procesamiento finalizado (I=0, O=0, R=10017, W=10017, U=0, E=0)
+2024/05/29 16:26:31 - Table output.0 - Procesamiento finalizado (I=0, O=10017, R=10017, W=10017, U=0, E=0)
+2024/05/29 16:26:31 - Spoon - La transformaci�n ha finalizado!!
+2024/05/29 16:26:32 - Spoon - Transformaci�n abierta.
+2024/05/29 16:26:32 - Spoon - Ejecutando transformaci�n [tabla_plana]...
+2024/05/29 16:26:32 - Spoon - Se ha iniciado la ejecuci�n de la transformaci�n.
+2024/05/29 16:26:32 - tabla_plana - Iniciado despacho de la transformaci�n [tabla_plana]
+2024/05/29 16:26:32 - Table output.0 - Connected to database [burgos-miguel] (commit=1000)
+2024/05/29 16:26:32 - Burgos.0 - Header row skipped in file 'C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\2862.csv'
+2024/05/29 16:26:32 - cod-habitantes.0 - Header row skipped in file 'C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\datos-comunes\cod-habitantes.csv'
+2024/05/29 16:26:32 - municipios.0 - Header row skipped in file 'C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\datos-comunes\municipios.csv'
+2024/05/29 16:26:32 - cod-habitantes.0 - Procesamiento finalizado (I=10, O=0, R=0, W=9, U=0, E=0)
+2024/05/29 16:26:32 - municipios.0 - Procesamiento finalizado (I=8132, O=0, R=0, W=8131, U=0, E=0)
+2024/05/29 16:26:32 - cod_municipio.0 - Procesamiento finalizado (I=0, O=0, R=8131, W=8131, U=0, E=0)
+2024/05/29 16:26:32 - Sort rows 4.0 - Procesamiento finalizado (I=0, O=0, R=8131, W=8131, U=0, E=0)
+2024/05/29 16:26:32 - Burgos.0 - Procesamiento finalizado (I=31249, O=0, R=0, W=31248, U=0, E=0)
+2024/05/29 16:26:32 - Seleccionar no-agregados.0 - Procesamiento finalizado (I=0, O=0, R=31248, W=20832, U=0, E=0)
+2024/05/29 16:26:32 - Eliminar separador miles.0 - Procesamiento finalizado (I=0, O=0, R=20832, W=20832, U=0, E=0)
+2024/05/29 16:26:32 - Seleccionar no-NULL.0 - Procesamiento finalizado (I=0, O=0, R=20832, W=20088, U=0, E=0)
+2024/05/29 16:26:32 - Sort rows.0 - Procesamiento finalizado (I=0, O=0, R=20088, W=20088, U=0, E=0)
+2024/05/29 16:26:32 - Row denormaliser.0 - Procesamiento finalizado (I=0, O=0, R=20088, W=10044, U=0, E=0)
+2024/05/29 16:26:32 - Calcular habitantes.0 - Procesamiento finalizado (I=0, O=0, R=10044, W=10044, U=0, E=0)
+2024/05/29 16:26:32 - cod_habitantes.0 - Procesamiento finalizado (I=0, O=0, R=10044, W=10044, U=0, E=0)
+2024/05/29 16:26:32 - cod+municipio.0 - Procesamiento finalizado (I=0, O=0, R=10044, W=10044, U=0, E=0)
+2024/05/29 16:26:32 - Sort rows 2.0 - Procesamiento finalizado (I=0, O=0, R=10044, W=10044, U=0, E=0)
+2024/05/29 16:26:33 - Merge-join.0 - Procesamiento finalizado (I=0, O=0, R=10053, W=10044, U=0, E=0)
+2024/05/29 16:26:33 - Select values.0 - ERROR (version 9.4.0.0-343, build 0.0 from 2022-11-08 07.50.27 by buildguy) : No se ha podido encontrar el campo 'nivel_superficie' en la fila!
+2024/05/29 16:26:33 - Select values.0 - Procesamiento finalizado (I=0, O=0, R=1, W=0, U=0, E=1)
+2024/05/29 16:26:33 - Merge-join 2.0 - Procesamiento finalizado (I=0, O=0, R=1986, W=729, U=0, E=0)
+2024/05/29 16:26:33 - nivel_habitantes.0 - Procesamiento finalizado (I=0, O=0, R=425, W=424, U=0, E=0)
+2024/05/29 16:26:33 - Sort rows 3 .0 - Procesamiento finalizado (I=0, O=0, R=10044, W=3249, U=0, E=0)
+2024/05/29 16:26:33 - tabla_plana - Transformaci�n detectada 
+2024/05/29 16:26:33 - tabla_plana - Transformaci�n est� matando los otros pasos!
+2024/05/29 16:26:33 - Number range.0 - Procesamiento finalizado (I=0, O=0, R=1, W=1, U=0, E=0)
+2024/05/29 16:26:33 - tabla_plana - ERROR (version 9.4.0.0-343, build 0.0 from 2022-11-08 07.50.27 by buildguy) : Errores detectados!
+2024/05/29 16:26:33 - Spoon - La transformaci�n ha finalizado!!
+2024/05/29 16:26:33 - tabla_plana - ERROR (version 9.4.0.0-343, build 0.0 from 2022-11-08 07.50.27 by buildguy) : Errores detectados!
+2024/05/29 16:26:33 - tabla_plana - ERROR (version 9.4.0.0-343, build 0.0 from 2022-11-08 07.50.27 by buildguy) : Errores detectados!
+2024/05/29 16:27:50 - Spoon - Transformaci�n abierta.
+2024/05/29 16:27:50 - Spoon - Ejecutando transformaci�n [create_ft_burgos]...
+2024/05/29 16:27:50 - Spoon - Se ha iniciado la ejecuci�n de la transformaci�n.
+2024/05/29 16:27:50 - create_ft_burgos - Iniciado despacho de la transformaci�n [create_ft_burgos]
+2024/05/29 16:27:50 - Ejecutar script SQL.0 - Terminado la lectura de la consulta, cerrando conexi�n.
+2024/05/29 16:27:50 - Ejecutar script SQL.0 - Procesamiento finalizado (I=0, O=0, R=0, W=1, U=0, E=0)
+2024/05/29 16:27:50 - Spoon - La transformaci�n ha finalizado!!
+2024/05/29 16:28:23 - Spoon - Transformaci�n abierta.
+2024/05/29 16:28:23 - Spoon - Ejecutando transformaci�n [tabla_plana]...
+2024/05/29 16:28:23 - Spoon - Se ha iniciado la ejecuci�n de la transformaci�n.
+2024/05/29 16:28:23 - tabla_plana - Iniciado despacho de la transformaci�n [tabla_plana]
+2024/05/29 16:28:23 - Table output.0 - Connected to database [burgos-miguel] (commit=1000)
+2024/05/29 16:28:23 - Burgos.0 - Header row skipped in file 'C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\2862.csv'
+2024/05/29 16:28:23 - municipios.0 - Header row skipped in file 'C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\datos-comunes\municipios.csv'
+2024/05/29 16:28:23 - cod-habitantes.0 - Header row skipped in file 'C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\datos-comunes\cod-habitantes.csv'
+2024/05/29 16:28:23 - cod-habitantes.0 - Procesamiento finalizado (I=10, O=0, R=0, W=9, U=0, E=0)
+2024/05/29 16:28:23 - municipios.0 - Procesamiento finalizado (I=8132, O=0, R=0, W=8131, U=0, E=0)
+2024/05/29 16:28:23 - cod_municipio.0 - Procesamiento finalizado (I=0, O=0, R=8131, W=8131, U=0, E=0)
+2024/05/29 16:28:23 - Burgos.0 - Procesamiento finalizado (I=31249, O=0, R=0, W=31248, U=0, E=0)
+2024/05/29 16:28:23 - Sort rows 4.0 - Procesamiento finalizado (I=0, O=0, R=8131, W=8131, U=0, E=0)
+2024/05/29 16:28:23 - Seleccionar no-agregados.0 - Procesamiento finalizado (I=0, O=0, R=31248, W=20832, U=0, E=0)
+2024/05/29 16:28:23 - Eliminar separador miles.0 - Procesamiento finalizado (I=0, O=0, R=20832, W=20832, U=0, E=0)
+2024/05/29 16:28:23 - Seleccionar no-NULL.0 - Procesamiento finalizado (I=0, O=0, R=20832, W=20088, U=0, E=0)
+2024/05/29 16:28:23 - Sort rows.0 - Procesamiento finalizado (I=0, O=0, R=20088, W=20088, U=0, E=0)
+2024/05/29 16:28:23 - Row denormaliser.0 - Procesamiento finalizado (I=0, O=0, R=20088, W=10044, U=0, E=0)
+2024/05/29 16:28:23 - Calcular habitantes.0 - Procesamiento finalizado (I=0, O=0, R=10044, W=10044, U=0, E=0)
+2024/05/29 16:28:23 - cod_habitantes.0 - Procesamiento finalizado (I=0, O=0, R=10044, W=10044, U=0, E=0)
+2024/05/29 16:28:23 - cod+municipio.0 - Procesamiento finalizado (I=0, O=0, R=10044, W=10044, U=0, E=0)
+2024/05/29 16:28:24 - Sort rows 2.0 - Procesamiento finalizado (I=0, O=0, R=10044, W=10044, U=0, E=0)
+2024/05/29 16:28:24 - Merge-join.0 - Procesamiento finalizado (I=0, O=0, R=10053, W=10044, U=0, E=0)
+2024/05/29 16:28:24 - Select values.0 - ERROR (version 9.4.0.0-343, build 0.0 from 2022-11-08 07.50.27 by buildguy) : No se ha podido encontrar el campo 'nivel_superficie' en la fila!
+2024/05/29 16:28:24 - Select values.0 - Procesamiento finalizado (I=0, O=0, R=1, W=0, U=0, E=1)
+2024/05/29 16:28:24 - Sort rows 3 .0 - Procesamiento finalizado (I=0, O=0, R=10044, W=3082, U=0, E=0)
+2024/05/29 16:28:24 - nivel_habitantes.0 - Procesamiento finalizado (I=0, O=0, R=369, W=368, U=0, E=0)
+2024/05/29 16:28:24 - Merge-join 2.0 - Procesamiento finalizado (I=0, O=0, R=1863, W=621, U=0, E=0)
+2024/05/29 16:28:24 - tabla_plana - Transformaci�n detectada 
+2024/05/29 16:28:24 - tabla_plana - Transformaci�n est� matando los otros pasos!
+2024/05/29 16:28:24 - Number range.0 - Procesamiento finalizado (I=0, O=0, R=1, W=1, U=0, E=0)
+2024/05/29 16:28:24 - tabla_plana - ERROR (version 9.4.0.0-343, build 0.0 from 2022-11-08 07.50.27 by buildguy) : Errores detectados!
+2024/05/29 16:28:24 - Spoon - La transformaci�n ha finalizado!!
+2024/05/29 16:28:24 - tabla_plana - ERROR (version 9.4.0.0-343, build 0.0 from 2022-11-08 07.50.27 by buildguy) : Errores detectados!
+2024/05/29 16:28:24 - tabla_plana - ERROR (version 9.4.0.0-343, build 0.0 from 2022-11-08 07.50.27 by buildguy) : Errores detectados!
+2024/05/29 16:29:22 - Spoon - Transformaci�n abierta.
+2024/05/29 16:29:22 - Spoon - Ejecutando transformaci�n [tabla_plana]...
+2024/05/29 16:29:22 - Spoon - Se ha iniciado la ejecuci�n de la transformaci�n.
+2024/05/29 16:29:22 - tabla_plana - Iniciado despacho de la transformaci�n [tabla_plana]
+2024/05/29 16:29:22 - Table output.0 - Connected to database [burgos-miguel] (commit=1000)
+2024/05/29 16:29:22 - cod-habitantes.0 - Header row skipped in file 'C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\datos-comunes\cod-habitantes.csv'
+2024/05/29 16:29:22 - Burgos.0 - Header row skipped in file 'C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\2862.csv'
+2024/05/29 16:29:22 - municipios.0 - Header row skipped in file 'C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\datos-comunes\municipios.csv'
+2024/05/29 16:29:22 - cod-habitantes.0 - Procesamiento finalizado (I=10, O=0, R=0, W=9, U=0, E=0)
+2024/05/29 16:29:22 - municipios.0 - Procesamiento finalizado (I=8132, O=0, R=0, W=8131, U=0, E=0)
+2024/05/29 16:29:22 - cod_municipio.0 - Procesamiento finalizado (I=0, O=0, R=8131, W=8131, U=0, E=0)
+2024/05/29 16:29:22 - Burgos.0 - Procesamiento finalizado (I=31249, O=0, R=0, W=31248, U=0, E=0)
+2024/05/29 16:29:22 - Sort rows 4.0 - Procesamiento finalizado (I=0, O=0, R=8131, W=8131, U=0, E=0)
+2024/05/29 16:29:22 - Seleccionar no-agregados.0 - Procesamiento finalizado (I=0, O=0, R=31248, W=20832, U=0, E=0)
+2024/05/29 16:29:22 - Eliminar separador miles.0 - Procesamiento finalizado (I=0, O=0, R=20832, W=20832, U=0, E=0)
+2024/05/29 16:29:22 - Seleccionar no-NULL.0 - Procesamiento finalizado (I=0, O=0, R=20832, W=20088, U=0, E=0)
+2024/05/29 16:29:22 - Sort rows.0 - Procesamiento finalizado (I=0, O=0, R=20088, W=20088, U=0, E=0)
+2024/05/29 16:29:22 - Row denormaliser.0 - Procesamiento finalizado (I=0, O=0, R=20088, W=10044, U=0, E=0)
+2024/05/29 16:29:22 - Calcular habitantes.0 - Procesamiento finalizado (I=0, O=0, R=10044, W=10044, U=0, E=0)
+2024/05/29 16:29:22 - cod_habitantes.0 - Procesamiento finalizado (I=0, O=0, R=10044, W=10044, U=0, E=0)
+2024/05/29 16:29:22 - cod+municipio.0 - Procesamiento finalizado (I=0, O=0, R=10044, W=10044, U=0, E=0)
+2024/05/29 16:29:22 - Sort rows 2.0 - Procesamiento finalizado (I=0, O=0, R=10044, W=10044, U=0, E=0)
+2024/05/29 16:29:23 - Merge-join.0 - Procesamiento finalizado (I=0, O=0, R=10053, W=10044, U=0, E=0)
+2024/05/29 16:29:23 - Sort rows 3 .0 - Procesamiento finalizado (I=0, O=0, R=10044, W=10044, U=0, E=0)
+2024/05/29 16:29:23 - Merge-join 2.0 - Procesamiento finalizado (I=0, O=0, R=18175, W=10017, U=0, E=0)
+2024/05/29 16:29:23 - nivel_habitantes.0 - Procesamiento finalizado (I=0, O=0, R=10017, W=10017, U=0, E=0)
+2024/05/29 16:29:23 - Number range.0 - Procesamiento finalizado (I=0, O=0, R=10017, W=10017, U=0, E=0)
+2024/05/29 16:29:23 - Select values.0 - Procesamiento finalizado (I=0, O=0, R=10017, W=10017, U=0, E=0)
+2024/05/29 16:29:23 - Table output.0 - Procesamiento finalizado (I=0, O=10017, R=10017, W=10017, U=0, E=0)
+2024/05/29 16:29:23 - Spoon - La transformaci�n ha finalizado!!
+2024/05/29 16:31:14 - Spoon - Iniciando trabajo...
+2024/05/29 16:31:14 - generar_ft_burgos - Start of job execution
+2024/05/29 16:31:14 - generar_ft_burgos - Starting entry [create ft_burgos]
+2024/05/29 16:31:14 - create ft_burgos - Using run configuration [Pentaho local]
+2024/05/29 16:31:14 - create_ft_burgos - Iniciado despacho de la transformaci�n [create_ft_burgos]
+2024/05/29 16:31:14 - Ejecutar script SQL.0 - Terminado la lectura de la consulta, cerrando conexi�n.
+2024/05/29 16:31:14 - Ejecutar script SQL.0 - Procesamiento finalizado (I=0, O=0, R=0, W=1, U=0, E=0)
+2024/05/29 16:31:14 - generar_ft_burgos - Starting entry [tabla_plana]
+2024/05/29 16:31:14 - tabla_plana - Using run configuration [Pentaho local]
+2024/05/29 16:31:14 - tabla_plana - Iniciado despacho de la transformaci�n [tabla_plana]
+2024/05/29 16:31:14 - Table output.0 - Connected to database [burgos-miguel] (commit=1000)
+2024/05/29 16:31:14 - Burgos.0 - Header row skipped in file 'C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\2862.csv'
+2024/05/29 16:31:14 - cod-habitantes.0 - Header row skipped in file 'C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\datos-comunes\cod-habitantes.csv'
+2024/05/29 16:31:14 - cod-habitantes.0 - Procesamiento finalizado (I=10, O=0, R=0, W=9, U=0, E=0)
+2024/05/29 16:31:14 - municipios.0 - Header row skipped in file 'C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\datos-comunes\municipios.csv'
+2024/05/29 16:31:14 - municipios.0 - Procesamiento finalizado (I=8132, O=0, R=0, W=8131, U=0, E=0)
+2024/05/29 16:31:14 - cod_municipio.0 - Procesamiento finalizado (I=0, O=0, R=8131, W=8131, U=0, E=0)
+2024/05/29 16:31:14 - Sort rows 4.0 - Procesamiento finalizado (I=0, O=0, R=8131, W=8131, U=0, E=0)
+2024/05/29 16:31:14 - Burgos.0 - Procesamiento finalizado (I=31249, O=0, R=0, W=31248, U=0, E=0)
+2024/05/29 16:31:14 - Seleccionar no-agregados.0 - Procesamiento finalizado (I=0, O=0, R=31248, W=20832, U=0, E=0)
+2024/05/29 16:31:14 - Eliminar separador miles.0 - Procesamiento finalizado (I=0, O=0, R=20832, W=20832, U=0, E=0)
+2024/05/29 16:31:14 - Seleccionar no-NULL.0 - Procesamiento finalizado (I=0, O=0, R=20832, W=20088, U=0, E=0)
+2024/05/29 16:31:14 - Sort rows.0 - Procesamiento finalizado (I=0, O=0, R=20088, W=20088, U=0, E=0)
+2024/05/29 16:31:14 - Row denormaliser.0 - Procesamiento finalizado (I=0, O=0, R=20088, W=10044, U=0, E=0)
+2024/05/29 16:31:14 - Calcular habitantes.0 - Procesamiento finalizado (I=0, O=0, R=10044, W=10044, U=0, E=0)
+2024/05/29 16:31:14 - cod_habitantes.0 - Procesamiento finalizado (I=0, O=0, R=10044, W=10044, U=0, E=0)
+2024/05/29 16:31:14 - cod+municipio.0 - Procesamiento finalizado (I=0, O=0, R=10044, W=10044, U=0, E=0)
+2024/05/29 16:31:14 - Sort rows 2.0 - Procesamiento finalizado (I=0, O=0, R=10044, W=10044, U=0, E=0)
+2024/05/29 16:31:14 - Merge-join.0 - Procesamiento finalizado (I=0, O=0, R=10053, W=10044, U=0, E=0)
+2024/05/29 16:31:14 - Sort rows 3 .0 - Procesamiento finalizado (I=0, O=0, R=10044, W=10044, U=0, E=0)
+2024/05/29 16:31:14 - Merge-join 2.0 - Procesamiento finalizado (I=0, O=0, R=18175, W=10017, U=0, E=0)
+2024/05/29 16:31:14 - nivel_habitantes.0 - Procesamiento finalizado (I=0, O=0, R=10017, W=10017, U=0, E=0)
+2024/05/29 16:31:14 - Number range.0 - Procesamiento finalizado (I=0, O=0, R=10017, W=10017, U=0, E=0)
+2024/05/29 16:31:14 - Select values.0 - Procesamiento finalizado (I=0, O=0, R=10017, W=10017, U=0, E=0)
+2024/05/29 16:31:14 - Table output.0 - Procesamiento finalizado (I=0, O=10017, R=10017, W=10017, U=0, E=0)
+2024/05/29 16:31:14 - generar_ft_burgos - Starting entry [crear_tabla_donde]
+2024/05/29 16:31:14 - crear_tabla_donde - Using run configuration [Pentaho local]
+2024/05/29 16:31:14 - create_ft_donde - Iniciado despacho de la transformaci�n [create_ft_donde]
+2024/05/29 16:31:15 - Ejecutar script SQL.0 - Terminado la lectura de la consulta, cerrando conexi�n.
+2024/05/29 16:31:15 - Ejecutar script SQL.0 - Procesamiento finalizado (I=0, O=0, R=0, W=1, U=0, E=0)
+2024/05/29 16:31:15 - generar_ft_burgos - Starting entry [Generar_dimension_donde]
+2024/05/29 16:31:15 - Generar_dimension_donde - Using run configuration [Pentaho local]
+2024/05/29 16:31:15 - generar_dim_donde - Iniciado despacho de la transformaci�n [generar_dim_donde]
+2024/05/29 16:31:15 - Salida Tabla.0 - Connected to database [burgos-miguel] (commit=1000)
+2024/05/29 16:31:15 - Entrada Tabla.0 - Finished reading query, closing connection
+2024/05/29 16:31:15 - Entrada Tabla.0 - Procesamiento finalizado (I=496, O=0, R=0, W=496, U=0, E=0)
+2024/05/29 16:31:15 - Salida Tabla.0 - Procesamiento finalizado (I=0, O=496, R=496, W=496, U=0, E=0)
+2024/05/29 16:31:15 - generar_ft_burgos - Starting entry [Crear_tabla_cuando]
+2024/05/29 16:31:15 - Crear_tabla_cuando - Using run configuration [Pentaho local]
+2024/05/29 16:31:15 - create_ft_cuando - Iniciado despacho de la transformaci�n [create_ft_cuando]
+2024/05/29 16:31:15 - Ejecutar script SQL.0 - Terminado la lectura de la consulta, cerrando conexi�n.
+2024/05/29 16:31:15 - Ejecutar script SQL.0 - Procesamiento finalizado (I=0, O=0, R=0, W=1, U=0, E=0)
+2024/05/29 16:31:15 - generar_ft_burgos - Starting entry [Generar_dimension_Cuando]
+2024/05/29 16:31:15 - Generar_dimension_Cuando - Using run configuration [Pentaho local]
+2024/05/29 16:31:15 - generar_dim_cuando - Iniciado despacho de la transformaci�n [generar_dim_cuando]
+2024/05/29 16:31:15 - Salida Tabla.0 - Connected to database [burgos-miguel] (commit=1000)
+2024/05/29 16:31:15 - Entrada Tabla.0 - Finished reading query, closing connection
+2024/05/29 16:31:15 - Entrada Tabla.0 - Procesamiento finalizado (I=27, O=0, R=0, W=27, U=0, E=0)
+2024/05/29 16:31:15 - Strings cut.0 - Procesamiento finalizado (I=0, O=0, R=27, W=27, U=0, E=0)
+2024/05/29 16:31:15 - Selecciona/Renombra valores.0 - Procesamiento finalizado (I=0, O=0, R=27, W=27, U=0, E=0)
+2024/05/29 16:31:15 - Añadir constantes.0 - Procesamiento finalizado (I=0, O=0, R=27, W=27, U=0, E=0)
+2024/05/29 16:31:15 - Calculadora.0 - Procesamiento finalizado (I=0, O=0, R=27, W=27, U=0, E=0)
+2024/05/29 16:31:15 - Selecciona/Renombra valores 2.0 - Procesamiento finalizado (I=0, O=0, R=27, W=27, U=0, E=0)
+2024/05/29 16:31:15 - Salida Tabla.0 - Procesamiento finalizado (I=0, O=27, R=27, W=27, U=0, E=0)
+2024/05/29 16:31:15 - generar_ft_burgos - Starting entry [Crear_tabla_hechos]
+2024/05/29 16:31:15 - Crear_tabla_hechos - Using run configuration [Pentaho local]
+2024/05/29 16:31:15 - crear_ft_hechos - Iniciado despacho de la transformaci�n [crear_ft_hechos]
+2024/05/29 16:31:15 - Ejecutar script SQL.0 - Terminado la lectura de la consulta, cerrando conexi�n.
+2024/05/29 16:31:15 - Ejecutar script SQL.0 - Procesamiento finalizado (I=0, O=0, R=0, W=1, U=0, E=0)
+2024/05/29 16:31:15 - generar_ft_burgos - Starting entry [Generar_dimension_Hechos]
+2024/05/29 16:31:15 - Generar_dimension_Hechos - Using run configuration [Pentaho local]
+2024/05/29 16:31:15 - generar_dimension_hechos - Iniciado despacho de la transformaci�n [generar_dimension_hechos]
+2024/05/29 16:31:15 - Salida Tabla.0 - Connected to database [burgos-miguel] (commit=1000)
+2024/05/29 16:31:15 - Entrada Tabla Plana.0 - Finished reading query, closing connection
+2024/05/29 16:31:15 - Entrada Tabla Plana.0 - Procesamiento finalizado (I=10017, O=0, R=0, W=10017, U=0, E=0)
+2024/05/29 16:31:16 - lookup-cuando.0 - Procesamiento finalizado (I=10017, O=0, R=10017, W=10017, U=0, E=0)
+2024/05/29 16:31:16 - lookup-donde.0 - Procesamiento finalizado (I=10017, O=0, R=10017, W=10017, U=0, E=0)
+2024/05/29 16:31:16 - Selecciona/Renombra valores.0 - Procesamiento finalizado (I=0, O=0, R=10017, W=10017, U=0, E=0)
+2024/05/29 16:31:16 - Salida Tabla.0 - Procesamiento finalizado (I=0, O=10017, R=10017, W=10017, U=0, E=0)
+2024/05/29 16:31:16 - generar_ft_burgos - Finished job entry [Generar_dimension_Hechos] (result=[true])
+2024/05/29 16:31:16 - generar_ft_burgos - Finished job entry [Crear_tabla_hechos] (result=[true])
+2024/05/29 16:31:16 - generar_ft_burgos - Finished job entry [Generar_dimension_Cuando] (result=[true])
+2024/05/29 16:31:16 - generar_ft_burgos - Finished job entry [Crear_tabla_cuando] (result=[true])
+2024/05/29 16:31:16 - generar_ft_burgos - Finished job entry [Generar_dimension_donde] (result=[true])
+2024/05/29 16:31:16 - generar_ft_burgos - Finished job entry [crear_tabla_donde] (result=[true])
+2024/05/29 16:31:16 - generar_ft_burgos - Finished job entry [tabla_plana] (result=[true])
+2024/05/29 16:31:16 - generar_ft_burgos - Finished job entry [create ft_burgos] (result=[true])
+2024/05/29 16:31:16 - generar_ft_burgos - Job execution finished
+2024/05/29 16:31:16 - Spoon - Trabajo ha terminado.
+2024/05/29 17:13:16 - Spoon - Spoon  ha terminado.
+stopping

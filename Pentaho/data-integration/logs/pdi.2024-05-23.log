@@ -1,0 +1,962 @@
+2024-05-23 10:20:46.727 INFO  <Thread-29> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\crear_ft_hechos.ktr]  Iniciado despacho de la transformaci�n [crear_ft_hechos]
+2024-05-23 10:20:47.057 ERROR <init of Ejecutar script SQL.0 (Thread-30)> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\crear_ft_hechos.ktr]  Se ha producido un error, proceso detenido: 
+Couldn't execute SQL: CREATE TABLE hechos_ft_burgos (
+  cuando_miguel_key BIGINT
+, donde_miguel_key BIGINT
+, hombres DOUBLE PRECISION
+, mujeres DOUBLE PRECISION
+, superficie_ha BIGINT
+, num_filas INT
+, FOREING KEY(cuando_miguel_key) REFERENCES cuando_ft_burgos(cuando_miguel_key)
+, FOREING KEY(donde_miguel_key) REFERENCES donde_ft_burgos(cuando_miguel_key)
+
+)
+
+ERROR: no existe el tipo «key»
+  Position: 189
+
+2024-05-23 10:20:47.058 ERROR <init of Ejecutar script SQL.0 (Thread-30)> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\crear_ft_hechos.ktr]  Error inicializando paso [Ejecutar script SQL]
+2024-05-23 10:20:47.059 ERROR <Thread-29> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\crear_ft_hechos.ktr]  No se ha podido inicializar el paso [Ejecutar script SQL.0]!
+2024-05-23 10:20:47.059 INFO  <Thread-29> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\crear_ft_hechos.ktr]  Terminado la lectura de la consulta, cerrando conexi�n.
+2024-05-23 10:20:47.060 ERROR <Thread-29> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\crear_ft_hechos.ktr]  Errores detectados!
+2024-05-23 10:20:47.063 ERROR <Thread-29> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\crear_ft_hechos.ktr]  Errores detectados!
+2024-05-23 10:23:22.454 INFO  <Thread-33> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\crear_ft_hechos.ktr]  Iniciado despacho de la transformaci�n [crear_ft_hechos]
+2024-05-23 10:23:22.549 INFO  <crear_ft_hechos - Ejecutar script SQL> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\crear_ft_hechos.ktr]  Terminado la lectura de la consulta, cerrando conexi�n.
+2024-05-23 10:23:22.549 INFO  <crear_ft_hechos - Ejecutar script SQL> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\crear_ft_hechos.ktr]  Procesamiento finalizado (I=0, O=0, R=0, W=1, U=0, E=0)
+2024-05-23 10:23:32.552 INFO  <Transformation Heartbeat Thread for: crear_ft_hechos> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\crear_ft_hechos.ktr]  Shutting down heartbeat signal for crear_ft_hechos
+2024-05-23 10:26:01.508 INFO  <Thread-41> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\crear_ft_hechos.ktr]  Iniciado despacho de la transformaci�n [crear_ft_hechos]
+2024-05-23 10:26:01.561 INFO  <crear_ft_hechos - Ejecutar script SQL> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\crear_ft_hechos.ktr]  Terminado la lectura de la consulta, cerrando conexi�n.
+2024-05-23 10:26:01.561 INFO  <crear_ft_hechos - Ejecutar script SQL> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\crear_ft_hechos.ktr]  Procesamiento finalizado (I=0, O=0, R=0, W=1, U=0, E=0)
+2024-05-23 10:26:43.820 INFO  <Thread-48> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\crear_ft_hechos.ktr]  Iniciado despacho de la transformaci�n [crear_ft_hechos]
+2024-05-23 10:26:43.872 INFO  <crear_ft_hechos - Ejecutar script SQL> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\crear_ft_hechos.ktr]  Terminado la lectura de la consulta, cerrando conexi�n.
+2024-05-23 10:26:43.873 INFO  <crear_ft_hechos - Ejecutar script SQL> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\crear_ft_hechos.ktr]  Procesamiento finalizado (I=0, O=0, R=0, W=1, U=0, E=0)
+2024-05-23 10:42:18.319 INFO  <Thread-75> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  Iniciado despacho de la transformaci�n [generar_dimension_hechos]
+2024-05-23 10:42:18.380 INFO  <init of Salida Tabla.0 (Thread-80)> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  Connected to database [burgos-miguel] (commit=1000)
+2024-05-23 10:42:18.577 ERROR <generar_dimension_hechos - Entrada Tabla> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  Error desconocido
+2024-05-23 10:42:18.577 ERROR <generar_dimension_hechos - Entrada Tabla> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  org.pentaho.di.core.exception.KettleDatabaseException: 
+An error occurred executing SQL: 
+SELECT
+  cuando_miguel_key
+, donde_miguel_key
+, hombres
+, mujeres
+, superficie_ha
+
+FROM "public".ft_burgos
+ERROR: no existe la columna «cuando_miguel_key»
+  Position: 10
+
+	at org.pentaho.di.core.database.Database.openQuery(Database.java:1776)
+	at org.pentaho.di.trans.steps.tableinput.TableInput.doQuery(TableInput.java:242)
+	at org.pentaho.di.trans.steps.tableinput.TableInput.processRow(TableInput.java:143)
+	at org.pentaho.di.trans.step.RunThread.run(RunThread.java:62)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+Caused by: org.postgresql.util.PSQLException: ERROR: no existe la columna «cuando_miguel_key»
+  Position: 10
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2552)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2284)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:322)
+	at org.postgresql.jdbc.PgStatement.executeInternal(PgStatement.java:481)
+	at org.postgresql.jdbc.PgStatement.execute(PgStatement.java:401)
+	at org.postgresql.jdbc.PgStatement.executeWithFlags(PgStatement.java:322)
+	at org.postgresql.jdbc.PgStatement.executeCachedSql(PgStatement.java:308)
+	at org.postgresql.jdbc.PgStatement.executeWithFlags(PgStatement.java:284)
+	at org.postgresql.jdbc.PgStatement.executeQuery(PgStatement.java:236)
+	at org.pentaho.di.core.database.Database.openQuery(Database.java:1765)
+	... 4 more
+
+2024-05-23 10:42:18.577 INFO  <generar_dimension_hechos - Entrada Tabla> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  Finished reading query, closing connection
+2024-05-23 10:42:18.578 INFO  <generar_dimension_hechos - Entrada Tabla> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  Procesamiento finalizado (I=0, O=0, R=0, W=0, U=0, E=1)
+2024-05-23 10:42:18.578 WARN  <generar_dimension_hechos - Entrada Tabla> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  Transformaci�n detectada 
+2024-05-23 10:42:18.579 WARN  <generar_dimension_hechos - Entrada Tabla> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  Transformaci�n est� matando los otros pasos!
+2024-05-23 10:42:18.697 ERROR <generar_dimension_hechos - Selecciona/Renombra valores> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  Errores detectados!
+2024-05-23 10:42:18.697 ERROR <generar_dimension_hechos - Selecciona/Renombra valores> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  Errores detectados!
+2024-05-23 10:42:18.706 ERROR <generar_dimension_hechos - Selecciona/Renombra valores> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  Errores detectados!
+2024-05-23 10:42:34.249 INFO  <Thread-88> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  Iniciado despacho de la transformaci�n [generar_dimension_hechos]
+2024-05-23 10:42:34.298 INFO  <init of Salida Tabla.0 (Thread-93)> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  Connected to database [burgos-miguel] (commit=1000)
+2024-05-23 10:42:34.494 INFO  <generar_dimension_hechos - Entrada Tabla> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  Finished reading query, closing connection
+2024-05-23 10:50:02.930 INFO  <Thread-104> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  Iniciado despacho de la transformaci�n [generar_dimension_hechos]
+2024-05-23 10:50:02.981 INFO  <init of Salida Tabla.0 (Thread-109)> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  Connected to database [burgos-miguel] (commit=1000)
+2024-05-23 10:50:03.162 ERROR <generar_dimension_hechos - Entrada Tabla Plana> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  Error desconocido
+2024-05-23 10:50:03.163 ERROR <generar_dimension_hechos - Entrada Tabla Plana> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  org.pentaho.di.core.exception.KettleDatabaseException: 
+An error occurred executing SQL: 
+SELECT
+  cuando_miguel_key
+
+FROM "public".cuando_ft_burgos
+
+
+SELECT
+  donde_miguel_key
+
+FROM "public".donde_ft_burgos
+
+
+SELECT
+, hombres
+, mujeres
+, superficie_ha
+
+FROM "public".ft_burgos
+ERROR: error de sintaxis en o cerca de «SELECT»
+  Position: 62
+
+	at org.pentaho.di.core.database.Database.openQuery(Database.java:1776)
+	at org.pentaho.di.trans.steps.tableinput.TableInput.doQuery(TableInput.java:242)
+	at org.pentaho.di.trans.steps.tableinput.TableInput.processRow(TableInput.java:143)
+	at org.pentaho.di.trans.step.RunThread.run(RunThread.java:62)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+Caused by: org.postgresql.util.PSQLException: ERROR: error de sintaxis en o cerca de «SELECT»
+  Position: 62
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2552)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2284)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:322)
+	at org.postgresql.jdbc.PgStatement.executeInternal(PgStatement.java:481)
+	at org.postgresql.jdbc.PgStatement.execute(PgStatement.java:401)
+	at org.postgresql.jdbc.PgStatement.executeWithFlags(PgStatement.java:322)
+	at org.postgresql.jdbc.PgStatement.executeCachedSql(PgStatement.java:308)
+	at org.postgresql.jdbc.PgStatement.executeWithFlags(PgStatement.java:284)
+	at org.postgresql.jdbc.PgStatement.executeQuery(PgStatement.java:236)
+	at org.pentaho.di.core.database.Database.openQuery(Database.java:1765)
+	... 4 more
+
+2024-05-23 10:50:03.163 INFO  <generar_dimension_hechos - Entrada Tabla Plana> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  Finished reading query, closing connection
+2024-05-23 10:50:03.163 INFO  <generar_dimension_hechos - Entrada Tabla Plana> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  Procesamiento finalizado (I=0, O=0, R=0, W=0, U=0, E=1)
+2024-05-23 10:50:03.163 WARN  <generar_dimension_hechos - Entrada Tabla Plana> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  Transformaci�n detectada 
+2024-05-23 10:50:03.164 WARN  <generar_dimension_hechos - Entrada Tabla Plana> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  Transformaci�n est� matando los otros pasos!
+2024-05-23 10:50:03.270 ERROR <generar_dimension_hechos - Selecciona/Renombra valores> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  Errores detectados!
+2024-05-23 10:50:03.271 ERROR <generar_dimension_hechos - Selecciona/Renombra valores> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  Errores detectados!
+2024-05-23 10:50:03.278 ERROR <generar_dimension_hechos - Selecciona/Renombra valores> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  Errores detectados!
+2024-05-23 10:51:04.366 INFO  <Thread-118> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  Iniciado despacho de la transformaci�n [generar_dimension_hechos]
+2024-05-23 10:51:04.414 INFO  <init of Salida Tabla.0 (Thread-123)> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  Connected to database [burgos-miguel] (commit=1000)
+2024-05-23 10:51:04.900 ERROR <generar_dimension_hechos - Entrada Tabla Plana> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  Error desconocido
+2024-05-23 10:51:04.901 ERROR <generar_dimension_hechos - Entrada Tabla Plana> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  org.pentaho.di.core.exception.KettleDatabaseException: 
+An error occurred executing SQL: 
+
+SELECT
+, hombres
+, mujeres
+, superficie_ha
+, num_filas
+FROM "public".ft_burgos
+ERROR: error de sintaxis en o cerca de «,»
+  Position: 9
+
+	at org.pentaho.di.core.database.Database.openQuery(Database.java:1776)
+	at org.pentaho.di.trans.steps.tableinput.TableInput.doQuery(TableInput.java:242)
+	at org.pentaho.di.trans.steps.tableinput.TableInput.processRow(TableInput.java:143)
+	at org.pentaho.di.trans.step.RunThread.run(RunThread.java:62)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+Caused by: org.postgresql.util.PSQLException: ERROR: error de sintaxis en o cerca de «,»
+  Position: 9
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2552)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2284)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:322)
+	at org.postgresql.jdbc.PgStatement.executeInternal(PgStatement.java:481)
+	at org.postgresql.jdbc.PgStatement.execute(PgStatement.java:401)
+	at org.postgresql.jdbc.PgStatement.executeWithFlags(PgStatement.java:322)
+	at org.postgresql.jdbc.PgStatement.executeCachedSql(PgStatement.java:308)
+	at org.postgresql.jdbc.PgStatement.executeWithFlags(PgStatement.java:284)
+	at org.postgresql.jdbc.PgStatement.executeQuery(PgStatement.java:236)
+	at org.pentaho.di.core.database.Database.openQuery(Database.java:1765)
+	... 4 more
+
+2024-05-23 10:51:04.901 INFO  <generar_dimension_hechos - Entrada Tabla Plana> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  Finished reading query, closing connection
+2024-05-23 10:51:04.901 INFO  <generar_dimension_hechos - Entrada Tabla Plana> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  Procesamiento finalizado (I=0, O=0, R=0, W=0, U=0, E=1)
+2024-05-23 10:51:04.901 WARN  <generar_dimension_hechos - Entrada Tabla Plana> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  Transformaci�n detectada 
+2024-05-23 10:51:04.902 WARN  <generar_dimension_hechos - Entrada Tabla Plana> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  Transformaci�n est� matando los otros pasos!
+2024-05-23 10:51:05.008 ERROR <generar_dimension_hechos - Selecciona/Renombra valores> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  Errores detectados!
+2024-05-23 10:51:05.009 ERROR <generar_dimension_hechos - Selecciona/Renombra valores> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  Errores detectados!
+2024-05-23 10:51:05.016 ERROR <generar_dimension_hechos - Selecciona/Renombra valores> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  Errores detectados!
+2024-05-23 10:51:18.827 INFO  <Thread-131> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  Iniciado despacho de la transformaci�n [generar_dimension_hechos]
+2024-05-23 10:51:18.878 INFO  <init of Salida Tabla.0 (Thread-136)> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  Connected to database [burgos-miguel] (commit=1000)
+2024-05-23 10:51:19.058 ERROR <generar_dimension_hechos - Entrada Tabla Plana> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  Error desconocido
+2024-05-23 10:51:19.058 ERROR <generar_dimension_hechos - Entrada Tabla Plana> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  org.pentaho.di.core.exception.KettleDatabaseException: 
+An error occurred executing SQL: 
+
+SELECT
+, hombres
+, mujeres
+, superficie_ha
+, num_filas
+FROM "public".fact_padron
+ERROR: error de sintaxis en o cerca de «,»
+  Position: 9
+
+	at org.pentaho.di.core.database.Database.openQuery(Database.java:1776)
+	at org.pentaho.di.trans.steps.tableinput.TableInput.doQuery(TableInput.java:242)
+	at org.pentaho.di.trans.steps.tableinput.TableInput.processRow(TableInput.java:143)
+	at org.pentaho.di.trans.step.RunThread.run(RunThread.java:62)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+Caused by: org.postgresql.util.PSQLException: ERROR: error de sintaxis en o cerca de «,»
+  Position: 9
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2552)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2284)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:322)
+	at org.postgresql.jdbc.PgStatement.executeInternal(PgStatement.java:481)
+	at org.postgresql.jdbc.PgStatement.execute(PgStatement.java:401)
+	at org.postgresql.jdbc.PgStatement.executeWithFlags(PgStatement.java:322)
+	at org.postgresql.jdbc.PgStatement.executeCachedSql(PgStatement.java:308)
+	at org.postgresql.jdbc.PgStatement.executeWithFlags(PgStatement.java:284)
+	at org.postgresql.jdbc.PgStatement.executeQuery(PgStatement.java:236)
+	at org.pentaho.di.core.database.Database.openQuery(Database.java:1765)
+	... 4 more
+
+2024-05-23 10:51:19.058 INFO  <generar_dimension_hechos - Entrada Tabla Plana> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  Finished reading query, closing connection
+2024-05-23 10:51:19.059 INFO  <generar_dimension_hechos - Entrada Tabla Plana> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  Procesamiento finalizado (I=0, O=0, R=0, W=0, U=0, E=1)
+2024-05-23 10:51:19.059 WARN  <generar_dimension_hechos - Entrada Tabla Plana> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  Transformaci�n detectada 
+2024-05-23 10:51:19.059 WARN  <generar_dimension_hechos - Entrada Tabla Plana> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  Transformaci�n est� matando los otros pasos!
+2024-05-23 10:51:19.170 ERROR <generar_dimension_hechos - lookup-donde> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  Errores detectados!
+2024-05-23 10:51:19.170 ERROR <generar_dimension_hechos - lookup-donde> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  Errores detectados!
+2024-05-23 10:51:19.177 ERROR <generar_dimension_hechos - lookup-donde> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  Errores detectados!
+2024-05-23 10:51:39.556 INFO  <Thread-144> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  Iniciado despacho de la transformaci�n [generar_dimension_hechos]
+2024-05-23 10:51:39.609 INFO  <init of Salida Tabla.0 (Thread-149)> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  Connected to database [burgos-miguel] (commit=1000)
+2024-05-23 10:51:39.783 ERROR <generar_dimension_hechos - Entrada Tabla Plana> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  Error desconocido
+2024-05-23 10:51:39.783 ERROR <generar_dimension_hechos - Entrada Tabla Plana> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  org.pentaho.di.core.exception.KettleDatabaseException: 
+An error occurred executing SQL: 
+SELECT
+, hombres
+, mujeres
+, superficie_ha
+, num_filas
+FROM "public".fact_padron
+
+ERROR: error de sintaxis en o cerca de «,»
+  Position: 8
+
+	at org.pentaho.di.core.database.Database.openQuery(Database.java:1776)
+	at org.pentaho.di.trans.steps.tableinput.TableInput.doQuery(TableInput.java:242)
+	at org.pentaho.di.trans.steps.tableinput.TableInput.processRow(TableInput.java:143)
+	at org.pentaho.di.trans.step.RunThread.run(RunThread.java:62)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+Caused by: org.postgresql.util.PSQLException: ERROR: error de sintaxis en o cerca de «,»
+  Position: 8
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2552)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2284)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:322)
+	at org.postgresql.jdbc.PgStatement.executeInternal(PgStatement.java:481)
+	at org.postgresql.jdbc.PgStatement.execute(PgStatement.java:401)
+	at org.postgresql.jdbc.PgStatement.executeWithFlags(PgStatement.java:322)
+	at org.postgresql.jdbc.PgStatement.executeCachedSql(PgStatement.java:308)
+	at org.postgresql.jdbc.PgStatement.executeWithFlags(PgStatement.java:284)
+	at org.postgresql.jdbc.PgStatement.executeQuery(PgStatement.java:236)
+	at org.pentaho.di.core.database.Database.openQuery(Database.java:1765)
+	... 4 more
+
+2024-05-23 10:51:39.783 INFO  <generar_dimension_hechos - Entrada Tabla Plana> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  Finished reading query, closing connection
+2024-05-23 10:51:39.784 INFO  <generar_dimension_hechos - Entrada Tabla Plana> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  Procesamiento finalizado (I=0, O=0, R=0, W=0, U=0, E=1)
+2024-05-23 10:51:39.784 WARN  <generar_dimension_hechos - Entrada Tabla Plana> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  Transformaci�n detectada 
+2024-05-23 10:51:39.784 WARN  <generar_dimension_hechos - Entrada Tabla Plana> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  Transformaci�n est� matando los otros pasos!
+2024-05-23 10:51:39.888 ERROR <generar_dimension_hechos - lookup-cuando> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  Errores detectados!
+2024-05-23 10:51:39.889 ERROR <generar_dimension_hechos - lookup-cuando> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  Errores detectados!
+2024-05-23 10:51:39.895 ERROR <generar_dimension_hechos - lookup-cuando> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  Errores detectados!
+2024-05-23 10:51:58.977 INFO  <Thread-157> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  Iniciado despacho de la transformaci�n [generar_dimension_hechos]
+2024-05-23 10:51:59.025 INFO  <init of Salida Tabla.0 (Thread-162)> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  Connected to database [burgos-miguel] (commit=1000)
+2024-05-23 10:51:59.212 INFO  <generar_dimension_hechos - Entrada Tabla Plana> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  Finished reading query, closing connection
+2024-05-23 10:53:21.056 INFO  <Thread-173> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  Iniciado despacho de la transformaci�n [generar_dimension_hechos]
+2024-05-23 10:53:21.125 INFO  <init of Salida Tabla.0 (Thread-178)> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  Connected to database [burgos-miguel] (commit=1000)
+2024-05-23 10:53:21.285 INFO  <generar_dimension_hechos - Entrada Tabla Plana> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  Finished reading query, closing connection
+2024-05-23 10:55:27.865 INFO  <Thread-192> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\crear_ft_hechos.ktr]  Iniciado despacho de la transformaci�n [crear_ft_hechos]
+2024-05-23 10:55:27.944 INFO  <crear_ft_hechos - Ejecutar script SQL> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\crear_ft_hechos.ktr]  Terminado la lectura de la consulta, cerrando conexi�n.
+2024-05-23 10:55:27.945 INFO  <crear_ft_hechos - Ejecutar script SQL> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\crear_ft_hechos.ktr]  Procesamiento finalizado (I=0, O=0, R=0, W=1, U=0, E=0)
+2024-05-23 10:55:31.813 INFO  <Thread-197> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  Iniciado despacho de la transformaci�n [generar_dimension_hechos]
+2024-05-23 10:55:31.900 INFO  <init of Salida Tabla.0 (Thread-202)> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  Connected to database [burgos-miguel] (commit=1000)
+2024-05-23 10:55:32.187 INFO  <generar_dimension_hechos - Entrada Tabla Plana> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  Finished reading query, closing connection
+2024-05-23 10:57:15.386 INFO  <Thread-211> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  Iniciado despacho de la transformaci�n [generar_dimension_hechos]
+2024-05-23 10:57:15.482 INFO  <init of Salida Tabla.0 (Thread-216)> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  Connected to database [burgos-miguel] (commit=1000)
+2024-05-23 10:57:15.657 INFO  <generar_dimension_hechos - Entrada Tabla Plana> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  Finished reading query, closing connection
+2024-05-23 10:57:59.426 INFO  <Thread-225> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  Iniciado despacho de la transformaci�n [generar_dimension_hechos]
+2024-05-23 10:57:59.494 INFO  <init of Salida Tabla.0 (Thread-230)> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  Connected to database [burgos-miguel] (commit=1000)
+2024-05-23 10:57:59.789 ERROR <generar_dimension_hechos - Entrada Tabla Plana> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  Error desconocido
+2024-05-23 10:57:59.789 ERROR <generar_dimension_hechos - Entrada Tabla Plana> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  org.pentaho.di.core.exception.KettleDatabaseException: 
+An error occurred executing SQL: 
+SELECT
+  cod_municipio
+,  hombres
+, mujeres
+, superficie_ha
+, num_filas
+FROM "public".fact_padron
+
+ERROR: no existe la columna «cod_municipio»
+  Position: 10
+
+	at org.pentaho.di.core.database.Database.openQuery(Database.java:1776)
+	at org.pentaho.di.trans.steps.tableinput.TableInput.doQuery(TableInput.java:242)
+	at org.pentaho.di.trans.steps.tableinput.TableInput.processRow(TableInput.java:143)
+	at org.pentaho.di.trans.step.RunThread.run(RunThread.java:62)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+Caused by: org.postgresql.util.PSQLException: ERROR: no existe la columna «cod_municipio»
+  Position: 10
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2552)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2284)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:322)
+	at org.postgresql.jdbc.PgStatement.executeInternal(PgStatement.java:481)
+	at org.postgresql.jdbc.PgStatement.execute(PgStatement.java:401)
+	at org.postgresql.jdbc.PgStatement.executeWithFlags(PgStatement.java:322)
+	at org.postgresql.jdbc.PgStatement.executeCachedSql(PgStatement.java:308)
+	at org.postgresql.jdbc.PgStatement.executeWithFlags(PgStatement.java:284)
+	at org.postgresql.jdbc.PgStatement.executeQuery(PgStatement.java:236)
+	at org.pentaho.di.core.database.Database.openQuery(Database.java:1765)
+	... 4 more
+
+2024-05-23 10:57:59.789 INFO  <generar_dimension_hechos - Entrada Tabla Plana> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  Finished reading query, closing connection
+2024-05-23 10:57:59.789 INFO  <generar_dimension_hechos - Entrada Tabla Plana> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  Procesamiento finalizado (I=0, O=0, R=0, W=0, U=0, E=1)
+2024-05-23 10:57:59.789 WARN  <generar_dimension_hechos - Entrada Tabla Plana> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  Transformaci�n detectada 
+2024-05-23 10:57:59.789 WARN  <generar_dimension_hechos - Entrada Tabla Plana> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  Transformaci�n est� matando los otros pasos!
+2024-05-23 10:57:59.901 ERROR <generar_dimension_hechos - Selecciona/Renombra valores> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  Errores detectados!
+2024-05-23 10:57:59.902 ERROR <generar_dimension_hechos - Selecciona/Renombra valores> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  Errores detectados!
+2024-05-23 10:57:59.911 ERROR <generar_dimension_hechos - Selecciona/Renombra valores> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  Errores detectados!
+2024-05-23 10:58:20.991 INFO  <Thread-238> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  Iniciado despacho de la transformaci�n [generar_dimension_hechos]
+2024-05-23 10:58:21.065 INFO  <init of Salida Tabla.0 (Thread-243)> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  Connected to database [burgos-miguel] (commit=1000)
+2024-05-23 10:58:21.362 ERROR <generar_dimension_hechos - lookup-cuando> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  Error desconocido
+2024-05-23 10:58:21.362 ERROR <generar_dimension_hechos - lookup-cuando> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  org.pentaho.di.core.exception.KettleStepException: 
+Se requiere el campo [periodo] pero no se pudo encontrar!
+
+	at org.pentaho.di.trans.steps.databaselookup.DatabaseLookup.processRow(DatabaseLookup.java:398)
+	at org.pentaho.di.trans.step.RunThread.run(RunThread.java:62)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+
+2024-05-23 10:58:21.362 INFO  <generar_dimension_hechos - Entrada Tabla Plana> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  Finished reading query, closing connection
+2024-05-23 10:58:21.363 INFO  <generar_dimension_hechos - lookup-cuando> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  Procesamiento finalizado (I=0, O=0, R=1, W=0, U=0, E=1)
+2024-05-23 10:58:21.363 WARN  <generar_dimension_hechos - lookup-cuando> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  Transformaci�n detectada 
+2024-05-23 10:58:21.363 INFO  <generar_dimension_hechos - Entrada Tabla Plana> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  Procesamiento finalizado (I=64, O=0, R=0, W=63, U=0, E=0)
+2024-05-23 10:58:21.363 WARN  <generar_dimension_hechos - lookup-cuando> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  Transformaci�n est� matando los otros pasos!
+2024-05-23 10:58:21.470 ERROR <generar_dimension_hechos - Entrada Tabla Plana> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  Errores detectados!
+2024-05-23 10:58:21.470 ERROR <generar_dimension_hechos - Entrada Tabla Plana> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  Errores detectados!
+2024-05-23 10:58:21.481 ERROR <generar_dimension_hechos - Entrada Tabla Plana> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  Errores detectados!
+2024-05-23 10:58:47.903 INFO  <Thread-252> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  Iniciado despacho de la transformaci�n [generar_dimension_hechos]
+2024-05-23 10:58:47.988 INFO  <init of Salida Tabla.0 (Thread-257)> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  Connected to database [burgos-miguel] (commit=1000)
+2024-05-23 10:58:48.307 INFO  <generar_dimension_hechos - Entrada Tabla Plana> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  Finished reading query, closing connection
+2024-05-23 10:58:48.308 ERROR <generar_dimension_hechos - lookup-donde> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  Error desconocido
+2024-05-23 10:58:48.308 ERROR <generar_dimension_hechos - lookup-donde> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  org.pentaho.di.core.exception.KettleStepException: 
+Se requiere el campo [nivel_habitantes] pero no se pudo encontrar!
+
+	at org.pentaho.di.trans.steps.databaselookup.DatabaseLookup.processRow(DatabaseLookup.java:398)
+	at org.pentaho.di.trans.step.RunThread.run(RunThread.java:62)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+
+2024-05-23 10:58:48.308 INFO  <generar_dimension_hechos - Entrada Tabla Plana> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  Procesamiento finalizado (I=1113, O=0, R=0, W=1113, U=0, E=0)
+2024-05-23 10:58:48.309 INFO  <generar_dimension_hechos - lookup-donde> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  Procesamiento finalizado (I=0, O=0, R=1, W=0, U=0, E=1)
+2024-05-23 10:58:48.309 WARN  <generar_dimension_hechos - lookup-donde> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  Transformaci�n detectada 
+2024-05-23 10:58:48.309 WARN  <generar_dimension_hechos - lookup-donde> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  Transformaci�n est� matando los otros pasos!
+2024-05-23 10:58:48.309 INFO  <generar_dimension_hechos - lookup-cuando> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  Procesamiento finalizado (I=4, O=0, R=4, W=3, U=0, E=0)
+2024-05-23 10:58:48.422 ERROR <generar_dimension_hechos - lookup-cuando> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  Errores detectados!
+2024-05-23 10:58:48.423 ERROR <generar_dimension_hechos - lookup-cuando> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  Errores detectados!
+2024-05-23 10:58:48.430 ERROR <generar_dimension_hechos - lookup-cuando> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  Errores detectados!
+2024-05-23 10:59:03.778 INFO  <Thread-266> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  Iniciado despacho de la transformaci�n [generar_dimension_hechos]
+2024-05-23 10:59:03.868 INFO  <init of Salida Tabla.0 (Thread-271)> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  Connected to database [burgos-miguel] (commit=1000)
+2024-05-23 10:59:04.077 INFO  <generar_dimension_hechos - Entrada Tabla Plana> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  Finished reading query, closing connection
+2024-05-23 10:59:04.078 INFO  <generar_dimension_hechos - Entrada Tabla Plana> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  Procesamiento finalizado (I=1113, O=0, R=0, W=1113, U=0, E=0)
+2024-05-23 10:59:04.095 ERROR <generar_dimension_hechos - Selecciona/Renombra valores> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  No se ha podido encontrar el campo 'num_filas' en la fila!
+2024-05-23 10:59:04.096 INFO  <generar_dimension_hechos - Selecciona/Renombra valores> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  Procesamiento finalizado (I=0, O=0, R=1, W=0, U=0, E=1)
+2024-05-23 10:59:04.096 WARN  <generar_dimension_hechos - Selecciona/Renombra valores> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  Transformaci�n detectada 
+2024-05-23 10:59:04.096 WARN  <generar_dimension_hechos - Selecciona/Renombra valores> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  Transformaci�n est� matando los otros pasos!
+2024-05-23 10:59:04.096 INFO  <generar_dimension_hechos - lookup-cuando> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  Procesamiento finalizado (I=51, O=0, R=51, W=50, U=0, E=0)
+2024-05-23 10:59:04.097 INFO  <generar_dimension_hechos - lookup-donde> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  Procesamiento finalizado (I=2, O=0, R=2, W=1, U=0, E=0)
+2024-05-23 10:59:04.215 ERROR <generar_dimension_hechos - lookup-cuando> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  Errores detectados!
+2024-05-23 10:59:04.216 ERROR <generar_dimension_hechos - lookup-cuando> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  Errores detectados!
+2024-05-23 10:59:04.222 ERROR <generar_dimension_hechos - lookup-cuando> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  Errores detectados!
+2024-05-23 10:59:37.257 INFO  <Thread-280> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  Iniciado despacho de la transformaci�n [generar_dimension_hechos]
+2024-05-23 10:59:37.358 INFO  <init of Salida Tabla.0 (Thread-285)> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  Connected to database [burgos-miguel] (commit=1000)
+2024-05-23 10:59:37.536 INFO  <generar_dimension_hechos - Entrada Tabla Plana> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  Finished reading query, closing connection
+2024-05-23 10:59:37.536 INFO  <generar_dimension_hechos - Entrada Tabla Plana> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  Procesamiento finalizado (I=1113, O=0, R=0, W=1113, U=0, E=0)
+2024-05-23 10:59:37.715 INFO  <generar_dimension_hechos - lookup-cuando> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  Procesamiento finalizado (I=1113, O=0, R=1113, W=1113, U=0, E=0)
+2024-05-23 10:59:37.773 INFO  <generar_dimension_hechos - lookup-donde> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  Procesamiento finalizado (I=1113, O=0, R=1113, W=1113, U=0, E=0)
+2024-05-23 10:59:37.797 ERROR <generar_dimension_hechos - Salida Tabla> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  Because of an error, this step can't continue: 
+2024-05-23 10:59:37.797 ERROR <generar_dimension_hechos - Salida Tabla> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  org.pentaho.di.core.exception.KettleException: 
+Error batch inserting rows into table [fact_padron].
+Errors encountered (first 10):
+ERROR: llave duplicada viola restricción de unicidad «fact_padron_pkey»
+  Detail: Ya existe la llave (cuando_miguel_key, donde_miguel_key)=(1, 1).
+
+
+Error updating batch
+Batch entry 371 INSERT INTO "public".fact_padron (cuando_miguel_key, donde_miguel_key, hombres, mujeres, superficie_ha) VALUES ( 1,  1,  18.0,  19.0,  3507.3063) was aborted: ERROR: llave duplicada viola restricción de unicidad «fact_padron_pkey»
+  Detail: Ya existe la llave (cuando_miguel_key, donde_miguel_key)=(1, 1).  Call getNextException to see other errors in the batch.
+
+
+	at org.pentaho.di.trans.steps.tableoutput.TableOutput.writeToTable(TableOutput.java:348)
+	at org.pentaho.di.trans.steps.tableoutput.TableOutput.processRow(TableOutput.java:125)
+	at org.pentaho.di.trans.step.RunThread.run(RunThread.java:62)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+Caused by: org.pentaho.di.core.exception.KettleDatabaseBatchException: 
+Error updating batch
+Batch entry 371 INSERT INTO "public".fact_padron (cuando_miguel_key, donde_miguel_key, hombres, mujeres, superficie_ha) VALUES ( 1,  1,  18.0,  19.0,  3507.3063) was aborted: ERROR: llave duplicada viola restricción de unicidad «fact_padron_pkey»
+  Detail: Ya existe la llave (cuando_miguel_key, donde_miguel_key)=(1, 1).  Call getNextException to see other errors in the batch.
+
+	at org.pentaho.di.core.database.Database.createKettleDatabaseBatchException(Database.java:1440)
+	at org.pentaho.di.trans.steps.tableoutput.TableOutput.writeToTable(TableOutput.java:295)
+	... 3 more
+Caused by: java.sql.BatchUpdateException: Batch entry 371 INSERT INTO "public".fact_padron (cuando_miguel_key, donde_miguel_key, hombres, mujeres, superficie_ha) VALUES ( 1,  1,  18.0,  19.0,  3507.3063) was aborted: ERROR: llave duplicada viola restricción de unicidad «fact_padron_pkey»
+  Detail: Ya existe la llave (cuando_miguel_key, donde_miguel_key)=(1, 1).  Call getNextException to see other errors in the batch.
+	at org.postgresql.jdbc.BatchResultHandler.handleError(BatchResultHandler.java:169)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2285)
+	at org.postgresql.core.v3.QueryExecutorImpl.flushIfDeadlockRisk(QueryExecutorImpl.java:1403)
+	at org.postgresql.core.v3.QueryExecutorImpl.sendQuery(QueryExecutorImpl.java:1428)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:506)
+	at org.postgresql.jdbc.PgStatement.internalExecuteBatch(PgStatement.java:878)
+	at org.postgresql.jdbc.PgStatement.executeBatch(PgStatement.java:901)
+	at org.postgresql.jdbc.PgPreparedStatement.executeBatch(PgPreparedStatement.java:1644)
+	at org.pentaho.di.trans.steps.tableoutput.TableOutput.writeToTable(TableOutput.java:291)
+	... 3 more
+Caused by: org.postgresql.util.PSQLException: ERROR: llave duplicada viola restricción de unicidad «fact_padron_pkey»
+  Detail: Ya existe la llave (cuando_miguel_key, donde_miguel_key)=(1, 1).
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2552)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2284)
+	... 10 more
+
+2024-05-23 10:59:37.800 INFO  <generar_dimension_hechos - Salida Tabla> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  Procesamiento finalizado (I=0, O=999, R=1000, W=0, U=0, E=1)
+2024-05-23 10:59:37.800 WARN  <generar_dimension_hechos - Salida Tabla> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  Transformaci�n detectada 
+2024-05-23 10:59:37.800 WARN  <generar_dimension_hechos - Salida Tabla> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  Transformaci�n est� matando los otros pasos!
+2024-05-23 10:59:37.802 INFO  <generar_dimension_hechos - Selecciona/Renombra valores> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  Procesamiento finalizado (I=0, O=0, R=1113, W=1113, U=0, E=0)
+2024-05-23 10:59:37.918 ERROR <generar_dimension_hechos - Selecciona/Renombra valores> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  Errores detectados!
+2024-05-23 10:59:37.918 ERROR <generar_dimension_hechos - Selecciona/Renombra valores> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  Errores detectados!
+2024-05-23 10:59:37.926 ERROR <generar_dimension_hechos - Selecciona/Renombra valores> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  Errores detectados!
+2024-05-23 11:00:24.264 INFO  <Thread-297> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\crear_ft_hechos.ktr]  Iniciado despacho de la transformaci�n [crear_ft_hechos]
+2024-05-23 11:00:24.343 INFO  <crear_ft_hechos - Ejecutar script SQL> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\crear_ft_hechos.ktr]  Terminado la lectura de la consulta, cerrando conexi�n.
+2024-05-23 11:00:24.344 INFO  <crear_ft_hechos - Ejecutar script SQL> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\crear_ft_hechos.ktr]  Procesamiento finalizado (I=0, O=0, R=0, W=1, U=0, E=0)
+2024-05-23 11:00:38.947 INFO  <Thread-302> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  Iniciado despacho de la transformaci�n [generar_dimension_hechos]
+2024-05-23 11:00:39.014 INFO  <init of Salida Tabla.0 (Thread-307)> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  Connected to database [burgos-miguel] (commit=1000)
+2024-05-23 11:00:39.274 INFO  <generar_dimension_hechos - Entrada Tabla Plana> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  Finished reading query, closing connection
+2024-05-23 11:00:39.274 INFO  <generar_dimension_hechos - Entrada Tabla Plana> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  Procesamiento finalizado (I=1113, O=0, R=0, W=1113, U=0, E=0)
+2024-05-23 11:00:39.418 INFO  <generar_dimension_hechos - lookup-cuando> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  Procesamiento finalizado (I=1113, O=0, R=1113, W=1113, U=0, E=0)
+2024-05-23 11:00:39.465 INFO  <generar_dimension_hechos - lookup-donde> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  Procesamiento finalizado (I=1113, O=0, R=1113, W=1113, U=0, E=0)
+2024-05-23 11:00:39.477 INFO  <generar_dimension_hechos - Selecciona/Renombra valores> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  Procesamiento finalizado (I=0, O=0, R=1113, W=1113, U=0, E=0)
+2024-05-23 11:00:39.488 ERROR <generar_dimension_hechos - Salida Tabla> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  Because of an error, this step can't continue: 
+2024-05-23 11:00:39.488 ERROR <generar_dimension_hechos - Salida Tabla> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  org.pentaho.di.core.exception.KettleException: 
+Error batch inserting rows into table [fact_padron].
+Errors encountered (first 10):
+ERROR: llave duplicada viola restricción de unicidad «fact_padron_pkey»
+  Detail: Ya existe la llave (cuando_miguel_key, donde_miguel_key)=(1, 1).
+
+
+Error updating batch
+Batch entry 371 INSERT INTO "public".fact_padron (cuando_miguel_key, donde_miguel_key, hombres, mujeres, superficie_ha) VALUES ( 1,  1,  18.0,  19.0,  3507.3063) was aborted: ERROR: llave duplicada viola restricción de unicidad «fact_padron_pkey»
+  Detail: Ya existe la llave (cuando_miguel_key, donde_miguel_key)=(1, 1).  Call getNextException to see other errors in the batch.
+
+
+	at org.pentaho.di.trans.steps.tableoutput.TableOutput.writeToTable(TableOutput.java:348)
+	at org.pentaho.di.trans.steps.tableoutput.TableOutput.processRow(TableOutput.java:125)
+	at org.pentaho.di.trans.step.RunThread.run(RunThread.java:62)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+Caused by: org.pentaho.di.core.exception.KettleDatabaseBatchException: 
+Error updating batch
+Batch entry 371 INSERT INTO "public".fact_padron (cuando_miguel_key, donde_miguel_key, hombres, mujeres, superficie_ha) VALUES ( 1,  1,  18.0,  19.0,  3507.3063) was aborted: ERROR: llave duplicada viola restricción de unicidad «fact_padron_pkey»
+  Detail: Ya existe la llave (cuando_miguel_key, donde_miguel_key)=(1, 1).  Call getNextException to see other errors in the batch.
+
+	at org.pentaho.di.core.database.Database.createKettleDatabaseBatchException(Database.java:1440)
+	at org.pentaho.di.trans.steps.tableoutput.TableOutput.writeToTable(TableOutput.java:295)
+	... 3 more
+Caused by: java.sql.BatchUpdateException: Batch entry 371 INSERT INTO "public".fact_padron (cuando_miguel_key, donde_miguel_key, hombres, mujeres, superficie_ha) VALUES ( 1,  1,  18.0,  19.0,  3507.3063) was aborted: ERROR: llave duplicada viola restricción de unicidad «fact_padron_pkey»
+  Detail: Ya existe la llave (cuando_miguel_key, donde_miguel_key)=(1, 1).  Call getNextException to see other errors in the batch.
+	at org.postgresql.jdbc.BatchResultHandler.handleError(BatchResultHandler.java:169)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2285)
+	at org.postgresql.core.v3.QueryExecutorImpl.flushIfDeadlockRisk(QueryExecutorImpl.java:1403)
+	at org.postgresql.core.v3.QueryExecutorImpl.sendQuery(QueryExecutorImpl.java:1428)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:506)
+	at org.postgresql.jdbc.PgStatement.internalExecuteBatch(PgStatement.java:878)
+	at org.postgresql.jdbc.PgStatement.executeBatch(PgStatement.java:901)
+	at org.postgresql.jdbc.PgPreparedStatement.executeBatch(PgPreparedStatement.java:1644)
+	at org.pentaho.di.trans.steps.tableoutput.TableOutput.writeToTable(TableOutput.java:291)
+	... 3 more
+Caused by: org.postgresql.util.PSQLException: ERROR: llave duplicada viola restricción de unicidad «fact_padron_pkey»
+  Detail: Ya existe la llave (cuando_miguel_key, donde_miguel_key)=(1, 1).
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2552)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2284)
+	... 10 more
+
+2024-05-23 11:00:39.490 INFO  <generar_dimension_hechos - Salida Tabla> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  Procesamiento finalizado (I=0, O=999, R=1000, W=0, U=0, E=1)
+2024-05-23 11:00:39.490 ERROR <generar_dimension_hechos - Salida Tabla> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  Errores detectados!
+2024-05-23 11:00:39.491 ERROR <generar_dimension_hechos - Salida Tabla> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  Errores detectados!
+2024-05-23 11:00:39.500 ERROR <generar_dimension_hechos - Salida Tabla> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  Errores detectados!
+2024-05-23 11:00:39.518 WARN  <generar_dimension_hechos - Salida Tabla> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  Transformaci�n detectada 
+2024-05-23 11:00:39.519 WARN  <generar_dimension_hechos - Salida Tabla> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  Transformaci�n est� matando los otros pasos!
+2024-05-23 11:01:47.613 INFO  <Thread-318> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  Iniciado despacho de la transformaci�n [generar_dimension_hechos]
+2024-05-23 11:01:47.680 INFO  <init of Salida Tabla.0 (Thread-323)> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  Connected to database [burgos-miguel] (commit=1000)
+2024-05-23 11:01:47.943 INFO  <generar_dimension_hechos - Entrada Tabla Plana> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  Finished reading query, closing connection
+2024-05-23 11:01:47.944 INFO  <generar_dimension_hechos - Entrada Tabla Plana> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  Procesamiento finalizado (I=1113, O=0, R=0, W=1113, U=0, E=0)
+2024-05-23 11:01:48.057 INFO  <generar_dimension_hechos - lookup-cuando> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  Procesamiento finalizado (I=1113, O=0, R=1113, W=1113, U=0, E=0)
+2024-05-23 11:01:48.109 INFO  <generar_dimension_hechos - lookup-donde> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  Procesamiento finalizado (I=1113, O=0, R=1113, W=1113, U=0, E=0)
+2024-05-23 11:01:48.115 ERROR <generar_dimension_hechos - Salida Tabla> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  Because of an error, this step can't continue: 
+2024-05-23 11:01:48.115 ERROR <generar_dimension_hechos - Salida Tabla> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  org.pentaho.di.core.exception.KettleException: 
+Error batch inserting rows into table [fact_padron].
+Errors encountered (first 10):
+ERROR: error de sintaxis en o cerca de «)»
+  Position: 35
+
+
+Error updating batch
+Batch entry 0 INSERT INTO "public".fact_padron () VALUES () was aborted: ERROR: error de sintaxis en o cerca de «)»
+  Position: 35  Call getNextException to see other errors in the batch.
+
+
+	at org.pentaho.di.trans.steps.tableoutput.TableOutput.writeToTable(TableOutput.java:348)
+	at org.pentaho.di.trans.steps.tableoutput.TableOutput.processRow(TableOutput.java:125)
+	at org.pentaho.di.trans.step.RunThread.run(RunThread.java:62)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+Caused by: org.pentaho.di.core.exception.KettleDatabaseBatchException: 
+Error updating batch
+Batch entry 0 INSERT INTO "public".fact_padron () VALUES () was aborted: ERROR: error de sintaxis en o cerca de «)»
+  Position: 35  Call getNextException to see other errors in the batch.
+
+	at org.pentaho.di.core.database.Database.createKettleDatabaseBatchException(Database.java:1440)
+	at org.pentaho.di.trans.steps.tableoutput.TableOutput.writeToTable(TableOutput.java:295)
+	... 3 more
+Caused by: java.sql.BatchUpdateException: Batch entry 0 INSERT INTO "public".fact_padron () VALUES () was aborted: ERROR: error de sintaxis en o cerca de «)»
+  Position: 35  Call getNextException to see other errors in the batch.
+	at org.postgresql.jdbc.BatchResultHandler.handleError(BatchResultHandler.java:169)
+	at org.postgresql.jdbc.PgStatement.internalExecuteBatch(PgStatement.java:862)
+	at org.postgresql.jdbc.PgStatement.executeBatch(PgStatement.java:901)
+	at org.postgresql.jdbc.PgPreparedStatement.executeBatch(PgPreparedStatement.java:1644)
+	at org.pentaho.di.trans.steps.tableoutput.TableOutput.writeToTable(TableOutput.java:291)
+	... 3 more
+Caused by: org.postgresql.util.PSQLException: ERROR: error de sintaxis en o cerca de «)»
+  Position: 35
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2552)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2284)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:322)
+	at org.postgresql.jdbc.PgStatement.internalExecuteBatch(PgStatement.java:859)
+	... 6 more
+
+2024-05-23 11:01:48.116 INFO  <generar_dimension_hechos - Salida Tabla> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  Procesamiento finalizado (I=0, O=999, R=1000, W=0, U=0, E=1)
+2024-05-23 11:01:48.116 WARN  <generar_dimension_hechos - Salida Tabla> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  Transformaci�n detectada 
+2024-05-23 11:01:48.116 WARN  <generar_dimension_hechos - Salida Tabla> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  Transformaci�n est� matando los otros pasos!
+2024-05-23 11:01:48.128 INFO  <generar_dimension_hechos - Selecciona/Renombra valores> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  Procesamiento finalizado (I=0, O=0, R=1113, W=1113, U=0, E=0)
+2024-05-23 11:01:48.227 ERROR <generar_dimension_hechos - Selecciona/Renombra valores> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  Errores detectados!
+2024-05-23 11:01:48.228 ERROR <generar_dimension_hechos - Selecciona/Renombra valores> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  Errores detectados!
+2024-05-23 11:01:48.235 ERROR <generar_dimension_hechos - Selecciona/Renombra valores> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  Errores detectados!
+2024-05-23 11:04:34.444 INFO  <Thread-338> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\crear_ft_hechos.ktr]  Iniciado despacho de la transformaci�n [crear_ft_hechos]
+2024-05-23 11:04:34.546 INFO  <crear_ft_hechos - Ejecutar script SQL> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\crear_ft_hechos.ktr]  Terminado la lectura de la consulta, cerrando conexi�n.
+2024-05-23 11:04:34.546 INFO  <crear_ft_hechos - Ejecutar script SQL> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\crear_ft_hechos.ktr]  Procesamiento finalizado (I=0, O=0, R=0, W=1, U=0, E=0)
+2024-05-23 11:04:44.292 INFO  <Thread-343> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  Iniciado despacho de la transformaci�n [generar_dimension_hechos]
+2024-05-23 11:04:44.724 INFO  <generar_dimension_hechos - Entrada Tabla Plana> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  Finished reading query, closing connection
+2024-05-23 11:04:44.725 INFO  <generar_dimension_hechos - Entrada Tabla Plana> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  Procesamiento finalizado (I=1113, O=0, R=0, W=1113, U=0, E=0)
+2024-05-23 11:04:44.867 INFO  <generar_dimension_hechos - lookup-cuando> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  Procesamiento finalizado (I=1113, O=0, R=1113, W=1113, U=0, E=0)
+2024-05-23 11:04:44.919 INFO  <generar_dimension_hechos - lookup-donde> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  Procesamiento finalizado (I=1113, O=0, R=1113, W=1113, U=0, E=0)
+2024-05-23 11:04:44.949 INFO  <generar_dimension_hechos - Selecciona/Renombra valores> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  Procesamiento finalizado (I=0, O=0, R=1113, W=1113, U=0, E=0)
+2024-05-23 11:05:52.204 INFO  <Thread-358> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  Iniciado despacho de la transformaci�n [generar_dimension_hechos]
+2024-05-23 11:05:52.282 INFO  <init of Salida Tabla.0 (Thread-363)> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  Connected to database [burgos-miguel] (commit=1000)
+2024-05-23 11:05:52.436 INFO  <generar_dimension_hechos - Entrada Tabla Plana> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  Finished reading query, closing connection
+2024-05-23 11:05:52.437 INFO  <generar_dimension_hechos - Entrada Tabla Plana> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  Procesamiento finalizado (I=1113, O=0, R=0, W=1113, U=0, E=0)
+2024-05-23 11:05:52.548 INFO  <generar_dimension_hechos - lookup-cuando> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  Procesamiento finalizado (I=1113, O=0, R=1113, W=1113, U=0, E=0)
+2024-05-23 11:05:52.598 INFO  <generar_dimension_hechos - lookup-donde> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  Procesamiento finalizado (I=1113, O=0, R=1113, W=1113, U=0, E=0)
+2024-05-23 11:05:52.617 ERROR <generar_dimension_hechos - Salida Tabla> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  Because of an error, this step can't continue: 
+2024-05-23 11:05:52.618 ERROR <generar_dimension_hechos - Salida Tabla> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  org.pentaho.di.core.exception.KettleException: 
+Error batch inserting rows into table [fact_padron].
+Errors encountered (first 10):
+ERROR: llave duplicada viola restricción de unicidad «fact_padron_pkey»
+  Detail: Ya existe la llave (cuando_miguel_key, donde_miguel_key)=(1, 1).
+
+
+Error updating batch
+Batch entry 371 INSERT INTO "public".fact_padron (cuando_miguel_key, donde_miguel_key, hombres, mujeres, superficie_ha) VALUES ( 1,  1,  18.0,  19.0,  3507.3063) was aborted: ERROR: llave duplicada viola restricción de unicidad «fact_padron_pkey»
+  Detail: Ya existe la llave (cuando_miguel_key, donde_miguel_key)=(1, 1).  Call getNextException to see other errors in the batch.
+
+
+	at org.pentaho.di.trans.steps.tableoutput.TableOutput.writeToTable(TableOutput.java:348)
+	at org.pentaho.di.trans.steps.tableoutput.TableOutput.processRow(TableOutput.java:125)
+	at org.pentaho.di.trans.step.RunThread.run(RunThread.java:62)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+Caused by: org.pentaho.di.core.exception.KettleDatabaseBatchException: 
+Error updating batch
+Batch entry 371 INSERT INTO "public".fact_padron (cuando_miguel_key, donde_miguel_key, hombres, mujeres, superficie_ha) VALUES ( 1,  1,  18.0,  19.0,  3507.3063) was aborted: ERROR: llave duplicada viola restricción de unicidad «fact_padron_pkey»
+  Detail: Ya existe la llave (cuando_miguel_key, donde_miguel_key)=(1, 1).  Call getNextException to see other errors in the batch.
+
+	at org.pentaho.di.core.database.Database.createKettleDatabaseBatchException(Database.java:1440)
+	at org.pentaho.di.trans.steps.tableoutput.TableOutput.writeToTable(TableOutput.java:295)
+	... 3 more
+Caused by: java.sql.BatchUpdateException: Batch entry 371 INSERT INTO "public".fact_padron (cuando_miguel_key, donde_miguel_key, hombres, mujeres, superficie_ha) VALUES ( 1,  1,  18.0,  19.0,  3507.3063) was aborted: ERROR: llave duplicada viola restricción de unicidad «fact_padron_pkey»
+  Detail: Ya existe la llave (cuando_miguel_key, donde_miguel_key)=(1, 1).  Call getNextException to see other errors in the batch.
+	at org.postgresql.jdbc.BatchResultHandler.handleError(BatchResultHandler.java:169)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2285)
+	at org.postgresql.core.v3.QueryExecutorImpl.flushIfDeadlockRisk(QueryExecutorImpl.java:1403)
+	at org.postgresql.core.v3.QueryExecutorImpl.sendQuery(QueryExecutorImpl.java:1428)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:506)
+	at org.postgresql.jdbc.PgStatement.internalExecuteBatch(PgStatement.java:878)
+	at org.postgresql.jdbc.PgStatement.executeBatch(PgStatement.java:901)
+	at org.postgresql.jdbc.PgPreparedStatement.executeBatch(PgPreparedStatement.java:1644)
+	at org.pentaho.di.trans.steps.tableoutput.TableOutput.writeToTable(TableOutput.java:291)
+	... 3 more
+Caused by: org.postgresql.util.PSQLException: ERROR: llave duplicada viola restricción de unicidad «fact_padron_pkey»
+  Detail: Ya existe la llave (cuando_miguel_key, donde_miguel_key)=(1, 1).
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2552)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2284)
+	... 10 more
+
+2024-05-23 11:05:52.618 INFO  <generar_dimension_hechos - Salida Tabla> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  Procesamiento finalizado (I=0, O=999, R=1000, W=0, U=0, E=1)
+2024-05-23 11:05:52.618 WARN  <generar_dimension_hechos - Salida Tabla> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  Transformaci�n detectada 
+2024-05-23 11:05:52.618 WARN  <generar_dimension_hechos - Salida Tabla> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  Transformaci�n est� matando los otros pasos!
+2024-05-23 11:05:52.619 INFO  <generar_dimension_hechos - Selecciona/Renombra valores> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  Procesamiento finalizado (I=0, O=0, R=1113, W=1113, U=0, E=0)
+2024-05-23 11:05:52.734 ERROR <generar_dimension_hechos - Selecciona/Renombra valores> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  Errores detectados!
+2024-05-23 11:05:52.734 ERROR <generar_dimension_hechos - Selecciona/Renombra valores> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  Errores detectados!
+2024-05-23 11:05:52.744 ERROR <generar_dimension_hechos - Selecciona/Renombra valores> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  Errores detectados!
+2024-05-23 11:07:10.723 INFO  <Thread-383> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Dimension Cuando\generar_dim_cuando.ktr]  Iniciado despacho de la transformaci�n [generar_dim_cuando]
+2024-05-23 11:07:10.772 INFO  <init of Salida Tabla.0 (Thread-390)> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Dimension Cuando\generar_dim_cuando.ktr]  Connected to database [burgos-miguel] (commit=1000)
+2024-05-23 11:07:10.783 INFO  <generar_dim_cuando - Entrada Tabla> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Dimension Cuando\generar_dim_cuando.ktr]  Finished reading query, closing connection
+2024-05-23 11:07:10.783 INFO  <generar_dim_cuando - Entrada Tabla> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Dimension Cuando\generar_dim_cuando.ktr]  Procesamiento finalizado (I=25, O=0, R=0, W=25, U=0, E=0)
+2024-05-23 11:07:10.798 INFO  <generar_dim_cuando - Strings cut> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Dimension Cuando\generar_dim_cuando.ktr]  Procesamiento finalizado (I=0, O=0, R=25, W=25, U=0, E=0)
+2024-05-23 11:07:10.804 INFO  <generar_dim_cuando - Selecciona/Renombra valores> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Dimension Cuando\generar_dim_cuando.ktr]  Procesamiento finalizado (I=0, O=0, R=25, W=25, U=0, E=0)
+2024-05-23 11:07:10.812 INFO  <generar_dim_cuando - Añadir constantes> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Dimension Cuando\generar_dim_cuando.ktr]  Procesamiento finalizado (I=0, O=0, R=25, W=25, U=0, E=0)
+2024-05-23 11:07:10.827 INFO  <generar_dim_cuando - Calculadora> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Dimension Cuando\generar_dim_cuando.ktr]  Procesamiento finalizado (I=0, O=0, R=25, W=25, U=0, E=0)
+2024-05-23 11:07:10.858 INFO  <generar_dim_cuando - Selecciona/Renombra valores 2> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Dimension Cuando\generar_dim_cuando.ktr]  Procesamiento finalizado (I=0, O=0, R=25, W=25, U=0, E=0)
+2024-05-23 11:07:10.892 INFO  <generar_dim_cuando - Salida Tabla> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Dimension Cuando\generar_dim_cuando.ktr]  Procesamiento finalizado (I=0, O=25, R=25, W=25, U=0, E=0)
+2024-05-23 11:07:36.178 WARN  <Thread-402> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Dimension Cuando\generar_dimension_cuando.kjb]  Start of job execution
+2024-05-23 11:07:36.192 INFO  <Thread-402> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Dimension Cuando\generar_dimension_cuando.kjb]  Starting entry [create_ft_cuando]
+2024-05-23 11:07:36.219 INFO  <Thread-402> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Dimension Cuando\generar_dimension_cuando.kjb]  Using run configuration [Pentaho local]
+2024-05-23 11:07:36.222 INFO  <Thread-402> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Dimension Cuando\generar_dimension_cuando.kjb  C:/Users/super/Desktop/3ºCurso 2023-2024/2ºCuatri/Practicas SMD/Pentaho/practicas/Dimension Cuando/create_ft_cuando.ktr]  Iniciado despacho de la transformaci�n [create_ft_cuando]
+2024-05-23 11:07:36.293 ERROR <init of Ejecutar script SQL.0 (Thread-403)> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Dimension Cuando\generar_dimension_cuando.kjb  C:/Users/super/Desktop/3ºCurso 2023-2024/2ºCuatri/Practicas SMD/Pentaho/practicas/Dimension Cuando/create_ft_cuando.ktr]  Se ha producido un error, proceso detenido: 
+Couldn't execute SQL: DROP TABLE IF EXISTS cuando_ft_burgos
+
+ERROR: no se puede eliminar tabla cuando_ft_burgos porque otros objetos dependen de él
+  Detail: restricción «fact_padron_cuando_miguel_key_fkey» en tabla fact_padron depende de tabla cuando_ft_burgos
+  Hint: Use DROP ... CASCADE para eliminar además los objetos dependientes.
+
+2024-05-23 11:07:36.293 ERROR <init of Ejecutar script SQL.0 (Thread-403)> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Dimension Cuando\generar_dimension_cuando.kjb  C:/Users/super/Desktop/3ºCurso 2023-2024/2ºCuatri/Practicas SMD/Pentaho/practicas/Dimension Cuando/create_ft_cuando.ktr]  Error inicializando paso [Ejecutar script SQL]
+2024-05-23 11:07:36.294 ERROR <Thread-402> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Dimension Cuando\generar_dimension_cuando.kjb  C:/Users/super/Desktop/3ºCurso 2023-2024/2ºCuatri/Practicas SMD/Pentaho/practicas/Dimension Cuando/create_ft_cuando.ktr]  No se ha podido inicializar el paso [Ejecutar script SQL.0]!
+2024-05-23 11:07:36.294 INFO  <Thread-402> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Dimension Cuando\generar_dimension_cuando.kjb  C:/Users/super/Desktop/3ºCurso 2023-2024/2ºCuatri/Practicas SMD/Pentaho/practicas/Dimension Cuando/create_ft_cuando.ktr]  Terminado la lectura de la consulta, cerrando conexi�n.
+2024-05-23 11:07:36.294 ERROR <Thread-402> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Dimension Cuando\generar_dimension_cuando.kjb]  Unable to prepare for execution of the transformation
+2024-05-23 11:07:36.294 ERROR <Thread-402> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Dimension Cuando\generar_dimension_cuando.kjb]  org.pentaho.di.core.exception.KettleException: 
+No se ha podido inicializar al menos un paso.  No se puede empezar la ejecuci�n!
+
+
+	at org.pentaho.di.trans.Trans.prepareExecution(Trans.java:1301)
+	at org.pentaho.di.trans.Trans.execute(Trans.java:763)
+	at org.pentaho.di.job.entries.trans.JobEntryTrans.execute(JobEntryTrans.java:1189)
+	at org.pentaho.di.job.Job.execute(Job.java:707)
+	at org.pentaho.di.job.Job.execute(Job.java:848)
+	at org.pentaho.di.job.Job.execute(Job.java:517)
+	at org.pentaho.di.job.Job.run(Job.java:395)
+
+2024-05-23 11:07:36.295 INFO  <Thread-402> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Dimension Cuando\generar_dimension_cuando.kjb]  Finished job entry [create_ft_cuando] (result=[false])
+2024-05-23 11:07:36.295 WARN  <Thread-402> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Dimension Cuando\generar_dimension_cuando.kjb]  Job execution finished
+2024-05-23 11:07:44.702 INFO  <Thread-419> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Dimension Cuando\create_ft_cuando.ktr]  Iniciado despacho de la transformaci�n [create_ft_cuando]
+2024-05-23 11:07:44.743 ERROR <init of Ejecutar script SQL.0 (Thread-420)> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Dimension Cuando\create_ft_cuando.ktr]  Se ha producido un error, proceso detenido: 
+Couldn't execute SQL: DROP TABLE IF EXISTS cuando_ft_burgos
+
+ERROR: no se puede eliminar tabla cuando_ft_burgos porque otros objetos dependen de él
+  Detail: restricción «fact_padron_cuando_miguel_key_fkey» en tabla fact_padron depende de tabla cuando_ft_burgos
+  Hint: Use DROP ... CASCADE para eliminar además los objetos dependientes.
+
+2024-05-23 11:07:44.744 ERROR <init of Ejecutar script SQL.0 (Thread-420)> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Dimension Cuando\create_ft_cuando.ktr]  Error inicializando paso [Ejecutar script SQL]
+2024-05-23 11:07:44.744 ERROR <Thread-419> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Dimension Cuando\create_ft_cuando.ktr]  No se ha podido inicializar el paso [Ejecutar script SQL.0]!
+2024-05-23 11:07:44.744 INFO  <Thread-419> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Dimension Cuando\create_ft_cuando.ktr]  Terminado la lectura de la consulta, cerrando conexi�n.
+2024-05-23 11:07:44.744 ERROR <Thread-419> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Dimension Cuando\create_ft_cuando.ktr]  Errores detectados!
+2024-05-23 11:07:44.871 ERROR <Thread-419> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Dimension Cuando\create_ft_cuando.ktr]  Errores detectados!
+2024-05-23 11:08:47.281 WARN  <Thread-423> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Tabla plana\generar_ft_burgos.kjb]  Start of job execution
+2024-05-23 11:08:47.282 INFO  <Thread-423> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Tabla plana\generar_ft_burgos.kjb]  Starting entry [create ft_burgos]
+2024-05-23 11:08:47.296 INFO  <Thread-423> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Tabla plana\generar_ft_burgos.kjb]  Using run configuration [Pentaho local]
+2024-05-23 11:08:47.297 INFO  <Thread-423> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Tabla plana\generar_ft_burgos.kjb  C:/Users/super/Desktop/3ºCurso 2023-2024/2ºCuatri/Practicas SMD/Pentaho/practicas/Tabla plana/create_ft_burgos.ktr]  Iniciado despacho de la transformaci�n [create_ft_burgos]
+2024-05-23 11:08:47.380 INFO  <create_ft_burgos - Ejecutar script SQL> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Tabla plana\generar_ft_burgos.kjb  C:/Users/super/Desktop/3ºCurso 2023-2024/2ºCuatri/Practicas SMD/Pentaho/practicas/Tabla plana/create_ft_burgos.ktr]  Terminado la lectura de la consulta, cerrando conexi�n.
+2024-05-23 11:08:47.380 INFO  <create_ft_burgos - Ejecutar script SQL> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Tabla plana\generar_ft_burgos.kjb  C:/Users/super/Desktop/3ºCurso 2023-2024/2ºCuatri/Practicas SMD/Pentaho/practicas/Tabla plana/create_ft_burgos.ktr]  Procesamiento finalizado (I=0, O=0, R=0, W=1, U=0, E=0)
+2024-05-23 11:08:47.381 INFO  <Thread-423> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Tabla plana\generar_ft_burgos.kjb]  Starting entry [tabla_plana]
+2024-05-23 11:08:47.415 INFO  <Thread-423> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Tabla plana\generar_ft_burgos.kjb]  Using run configuration [Pentaho local]
+2024-05-23 11:08:47.416 INFO  <Thread-423> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Tabla plana\generar_ft_burgos.kjb  C:/Users/super/Desktop/3ºCurso 2023-2024/2ºCuatri/Practicas SMD/Pentaho/practicas/Tabla plana/tabla_plana.ktr]  Iniciado despacho de la transformaci�n [tabla_plana]
+2024-05-23 11:08:47.484 INFO  <init of Table output.0 (Thread-445)> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Tabla plana\generar_ft_burgos.kjb  C:/Users/super/Desktop/3ºCurso 2023-2024/2ºCuatri/Practicas SMD/Pentaho/practicas/Tabla plana/tabla_plana.ktr]  Connected to database [burgos-miguel] (commit=1000)
+2024-05-23 11:08:47.500 INFO  <tabla_plana - Burgos> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Tabla plana\generar_ft_burgos.kjb  C:/Users/super/Desktop/3ºCurso 2023-2024/2ºCuatri/Practicas SMD/Pentaho/practicas/Tabla plana/tabla_plana.ktr]  Header row skipped in file 'C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\2862.csv'
+2024-05-23 11:08:47.500 INFO  <tabla_plana - municipios> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Tabla plana\generar_ft_burgos.kjb  C:/Users/super/Desktop/3ºCurso 2023-2024/2ºCuatri/Practicas SMD/Pentaho/practicas/Tabla plana/tabla_plana.ktr]  Header row skipped in file 'C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\datos-comunes\municipios.csv'
+2024-05-23 11:08:47.500 INFO  <tabla_plana - cod-habitantes> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Tabla plana\generar_ft_burgos.kjb  C:/Users/super/Desktop/3ºCurso 2023-2024/2ºCuatri/Practicas SMD/Pentaho/practicas/Tabla plana/tabla_plana.ktr]  Header row skipped in file 'C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\datos-comunes\cod-habitantes.csv'
+2024-05-23 11:08:47.501 INFO  <tabla_plana - cod-habitantes> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Tabla plana\generar_ft_burgos.kjb  C:/Users/super/Desktop/3ºCurso 2023-2024/2ºCuatri/Practicas SMD/Pentaho/practicas/Tabla plana/tabla_plana.ktr]  Procesamiento finalizado (I=10, O=0, R=0, W=9, U=0, E=0)
+2024-05-23 11:08:47.636 INFO  <tabla_plana - municipios> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Tabla plana\generar_ft_burgos.kjb  C:/Users/super/Desktop/3ºCurso 2023-2024/2ºCuatri/Practicas SMD/Pentaho/practicas/Tabla plana/tabla_plana.ktr]  Procesamiento finalizado (I=8132, O=0, R=0, W=8131, U=0, E=0)
+2024-05-23 11:08:47.643 INFO  <tabla_plana - cod_municipio> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Tabla plana\generar_ft_burgos.kjb  C:/Users/super/Desktop/3ºCurso 2023-2024/2ºCuatri/Practicas SMD/Pentaho/practicas/Tabla plana/tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=8131, W=8131, U=0, E=0)
+2024-05-23 11:08:47.669 INFO  <tabla_plana - Burgos> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Tabla plana\generar_ft_burgos.kjb  C:/Users/super/Desktop/3ºCurso 2023-2024/2ºCuatri/Practicas SMD/Pentaho/practicas/Tabla plana/tabla_plana.ktr]  Procesamiento finalizado (I=31249, O=0, R=0, W=31248, U=0, E=0)
+2024-05-23 11:08:47.671 INFO  <tabla_plana - Sort rows 4> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Tabla plana\generar_ft_burgos.kjb  C:/Users/super/Desktop/3ºCurso 2023-2024/2ºCuatri/Practicas SMD/Pentaho/practicas/Tabla plana/tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=8131, W=8131, U=0, E=0)
+2024-05-23 11:08:47.702 INFO  <tabla_plana - Seleccionar no-agregados> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Tabla plana\generar_ft_burgos.kjb  C:/Users/super/Desktop/3ºCurso 2023-2024/2ºCuatri/Practicas SMD/Pentaho/practicas/Tabla plana/tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=31248, W=20832, U=0, E=0)
+2024-05-23 11:08:47.707 INFO  <tabla_plana - Eliminar separador miles> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Tabla plana\generar_ft_burgos.kjb  C:/Users/super/Desktop/3ºCurso 2023-2024/2ºCuatri/Practicas SMD/Pentaho/practicas/Tabla plana/tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=20832, W=20832, U=0, E=0)
+2024-05-23 11:08:47.713 INFO  <tabla_plana - Seleccionar no-NULL> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Tabla plana\generar_ft_burgos.kjb  C:/Users/super/Desktop/3ºCurso 2023-2024/2ºCuatri/Practicas SMD/Pentaho/practicas/Tabla plana/tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=20832, W=20088, U=0, E=0)
+2024-05-23 11:08:47.768 INFO  <tabla_plana - Sort rows> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Tabla plana\generar_ft_burgos.kjb  C:/Users/super/Desktop/3ºCurso 2023-2024/2ºCuatri/Practicas SMD/Pentaho/practicas/Tabla plana/tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=20088, W=20088, U=0, E=0)
+2024-05-23 11:08:47.794 INFO  <tabla_plana - Row denormaliser> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Tabla plana\generar_ft_burgos.kjb  C:/Users/super/Desktop/3ºCurso 2023-2024/2ºCuatri/Practicas SMD/Pentaho/practicas/Tabla plana/tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=20088, W=10044, U=0, E=0)
+2024-05-23 11:08:47.957 INFO  <tabla_plana - Calcular habitantes> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Tabla plana\generar_ft_burgos.kjb  C:/Users/super/Desktop/3ºCurso 2023-2024/2ºCuatri/Practicas SMD/Pentaho/practicas/Tabla plana/tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=10044, W=10044, U=0, E=0)
+2024-05-23 11:08:47.978 INFO  <tabla_plana - cod_habitantes> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Tabla plana\generar_ft_burgos.kjb  C:/Users/super/Desktop/3ºCurso 2023-2024/2ºCuatri/Practicas SMD/Pentaho/practicas/Tabla plana/tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=10044, W=10044, U=0, E=0)
+2024-05-23 11:08:47.984 INFO  <tabla_plana - cod+municipio> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Tabla plana\generar_ft_burgos.kjb  C:/Users/super/Desktop/3ºCurso 2023-2024/2ºCuatri/Practicas SMD/Pentaho/practicas/Tabla plana/tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=10044, W=10044, U=0, E=0)
+2024-05-23 11:08:47.999 INFO  <tabla_plana - Sort rows 2> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Tabla plana\generar_ft_burgos.kjb  C:/Users/super/Desktop/3ºCurso 2023-2024/2ºCuatri/Practicas SMD/Pentaho/practicas/Tabla plana/tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=10044, W=10044, U=0, E=0)
+2024-05-23 11:08:48.319 INFO  <tabla_plana - Merge-join> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Tabla plana\generar_ft_burgos.kjb  C:/Users/super/Desktop/3ºCurso 2023-2024/2ºCuatri/Practicas SMD/Pentaho/practicas/Tabla plana/tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=10053, W=10044, U=0, E=0)
+2024-05-23 11:08:48.331 INFO  <tabla_plana - Sort rows 3 > [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Tabla plana\generar_ft_burgos.kjb  C:/Users/super/Desktop/3ºCurso 2023-2024/2ºCuatri/Practicas SMD/Pentaho/practicas/Tabla plana/tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=10044, W=372, U=0, E=0)
+2024-05-23 11:08:48.639 INFO  <tabla_plana - Merge-join 2> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Tabla plana\generar_ft_burgos.kjb  C:/Users/super/Desktop/3ºCurso 2023-2024/2ºCuatri/Practicas SMD/Pentaho/practicas/Tabla plana/tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=8503, W=371, U=0, E=0)
+2024-05-23 11:08:48.655 INFO  <tabla_plana - nivel_habitantes> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Tabla plana\generar_ft_burgos.kjb  C:/Users/super/Desktop/3ºCurso 2023-2024/2ºCuatri/Practicas SMD/Pentaho/practicas/Tabla plana/tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=371, W=371, U=0, E=0)
+2024-05-23 11:08:48.660 INFO  <tabla_plana - Number range> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Tabla plana\generar_ft_burgos.kjb  C:/Users/super/Desktop/3ºCurso 2023-2024/2ºCuatri/Practicas SMD/Pentaho/practicas/Tabla plana/tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=371, W=371, U=0, E=0)
+2024-05-23 11:08:48.666 INFO  <tabla_plana - Select values> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Tabla plana\generar_ft_burgos.kjb  C:/Users/super/Desktop/3ºCurso 2023-2024/2ºCuatri/Practicas SMD/Pentaho/practicas/Tabla plana/tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=371, W=371, U=0, E=0)
+2024-05-23 11:08:48.682 INFO  <tabla_plana - Table output> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Tabla plana\generar_ft_burgos.kjb  C:/Users/super/Desktop/3ºCurso 2023-2024/2ºCuatri/Practicas SMD/Pentaho/practicas/Tabla plana/tabla_plana.ktr]  Procesamiento finalizado (I=0, O=371, R=371, W=371, U=0, E=0)
+2024-05-23 11:08:48.684 INFO  <Thread-423> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Tabla plana\generar_ft_burgos.kjb]  Starting entry [crear_tabla_donde]
+2024-05-23 11:08:48.694 INFO  <Thread-423> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Tabla plana\generar_ft_burgos.kjb]  Using run configuration [Pentaho local]
+2024-05-23 11:08:48.695 INFO  <Thread-423> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Tabla plana\generar_ft_burgos.kjb  C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Dimension Donde\create_ft_dim_donde.ktr]  Iniciado despacho de la transformaci�n [create_ft_donde]
+2024-05-23 11:08:48.736 ERROR <init of Ejecutar script SQL.0 (Thread-473)> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Tabla plana\generar_ft_burgos.kjb  C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Dimension Donde\create_ft_dim_donde.ktr]  Se ha producido un error, proceso detenido: 
+Couldn't execute SQL: DROP TABLE IF EXISTS donde_ft_burgos
+
+ERROR: no se puede eliminar tabla donde_ft_burgos porque otros objetos dependen de él
+  Detail: restricción «fact_padron_donde_miguel_key_fkey» en tabla fact_padron depende de tabla donde_ft_burgos
+  Hint: Use DROP ... CASCADE para eliminar además los objetos dependientes.
+
+2024-05-23 11:08:48.736 ERROR <init of Ejecutar script SQL.0 (Thread-473)> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Tabla plana\generar_ft_burgos.kjb  C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Dimension Donde\create_ft_dim_donde.ktr]  Error inicializando paso [Ejecutar script SQL]
+2024-05-23 11:08:48.736 ERROR <Thread-423> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Tabla plana\generar_ft_burgos.kjb  C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Dimension Donde\create_ft_dim_donde.ktr]  No se ha podido inicializar el paso [Ejecutar script SQL.0]!
+2024-05-23 11:08:48.737 INFO  <Thread-423> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Tabla plana\generar_ft_burgos.kjb  C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Dimension Donde\create_ft_dim_donde.ktr]  Terminado la lectura de la consulta, cerrando conexi�n.
+2024-05-23 11:08:48.737 ERROR <Thread-423> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Tabla plana\generar_ft_burgos.kjb]  Unable to prepare for execution of the transformation
+2024-05-23 11:08:48.737 ERROR <Thread-423> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Tabla plana\generar_ft_burgos.kjb]  org.pentaho.di.core.exception.KettleException: 
+No se ha podido inicializar al menos un paso.  No se puede empezar la ejecuci�n!
+
+
+	at org.pentaho.di.trans.Trans.prepareExecution(Trans.java:1301)
+	at org.pentaho.di.trans.Trans.execute(Trans.java:763)
+	at org.pentaho.di.job.entries.trans.JobEntryTrans.execute(JobEntryTrans.java:1189)
+	at org.pentaho.di.job.Job.execute(Job.java:707)
+	at org.pentaho.di.job.Job.execute(Job.java:848)
+	at org.pentaho.di.job.Job.execute(Job.java:848)
+	at org.pentaho.di.job.Job.execute(Job.java:848)
+	at org.pentaho.di.job.Job.execute(Job.java:517)
+	at org.pentaho.di.job.Job.run(Job.java:395)
+
+2024-05-23 11:08:48.737 INFO  <Thread-423> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Tabla plana\generar_ft_burgos.kjb]  Finished job entry [crear_tabla_donde] (result=[false])
+2024-05-23 11:08:48.737 INFO  <Thread-423> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Tabla plana\generar_ft_burgos.kjb]  Finished job entry [tabla_plana] (result=[false])
+2024-05-23 11:08:48.738 INFO  <Thread-423> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Tabla plana\generar_ft_burgos.kjb]  Finished job entry [create ft_burgos] (result=[false])
+2024-05-23 11:08:48.738 WARN  <Thread-423> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Tabla plana\generar_ft_burgos.kjb]  Job execution finished
+2024-05-23 11:08:59.377 INFO  <Thread-484> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Dimension Donde\create_ft_dim_donde.ktr]  Iniciado despacho de la transformaci�n [create_ft_donde]
+2024-05-23 11:08:59.421 ERROR <init of Ejecutar script SQL.0 (Thread-485)> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Dimension Donde\create_ft_dim_donde.ktr]  Se ha producido un error, proceso detenido: 
+Couldn't execute SQL: DROP TABLE IF EXISTS donde_ft_burgos
+
+ERROR: no se puede eliminar tabla donde_ft_burgos porque otros objetos dependen de él
+  Detail: restricción «fact_padron_donde_miguel_key_fkey» en tabla fact_padron depende de tabla donde_ft_burgos
+  Hint: Use DROP ... CASCADE para eliminar además los objetos dependientes.
+
+2024-05-23 11:08:59.421 ERROR <init of Ejecutar script SQL.0 (Thread-485)> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Dimension Donde\create_ft_dim_donde.ktr]  Error inicializando paso [Ejecutar script SQL]
+2024-05-23 11:08:59.422 ERROR <Thread-484> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Dimension Donde\create_ft_dim_donde.ktr]  No se ha podido inicializar el paso [Ejecutar script SQL.0]!
+2024-05-23 11:08:59.422 INFO  <Thread-484> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Dimension Donde\create_ft_dim_donde.ktr]  Terminado la lectura de la consulta, cerrando conexi�n.
+2024-05-23 11:08:59.422 ERROR <Thread-484> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Dimension Donde\create_ft_dim_donde.ktr]  Errores detectados!
+2024-05-23 11:08:59.550 ERROR <Thread-484> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Dimension Donde\create_ft_dim_donde.ktr]  Errores detectados!
+2024-05-23 11:09:25.225 INFO  <Thread-489> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Dimension Donde\create_ft_dim_donde.ktr]  Iniciado despacho de la transformaci�n [create_ft_donde]
+2024-05-23 11:09:25.311 INFO  <create_ft_donde - Ejecutar script SQL> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Dimension Donde\create_ft_dim_donde.ktr]  Terminado la lectura de la consulta, cerrando conexi�n.
+2024-05-23 11:09:25.311 INFO  <create_ft_donde - Ejecutar script SQL> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Dimension Donde\create_ft_dim_donde.ktr]  Procesamiento finalizado (I=0, O=0, R=0, W=1, U=0, E=0)
+2024-05-23 11:09:31.593 INFO  <Thread-495> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Dimension Cuando\create_ft_cuando.ktr]  Iniciado despacho de la transformaci�n [create_ft_cuando]
+2024-05-23 11:09:31.672 INFO  <create_ft_cuando - Ejecutar script SQL> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Dimension Cuando\create_ft_cuando.ktr]  Terminado la lectura de la consulta, cerrando conexi�n.
+2024-05-23 11:09:31.673 INFO  <create_ft_cuando - Ejecutar script SQL> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Dimension Cuando\create_ft_cuando.ktr]  Procesamiento finalizado (I=0, O=0, R=0, W=1, U=0, E=0)
+2024-05-23 11:09:37.539 WARN  <Thread-499> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Tabla plana\generar_ft_burgos.kjb]  Start of job execution
+2024-05-23 11:09:37.539 INFO  <Thread-499> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Tabla plana\generar_ft_burgos.kjb]  Starting entry [create ft_burgos]
+2024-05-23 11:09:37.557 INFO  <Thread-499> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Tabla plana\generar_ft_burgos.kjb]  Using run configuration [Pentaho local]
+2024-05-23 11:09:37.558 INFO  <Thread-499> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Tabla plana\generar_ft_burgos.kjb  C:/Users/super/Desktop/3ºCurso 2023-2024/2ºCuatri/Practicas SMD/Pentaho/practicas/Tabla plana/create_ft_burgos.ktr]  Iniciado despacho de la transformaci�n [create_ft_burgos]
+2024-05-23 11:09:37.658 INFO  <create_ft_burgos - Ejecutar script SQL> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Tabla plana\generar_ft_burgos.kjb  C:/Users/super/Desktop/3ºCurso 2023-2024/2ºCuatri/Practicas SMD/Pentaho/practicas/Tabla plana/create_ft_burgos.ktr]  Terminado la lectura de la consulta, cerrando conexi�n.
+2024-05-23 11:09:37.659 INFO  <create_ft_burgos - Ejecutar script SQL> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Tabla plana\generar_ft_burgos.kjb  C:/Users/super/Desktop/3ºCurso 2023-2024/2ºCuatri/Practicas SMD/Pentaho/practicas/Tabla plana/create_ft_burgos.ktr]  Procesamiento finalizado (I=0, O=0, R=0, W=1, U=0, E=0)
+2024-05-23 11:09:37.662 INFO  <Thread-499> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Tabla plana\generar_ft_burgos.kjb]  Starting entry [tabla_plana]
+2024-05-23 11:09:37.701 INFO  <Thread-499> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Tabla plana\generar_ft_burgos.kjb]  Using run configuration [Pentaho local]
+2024-05-23 11:09:37.701 INFO  <Thread-499> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Tabla plana\generar_ft_burgos.kjb  C:/Users/super/Desktop/3ºCurso 2023-2024/2ºCuatri/Practicas SMD/Pentaho/practicas/Tabla plana/tabla_plana.ktr]  Iniciado despacho de la transformaci�n [tabla_plana]
+2024-05-23 11:09:37.743 INFO  <init of Table output.0 (Thread-521)> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Tabla plana\generar_ft_burgos.kjb  C:/Users/super/Desktop/3ºCurso 2023-2024/2ºCuatri/Practicas SMD/Pentaho/practicas/Tabla plana/tabla_plana.ktr]  Connected to database [burgos-miguel] (commit=1000)
+2024-05-23 11:09:37.745 INFO  <tabla_plana - Burgos> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Tabla plana\generar_ft_burgos.kjb  C:/Users/super/Desktop/3ºCurso 2023-2024/2ºCuatri/Practicas SMD/Pentaho/practicas/Tabla plana/tabla_plana.ktr]  Header row skipped in file 'C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\2862.csv'
+2024-05-23 11:09:37.746 INFO  <tabla_plana - cod-habitantes> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Tabla plana\generar_ft_burgos.kjb  C:/Users/super/Desktop/3ºCurso 2023-2024/2ºCuatri/Practicas SMD/Pentaho/practicas/Tabla plana/tabla_plana.ktr]  Header row skipped in file 'C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\datos-comunes\cod-habitantes.csv'
+2024-05-23 11:09:37.746 INFO  <tabla_plana - municipios> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Tabla plana\generar_ft_burgos.kjb  C:/Users/super/Desktop/3ºCurso 2023-2024/2ºCuatri/Practicas SMD/Pentaho/practicas/Tabla plana/tabla_plana.ktr]  Header row skipped in file 'C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\datos-comunes\municipios.csv'
+2024-05-23 11:09:37.746 INFO  <tabla_plana - cod-habitantes> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Tabla plana\generar_ft_burgos.kjb  C:/Users/super/Desktop/3ºCurso 2023-2024/2ºCuatri/Practicas SMD/Pentaho/practicas/Tabla plana/tabla_plana.ktr]  Procesamiento finalizado (I=10, O=0, R=0, W=9, U=0, E=0)
+2024-05-23 11:09:37.861 INFO  <tabla_plana - municipios> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Tabla plana\generar_ft_burgos.kjb  C:/Users/super/Desktop/3ºCurso 2023-2024/2ºCuatri/Practicas SMD/Pentaho/practicas/Tabla plana/tabla_plana.ktr]  Procesamiento finalizado (I=8132, O=0, R=0, W=8131, U=0, E=0)
+2024-05-23 11:09:37.866 INFO  <tabla_plana - cod_municipio> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Tabla plana\generar_ft_burgos.kjb  C:/Users/super/Desktop/3ºCurso 2023-2024/2ºCuatri/Practicas SMD/Pentaho/practicas/Tabla plana/tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=8131, W=8131, U=0, E=0)
+2024-05-23 11:09:37.878 INFO  <tabla_plana - Sort rows 4> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Tabla plana\generar_ft_burgos.kjb  C:/Users/super/Desktop/3ºCurso 2023-2024/2ºCuatri/Practicas SMD/Pentaho/practicas/Tabla plana/tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=8131, W=8131, U=0, E=0)
+2024-05-23 11:09:37.923 INFO  <tabla_plana - Burgos> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Tabla plana\generar_ft_burgos.kjb  C:/Users/super/Desktop/3ºCurso 2023-2024/2ºCuatri/Practicas SMD/Pentaho/practicas/Tabla plana/tabla_plana.ktr]  Procesamiento finalizado (I=31249, O=0, R=0, W=31248, U=0, E=0)
+2024-05-23 11:09:37.927 INFO  <tabla_plana - Seleccionar no-agregados> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Tabla plana\generar_ft_burgos.kjb  C:/Users/super/Desktop/3ºCurso 2023-2024/2ºCuatri/Practicas SMD/Pentaho/practicas/Tabla plana/tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=31248, W=20832, U=0, E=0)
+2024-05-23 11:09:37.933 INFO  <tabla_plana - Eliminar separador miles> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Tabla plana\generar_ft_burgos.kjb  C:/Users/super/Desktop/3ºCurso 2023-2024/2ºCuatri/Practicas SMD/Pentaho/practicas/Tabla plana/tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=20832, W=20832, U=0, E=0)
+2024-05-23 11:09:37.939 INFO  <tabla_plana - Seleccionar no-NULL> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Tabla plana\generar_ft_burgos.kjb  C:/Users/super/Desktop/3ºCurso 2023-2024/2ºCuatri/Practicas SMD/Pentaho/practicas/Tabla plana/tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=20832, W=20088, U=0, E=0)
+2024-05-23 11:09:37.988 INFO  <tabla_plana - Sort rows> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Tabla plana\generar_ft_burgos.kjb  C:/Users/super/Desktop/3ºCurso 2023-2024/2ºCuatri/Practicas SMD/Pentaho/practicas/Tabla plana/tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=20088, W=20088, U=0, E=0)
+2024-05-23 11:09:38.007 INFO  <tabla_plana - Row denormaliser> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Tabla plana\generar_ft_burgos.kjb  C:/Users/super/Desktop/3ºCurso 2023-2024/2ºCuatri/Practicas SMD/Pentaho/practicas/Tabla plana/tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=20088, W=10044, U=0, E=0)
+2024-05-23 11:09:38.013 INFO  <tabla_plana - Calcular habitantes> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Tabla plana\generar_ft_burgos.kjb  C:/Users/super/Desktop/3ºCurso 2023-2024/2ºCuatri/Practicas SMD/Pentaho/practicas/Tabla plana/tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=10044, W=10044, U=0, E=0)
+2024-05-23 11:09:38.019 INFO  <tabla_plana - cod_habitantes> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Tabla plana\generar_ft_burgos.kjb  C:/Users/super/Desktop/3ºCurso 2023-2024/2ºCuatri/Practicas SMD/Pentaho/practicas/Tabla plana/tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=10044, W=10044, U=0, E=0)
+2024-05-23 11:09:38.040 INFO  <tabla_plana - cod+municipio> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Tabla plana\generar_ft_burgos.kjb  C:/Users/super/Desktop/3ºCurso 2023-2024/2ºCuatri/Practicas SMD/Pentaho/practicas/Tabla plana/tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=10044, W=10044, U=0, E=0)
+2024-05-23 11:09:38.064 INFO  <tabla_plana - Sort rows 2> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Tabla plana\generar_ft_burgos.kjb  C:/Users/super/Desktop/3ºCurso 2023-2024/2ºCuatri/Practicas SMD/Pentaho/practicas/Tabla plana/tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=10044, W=10044, U=0, E=0)
+2024-05-23 11:09:38.380 INFO  <tabla_plana - Merge-join> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Tabla plana\generar_ft_burgos.kjb  C:/Users/super/Desktop/3ºCurso 2023-2024/2ºCuatri/Practicas SMD/Pentaho/practicas/Tabla plana/tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=10053, W=10044, U=0, E=0)
+2024-05-23 11:09:38.403 INFO  <tabla_plana - Sort rows 3 > [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Tabla plana\generar_ft_burgos.kjb  C:/Users/super/Desktop/3ºCurso 2023-2024/2ºCuatri/Practicas SMD/Pentaho/practicas/Tabla plana/tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=10044, W=372, U=0, E=0)
+2024-05-23 11:09:38.723 INFO  <tabla_plana - Merge-join 2> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Tabla plana\generar_ft_burgos.kjb  C:/Users/super/Desktop/3ºCurso 2023-2024/2ºCuatri/Practicas SMD/Pentaho/practicas/Tabla plana/tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=8503, W=371, U=0, E=0)
+2024-05-23 11:09:38.726 INFO  <tabla_plana - nivel_habitantes> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Tabla plana\generar_ft_burgos.kjb  C:/Users/super/Desktop/3ºCurso 2023-2024/2ºCuatri/Practicas SMD/Pentaho/practicas/Tabla plana/tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=371, W=371, U=0, E=0)
+2024-05-23 11:09:38.732 INFO  <tabla_plana - Number range> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Tabla plana\generar_ft_burgos.kjb  C:/Users/super/Desktop/3ºCurso 2023-2024/2ºCuatri/Practicas SMD/Pentaho/practicas/Tabla plana/tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=371, W=371, U=0, E=0)
+2024-05-23 11:09:38.736 INFO  <tabla_plana - Select values> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Tabla plana\generar_ft_burgos.kjb  C:/Users/super/Desktop/3ºCurso 2023-2024/2ºCuatri/Practicas SMD/Pentaho/practicas/Tabla plana/tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=371, W=371, U=0, E=0)
+2024-05-23 11:09:38.759 INFO  <tabla_plana - Table output> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Tabla plana\generar_ft_burgos.kjb  C:/Users/super/Desktop/3ºCurso 2023-2024/2ºCuatri/Practicas SMD/Pentaho/practicas/Tabla plana/tabla_plana.ktr]  Procesamiento finalizado (I=0, O=371, R=371, W=371, U=0, E=0)
+2024-05-23 11:09:38.760 INFO  <Thread-499> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Tabla plana\generar_ft_burgos.kjb]  Starting entry [crear_tabla_donde]
+2024-05-23 11:09:38.771 INFO  <Thread-499> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Tabla plana\generar_ft_burgos.kjb]  Using run configuration [Pentaho local]
+2024-05-23 11:09:38.771 INFO  <Thread-499> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Tabla plana\generar_ft_burgos.kjb  C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Dimension Donde\create_ft_dim_donde.ktr]  Iniciado despacho de la transformaci�n [create_ft_donde]
+2024-05-23 11:09:38.844 INFO  <create_ft_donde - Ejecutar script SQL> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Tabla plana\generar_ft_burgos.kjb  C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Dimension Donde\create_ft_dim_donde.ktr]  Terminado la lectura de la consulta, cerrando conexi�n.
+2024-05-23 11:09:38.845 INFO  <create_ft_donde - Ejecutar script SQL> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Tabla plana\generar_ft_burgos.kjb  C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Dimension Donde\create_ft_dim_donde.ktr]  Procesamiento finalizado (I=0, O=0, R=0, W=1, U=0, E=0)
+2024-05-23 11:09:38.846 INFO  <Thread-499> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Tabla plana\generar_ft_burgos.kjb]  Starting entry [Generar_dimension_donde]
+2024-05-23 11:09:38.856 INFO  <Thread-499> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Tabla plana\generar_ft_burgos.kjb]  Using run configuration [Pentaho local]
+2024-05-23 11:09:38.857 INFO  <Thread-499> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Tabla plana\generar_ft_burgos.kjb  C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Dimension Donde\generar_dim_donde.ktr]  Iniciado despacho de la transformaci�n [generar_dim_donde]
+2024-05-23 11:09:38.911 INFO  <init of Salida Tabla.0 (Thread-547)> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Tabla plana\generar_ft_burgos.kjb  C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Dimension Donde\generar_dim_donde.ktr]  Connected to database [burgos-miguel] (commit=1000)
+2024-05-23 11:09:38.928 INFO  <generar_dim_donde - Entrada Tabla> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Tabla plana\generar_ft_burgos.kjb  C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Dimension Donde\generar_dim_donde.ktr]  Finished reading query, closing connection
+2024-05-23 11:09:38.929 INFO  <generar_dim_donde - Entrada Tabla> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Tabla plana\generar_ft_burgos.kjb  C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Dimension Donde\generar_dim_donde.ktr]  Procesamiento finalizado (I=371, O=0, R=0, W=371, U=0, E=0)
+2024-05-23 11:09:38.944 INFO  <generar_dim_donde - Salida Tabla> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Tabla plana\generar_ft_burgos.kjb  C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Dimension Donde\generar_dim_donde.ktr]  Procesamiento finalizado (I=0, O=371, R=371, W=371, U=0, E=0)
+2024-05-23 11:09:38.946 INFO  <Thread-499> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Tabla plana\generar_ft_burgos.kjb]  Starting entry [Crear_tabla_cuando]
+2024-05-23 11:09:38.956 INFO  <Thread-499> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Tabla plana\generar_ft_burgos.kjb]  Using run configuration [Pentaho local]
+2024-05-23 11:09:38.956 INFO  <Thread-499> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Tabla plana\generar_ft_burgos.kjb  C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Dimension Cuando\create_ft_cuando.ktr]  Iniciado despacho de la transformaci�n [create_ft_cuando]
+2024-05-23 11:09:39.022 INFO  <create_ft_cuando - Ejecutar script SQL> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Tabla plana\generar_ft_burgos.kjb  C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Dimension Cuando\create_ft_cuando.ktr]  Terminado la lectura de la consulta, cerrando conexi�n.
+2024-05-23 11:09:39.022 INFO  <create_ft_cuando - Ejecutar script SQL> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Tabla plana\generar_ft_burgos.kjb  C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Dimension Cuando\create_ft_cuando.ktr]  Procesamiento finalizado (I=0, O=0, R=0, W=1, U=0, E=0)
+2024-05-23 11:09:39.024 INFO  <Thread-499> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Tabla plana\generar_ft_burgos.kjb]  Starting entry [Generar_dimension_Cuando]
+2024-05-23 11:09:39.043 INFO  <Thread-499> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Tabla plana\generar_ft_burgos.kjb]  Using run configuration [Pentaho local]
+2024-05-23 11:09:39.044 INFO  <Thread-499> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Tabla plana\generar_ft_burgos.kjb  C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Dimension Cuando\generar_dim_cuando.ktr]  Iniciado despacho de la transformaci�n [generar_dim_cuando]
+2024-05-23 11:09:39.095 INFO  <init of Salida Tabla.0 (Thread-558)> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Tabla plana\generar_ft_burgos.kjb  C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Dimension Cuando\generar_dim_cuando.ktr]  Connected to database [burgos-miguel] (commit=1000)
+2024-05-23 11:09:39.105 INFO  <generar_dim_cuando - Entrada Tabla> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Tabla plana\generar_ft_burgos.kjb  C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Dimension Cuando\generar_dim_cuando.ktr]  Finished reading query, closing connection
+2024-05-23 11:09:39.106 INFO  <generar_dim_cuando - Entrada Tabla> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Tabla plana\generar_ft_burgos.kjb  C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Dimension Cuando\generar_dim_cuando.ktr]  Procesamiento finalizado (I=25, O=0, R=0, W=25, U=0, E=0)
+2024-05-23 11:09:39.108 INFO  <generar_dim_cuando - Strings cut> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Tabla plana\generar_ft_burgos.kjb  C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Dimension Cuando\generar_dim_cuando.ktr]  Procesamiento finalizado (I=0, O=0, R=25, W=25, U=0, E=0)
+2024-05-23 11:09:39.118 INFO  <generar_dim_cuando - Selecciona/Renombra valores> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Tabla plana\generar_ft_burgos.kjb  C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Dimension Cuando\generar_dim_cuando.ktr]  Procesamiento finalizado (I=0, O=0, R=25, W=25, U=0, E=0)
+2024-05-23 11:09:39.123 INFO  <generar_dim_cuando - Añadir constantes> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Tabla plana\generar_ft_burgos.kjb  C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Dimension Cuando\generar_dim_cuando.ktr]  Procesamiento finalizado (I=0, O=0, R=25, W=25, U=0, E=0)
+2024-05-23 11:09:39.127 INFO  <generar_dim_cuando - Calculadora> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Tabla plana\generar_ft_burgos.kjb  C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Dimension Cuando\generar_dim_cuando.ktr]  Procesamiento finalizado (I=0, O=0, R=25, W=25, U=0, E=0)
+2024-05-23 11:09:39.131 INFO  <generar_dim_cuando - Selecciona/Renombra valores 2> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Tabla plana\generar_ft_burgos.kjb  C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Dimension Cuando\generar_dim_cuando.ktr]  Procesamiento finalizado (I=0, O=0, R=25, W=25, U=0, E=0)
+2024-05-23 11:09:39.156 INFO  <generar_dim_cuando - Salida Tabla> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Tabla plana\generar_ft_burgos.kjb  C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Dimension Cuando\generar_dim_cuando.ktr]  Procesamiento finalizado (I=0, O=25, R=25, W=25, U=0, E=0)
+2024-05-23 11:09:39.158 INFO  <Thread-499> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Tabla plana\generar_ft_burgos.kjb]  Finished job entry [Generar_dimension_Cuando] (result=[true])
+2024-05-23 11:09:39.158 INFO  <Thread-499> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Tabla plana\generar_ft_burgos.kjb]  Finished job entry [Crear_tabla_cuando] (result=[true])
+2024-05-23 11:09:39.158 INFO  <Thread-499> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Tabla plana\generar_ft_burgos.kjb]  Finished job entry [Generar_dimension_donde] (result=[true])
+2024-05-23 11:09:39.158 INFO  <Thread-499> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Tabla plana\generar_ft_burgos.kjb]  Finished job entry [crear_tabla_donde] (result=[true])
+2024-05-23 11:09:39.159 INFO  <Thread-499> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Tabla plana\generar_ft_burgos.kjb]  Finished job entry [tabla_plana] (result=[true])
+2024-05-23 11:09:39.159 INFO  <Thread-499> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Tabla plana\generar_ft_burgos.kjb]  Finished job entry [create ft_burgos] (result=[true])
+2024-05-23 11:09:39.159 WARN  <Thread-499> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Tabla plana\generar_ft_burgos.kjb]  Job execution finished
+2024-05-23 11:09:42.981 INFO  <Thread-567> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\crear_ft_hechos.ktr]  Iniciado despacho de la transformaci�n [crear_ft_hechos]
+2024-05-23 11:09:43.051 INFO  <crear_ft_hechos - Ejecutar script SQL> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\crear_ft_hechos.ktr]  Terminado la lectura de la consulta, cerrando conexi�n.
+2024-05-23 11:09:43.052 INFO  <crear_ft_hechos - Ejecutar script SQL> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\crear_ft_hechos.ktr]  Procesamiento finalizado (I=0, O=0, R=0, W=1, U=0, E=0)
+2024-05-23 11:09:49.059 INFO  <Thread-572> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  Iniciado despacho de la transformaci�n [generar_dimension_hechos]
+2024-05-23 11:09:49.127 INFO  <init of Salida Tabla.0 (Thread-577)> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  Connected to database [burgos-miguel] (commit=1000)
+2024-05-23 11:09:49.384 INFO  <generar_dimension_hechos - Entrada Tabla Plana> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  Finished reading query, closing connection
+2024-05-23 11:09:49.384 INFO  <generar_dimension_hechos - Entrada Tabla Plana> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  Procesamiento finalizado (I=371, O=0, R=0, W=371, U=0, E=0)
+2024-05-23 11:09:49.432 INFO  <generar_dimension_hechos - lookup-cuando> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  Procesamiento finalizado (I=371, O=0, R=371, W=371, U=0, E=0)
+2024-05-23 11:09:49.454 INFO  <generar_dimension_hechos - lookup-donde> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  Procesamiento finalizado (I=371, O=0, R=371, W=371, U=0, E=0)
+2024-05-23 11:09:49.460 INFO  <generar_dimension_hechos - Selecciona/Renombra valores> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  Procesamiento finalizado (I=0, O=0, R=371, W=371, U=0, E=0)
+2024-05-23 11:09:49.504 INFO  <generar_dimension_hechos - Salida Tabla> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  Procesamiento finalizado (I=0, O=371, R=371, W=371, U=0, E=0)
+2024-05-23 11:10:10.294 INFO  <Thread-586> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  Iniciado despacho de la transformaci�n [generar_dimension_hechos]
+2024-05-23 11:10:10.371 INFO  <init of Salida Tabla.0 (Thread-591)> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  Connected to database [burgos-miguel] (commit=1000)
+2024-05-23 11:10:10.527 INFO  <generar_dimension_hechos - Entrada Tabla Plana> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  Finished reading query, closing connection
+2024-05-23 11:10:10.527 INFO  <generar_dimension_hechos - Entrada Tabla Plana> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  Procesamiento finalizado (I=371, O=0, R=0, W=371, U=0, E=0)
+2024-05-23 11:10:10.580 INFO  <generar_dimension_hechos - lookup-cuando> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  Procesamiento finalizado (I=371, O=0, R=371, W=371, U=0, E=0)
+2024-05-23 11:10:10.609 INFO  <generar_dimension_hechos - lookup-donde> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  Procesamiento finalizado (I=371, O=0, R=371, W=371, U=0, E=0)
+2024-05-23 11:10:10.625 INFO  <generar_dimension_hechos - Selecciona/Renombra valores> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  Procesamiento finalizado (I=0, O=0, R=371, W=371, U=0, E=0)
+2024-05-23 11:10:10.659 ERROR <generar_dimension_hechos - Salida Tabla> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  Unexpected batch update error committing the database connection.
+2024-05-23 11:10:10.660 ERROR <generar_dimension_hechos - Salida Tabla> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  org.pentaho.di.core.exception.KettleDatabaseBatchException: 
+Error updating batch
+Batch entry 0 INSERT INTO "public".fact_padron (cuando_miguel_key, donde_miguel_key, hombres, mujeres, superficie_ha) VALUES ( 1,  1,  18.0,  19.0,  3507.3063) was aborted: ERROR: llave duplicada viola restricción de unicidad «fact_padron_pkey»
+  Detail: Ya existe la llave (cuando_miguel_key, donde_miguel_key)=(1, 1).  Call getNextException to see other errors in the batch.
+
+	at org.pentaho.di.core.database.Database.createKettleDatabaseBatchException(Database.java:1440)
+	at org.pentaho.di.core.database.Database.emptyAndCommit(Database.java:1429)
+	at org.pentaho.di.trans.steps.tableoutput.TableOutput.dispose(TableOutput.java:590)
+	at org.pentaho.di.trans.step.RunThread.run(RunThread.java:97)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+Caused by: java.sql.BatchUpdateException: Batch entry 0 INSERT INTO "public".fact_padron (cuando_miguel_key, donde_miguel_key, hombres, mujeres, superficie_ha) VALUES ( 1,  1,  18.0,  19.0,  3507.3063) was aborted: ERROR: llave duplicada viola restricción de unicidad «fact_padron_pkey»
+  Detail: Ya existe la llave (cuando_miguel_key, donde_miguel_key)=(1, 1).  Call getNextException to see other errors in the batch.
+	at org.postgresql.jdbc.BatchResultHandler.handleError(BatchResultHandler.java:169)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2285)
+	at org.postgresql.core.v3.QueryExecutorImpl.flushIfDeadlockRisk(QueryExecutorImpl.java:1403)
+	at org.postgresql.core.v3.QueryExecutorImpl.sendQuery(QueryExecutorImpl.java:1428)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:506)
+	at org.postgresql.jdbc.PgStatement.internalExecuteBatch(PgStatement.java:878)
+	at org.postgresql.jdbc.PgStatement.executeBatch(PgStatement.java:901)
+	at org.postgresql.jdbc.PgPreparedStatement.executeBatch(PgPreparedStatement.java:1644)
+	at org.pentaho.di.core.database.Database.emptyAndCommit(Database.java:1416)
+	... 3 more
+Caused by: org.postgresql.util.PSQLException: ERROR: llave duplicada viola restricción de unicidad «fact_padron_pkey»
+  Detail: Ya existe la llave (cuando_miguel_key, donde_miguel_key)=(1, 1).
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2552)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2284)
+	... 10 more
+
+2024-05-23 11:10:10.660 INFO  <generar_dimension_hechos - Salida Tabla> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  Procesamiento finalizado (I=0, O=0, R=371, W=0, U=0, E=1)
+2024-05-23 11:10:10.661 ERROR <generar_dimension_hechos - Salida Tabla> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  Errores detectados!
+2024-05-23 11:10:10.661 ERROR <generar_dimension_hechos - Salida Tabla> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  Errores detectados!
+2024-05-23 11:10:10.676 ERROR <generar_dimension_hechos - Salida Tabla> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  Errores detectados!
+2024-05-23 11:10:10.690 WARN  <generar_dimension_hechos - Salida Tabla> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  Transformaci�n detectada 
+2024-05-23 11:10:10.690 WARN  <generar_dimension_hechos - Salida Tabla> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  Transformaci�n est� matando los otros pasos!
+2024-05-23 11:10:26.565 INFO  <Thread-601> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\crear_ft_hechos.ktr]  Iniciado despacho de la transformaci�n [crear_ft_hechos]
+2024-05-23 11:10:26.634 INFO  <crear_ft_hechos - Ejecutar script SQL> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\crear_ft_hechos.ktr]  Terminado la lectura de la consulta, cerrando conexi�n.
+2024-05-23 11:10:26.634 INFO  <crear_ft_hechos - Ejecutar script SQL> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\crear_ft_hechos.ktr]  Procesamiento finalizado (I=0, O=0, R=0, W=1, U=0, E=0)
+2024-05-23 11:10:30.933 INFO  <Thread-606> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  Iniciado despacho de la transformaci�n [generar_dimension_hechos]
+2024-05-23 11:10:31.003 INFO  <init of Salida Tabla.0 (Thread-611)> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  Connected to database [burgos-miguel] (commit=1000)
+2024-05-23 11:10:31.372 INFO  <generar_dimension_hechos - Entrada Tabla Plana> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  Finished reading query, closing connection
+2024-05-23 11:10:31.373 INFO  <generar_dimension_hechos - Entrada Tabla Plana> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  Procesamiento finalizado (I=371, O=0, R=0, W=371, U=0, E=0)
+2024-05-23 11:10:31.426 INFO  <generar_dimension_hechos - lookup-cuando> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  Procesamiento finalizado (I=371, O=0, R=371, W=371, U=0, E=0)
+2024-05-23 11:10:31.457 INFO  <generar_dimension_hechos - lookup-donde> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  Procesamiento finalizado (I=371, O=0, R=371, W=371, U=0, E=0)
+2024-05-23 11:10:31.475 INFO  <generar_dimension_hechos - Selecciona/Renombra valores> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  Procesamiento finalizado (I=0, O=0, R=371, W=371, U=0, E=0)
+2024-05-23 11:10:31.519 INFO  <generar_dimension_hechos - Salida Tabla> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  Procesamiento finalizado (I=0, O=371, R=371, W=371, U=0, E=0)
+2024-05-23 11:10:40.270 INFO  <Thread-620> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\crear_ft_hechos.ktr]  Iniciado despacho de la transformaci�n [crear_ft_hechos]
+2024-05-23 11:10:40.357 INFO  <crear_ft_hechos - Ejecutar script SQL> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\crear_ft_hechos.ktr]  Terminado la lectura de la consulta, cerrando conexi�n.
+2024-05-23 11:10:40.357 INFO  <crear_ft_hechos - Ejecutar script SQL> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\crear_ft_hechos.ktr]  Procesamiento finalizado (I=0, O=0, R=0, W=1, U=0, E=0)
+2024-05-23 11:10:43.653 INFO  <Thread-625> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  Iniciado despacho de la transformaci�n [generar_dimension_hechos]
+2024-05-23 11:10:43.716 INFO  <init of Salida Tabla.0 (Thread-630)> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  Connected to database [burgos-miguel] (commit=1000)
+2024-05-23 11:10:44.041 INFO  <generar_dimension_hechos - Entrada Tabla Plana> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  Finished reading query, closing connection
+2024-05-23 11:10:44.042 INFO  <generar_dimension_hechos - Entrada Tabla Plana> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  Procesamiento finalizado (I=371, O=0, R=0, W=371, U=0, E=0)
+2024-05-23 11:10:44.088 INFO  <generar_dimension_hechos - lookup-cuando> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  Procesamiento finalizado (I=371, O=0, R=371, W=371, U=0, E=0)
+2024-05-23 11:10:44.107 INFO  <generar_dimension_hechos - lookup-donde> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  Procesamiento finalizado (I=371, O=0, R=371, W=371, U=0, E=0)
+2024-05-23 11:10:44.122 INFO  <generar_dimension_hechos - Selecciona/Renombra valores> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  Procesamiento finalizado (I=0, O=0, R=371, W=371, U=0, E=0)
+2024-05-23 11:10:44.167 INFO  <generar_dimension_hechos - Salida Tabla> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  Procesamiento finalizado (I=0, O=371, R=371, W=371, U=0, E=0)
+2024-05-23 11:11:51.227 WARN  <Thread-638> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Tabla plana\generar_ft_burgos.kjb]  Start of job execution
+2024-05-23 11:11:51.229 INFO  <Thread-638> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Tabla plana\generar_ft_burgos.kjb]  Starting entry [create ft_burgos]
+2024-05-23 11:11:51.242 INFO  <Thread-638> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Tabla plana\generar_ft_burgos.kjb]  Using run configuration [Pentaho local]
+2024-05-23 11:11:51.243 INFO  <Thread-638> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Tabla plana\generar_ft_burgos.kjb  C:/Users/super/Desktop/3ºCurso 2023-2024/2ºCuatri/Practicas SMD/Pentaho/practicas/Tabla plana/create_ft_burgos.ktr]  Iniciado despacho de la transformaci�n [create_ft_burgos]
+2024-05-23 11:11:51.323 INFO  <create_ft_burgos - Ejecutar script SQL> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Tabla plana\generar_ft_burgos.kjb  C:/Users/super/Desktop/3ºCurso 2023-2024/2ºCuatri/Practicas SMD/Pentaho/practicas/Tabla plana/create_ft_burgos.ktr]  Terminado la lectura de la consulta, cerrando conexi�n.
+2024-05-23 11:11:51.323 INFO  <create_ft_burgos - Ejecutar script SQL> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Tabla plana\generar_ft_burgos.kjb  C:/Users/super/Desktop/3ºCurso 2023-2024/2ºCuatri/Practicas SMD/Pentaho/practicas/Tabla plana/create_ft_burgos.ktr]  Procesamiento finalizado (I=0, O=0, R=0, W=1, U=0, E=0)
+2024-05-23 11:11:51.326 INFO  <Thread-638> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Tabla plana\generar_ft_burgos.kjb]  Starting entry [tabla_plana]
+2024-05-23 11:11:51.360 INFO  <Thread-638> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Tabla plana\generar_ft_burgos.kjb]  Using run configuration [Pentaho local]
+2024-05-23 11:11:51.361 INFO  <Thread-638> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Tabla plana\generar_ft_burgos.kjb  C:/Users/super/Desktop/3ºCurso 2023-2024/2ºCuatri/Practicas SMD/Pentaho/practicas/Tabla plana/tabla_plana.ktr]  Iniciado despacho de la transformaci�n [tabla_plana]
+2024-05-23 11:11:51.400 INFO  <init of Table output.0 (Thread-660)> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Tabla plana\generar_ft_burgos.kjb  C:/Users/super/Desktop/3ºCurso 2023-2024/2ºCuatri/Practicas SMD/Pentaho/practicas/Tabla plana/tabla_plana.ktr]  Connected to database [burgos-miguel] (commit=1000)
+2024-05-23 11:11:51.402 INFO  <tabla_plana - Burgos> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Tabla plana\generar_ft_burgos.kjb  C:/Users/super/Desktop/3ºCurso 2023-2024/2ºCuatri/Practicas SMD/Pentaho/practicas/Tabla plana/tabla_plana.ktr]  Header row skipped in file 'C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\2862.csv'
+2024-05-23 11:11:51.402 INFO  <tabla_plana - cod-habitantes> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Tabla plana\generar_ft_burgos.kjb  C:/Users/super/Desktop/3ºCurso 2023-2024/2ºCuatri/Practicas SMD/Pentaho/practicas/Tabla plana/tabla_plana.ktr]  Header row skipped in file 'C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\datos-comunes\cod-habitantes.csv'
+2024-05-23 11:11:51.402 INFO  <tabla_plana - municipios> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Tabla plana\generar_ft_burgos.kjb  C:/Users/super/Desktop/3ºCurso 2023-2024/2ºCuatri/Practicas SMD/Pentaho/practicas/Tabla plana/tabla_plana.ktr]  Header row skipped in file 'C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\datos-comunes\municipios.csv'
+2024-05-23 11:11:51.402 INFO  <tabla_plana - cod-habitantes> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Tabla plana\generar_ft_burgos.kjb  C:/Users/super/Desktop/3ºCurso 2023-2024/2ºCuatri/Practicas SMD/Pentaho/practicas/Tabla plana/tabla_plana.ktr]  Procesamiento finalizado (I=10, O=0, R=0, W=9, U=0, E=0)
+2024-05-23 11:11:51.417 INFO  <tabla_plana - municipios> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Tabla plana\generar_ft_burgos.kjb  C:/Users/super/Desktop/3ºCurso 2023-2024/2ºCuatri/Practicas SMD/Pentaho/practicas/Tabla plana/tabla_plana.ktr]  Procesamiento finalizado (I=8132, O=0, R=0, W=8131, U=0, E=0)
+2024-05-23 11:11:51.422 INFO  <tabla_plana - cod_municipio> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Tabla plana\generar_ft_burgos.kjb  C:/Users/super/Desktop/3ºCurso 2023-2024/2ºCuatri/Practicas SMD/Pentaho/practicas/Tabla plana/tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=8131, W=8131, U=0, E=0)
+2024-05-23 11:11:51.431 INFO  <tabla_plana - Sort rows 4> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Tabla plana\generar_ft_burgos.kjb  C:/Users/super/Desktop/3ºCurso 2023-2024/2ºCuatri/Practicas SMD/Pentaho/practicas/Tabla plana/tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=8131, W=8131, U=0, E=0)
+2024-05-23 11:11:51.435 INFO  <tabla_plana - Burgos> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Tabla plana\generar_ft_burgos.kjb  C:/Users/super/Desktop/3ºCurso 2023-2024/2ºCuatri/Practicas SMD/Pentaho/practicas/Tabla plana/tabla_plana.ktr]  Procesamiento finalizado (I=31249, O=0, R=0, W=31248, U=0, E=0)
+2024-05-23 11:11:51.450 INFO  <tabla_plana - Seleccionar no-agregados> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Tabla plana\generar_ft_burgos.kjb  C:/Users/super/Desktop/3ºCurso 2023-2024/2ºCuatri/Practicas SMD/Pentaho/practicas/Tabla plana/tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=31248, W=20832, U=0, E=0)
+2024-05-23 11:11:51.466 INFO  <tabla_plana - Eliminar separador miles> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Tabla plana\generar_ft_burgos.kjb  C:/Users/super/Desktop/3ºCurso 2023-2024/2ºCuatri/Practicas SMD/Pentaho/practicas/Tabla plana/tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=20832, W=20832, U=0, E=0)
+2024-05-23 11:11:51.472 INFO  <tabla_plana - Seleccionar no-NULL> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Tabla plana\generar_ft_burgos.kjb  C:/Users/super/Desktop/3ºCurso 2023-2024/2ºCuatri/Practicas SMD/Pentaho/practicas/Tabla plana/tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=20832, W=20088, U=0, E=0)
+2024-05-23 11:11:51.501 INFO  <tabla_plana - Sort rows> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Tabla plana\generar_ft_burgos.kjb  C:/Users/super/Desktop/3ºCurso 2023-2024/2ºCuatri/Practicas SMD/Pentaho/practicas/Tabla plana/tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=20088, W=20088, U=0, E=0)
+2024-05-23 11:11:51.515 INFO  <tabla_plana - Row denormaliser> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Tabla plana\generar_ft_burgos.kjb  C:/Users/super/Desktop/3ºCurso 2023-2024/2ºCuatri/Practicas SMD/Pentaho/practicas/Tabla plana/tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=20088, W=10044, U=0, E=0)
+2024-05-23 11:11:51.519 INFO  <tabla_plana - Calcular habitantes> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Tabla plana\generar_ft_burgos.kjb  C:/Users/super/Desktop/3ºCurso 2023-2024/2ºCuatri/Practicas SMD/Pentaho/practicas/Tabla plana/tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=10044, W=10044, U=0, E=0)
+2024-05-23 11:11:51.525 INFO  <tabla_plana - cod_habitantes> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Tabla plana\generar_ft_burgos.kjb  C:/Users/super/Desktop/3ºCurso 2023-2024/2ºCuatri/Practicas SMD/Pentaho/practicas/Tabla plana/tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=10044, W=10044, U=0, E=0)
+2024-05-23 11:11:51.543 INFO  <tabla_plana - cod+municipio> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Tabla plana\generar_ft_burgos.kjb  C:/Users/super/Desktop/3ºCurso 2023-2024/2ºCuatri/Practicas SMD/Pentaho/practicas/Tabla plana/tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=10044, W=10044, U=0, E=0)
+2024-05-23 11:11:51.582 INFO  <tabla_plana - Sort rows 2> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Tabla plana\generar_ft_burgos.kjb  C:/Users/super/Desktop/3ºCurso 2023-2024/2ºCuatri/Practicas SMD/Pentaho/practicas/Tabla plana/tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=10044, W=10044, U=0, E=0)
+2024-05-23 11:11:51.896 INFO  <tabla_plana - Merge-join> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Tabla plana\generar_ft_burgos.kjb  C:/Users/super/Desktop/3ºCurso 2023-2024/2ºCuatri/Practicas SMD/Pentaho/practicas/Tabla plana/tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=10053, W=10044, U=0, E=0)
+2024-05-23 11:11:51.911 INFO  <tabla_plana - Sort rows 3 > [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Tabla plana\generar_ft_burgos.kjb  C:/Users/super/Desktop/3ºCurso 2023-2024/2ºCuatri/Practicas SMD/Pentaho/practicas/Tabla plana/tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=10044, W=372, U=0, E=0)
+2024-05-23 11:11:52.217 INFO  <tabla_plana - Merge-join 2> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Tabla plana\generar_ft_burgos.kjb  C:/Users/super/Desktop/3ºCurso 2023-2024/2ºCuatri/Practicas SMD/Pentaho/practicas/Tabla plana/tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=8503, W=371, U=0, E=0)
+2024-05-23 11:11:52.219 INFO  <tabla_plana - nivel_habitantes> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Tabla plana\generar_ft_burgos.kjb  C:/Users/super/Desktop/3ºCurso 2023-2024/2ºCuatri/Practicas SMD/Pentaho/practicas/Tabla plana/tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=371, W=371, U=0, E=0)
+2024-05-23 11:11:52.224 INFO  <tabla_plana - Number range> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Tabla plana\generar_ft_burgos.kjb  C:/Users/super/Desktop/3ºCurso 2023-2024/2ºCuatri/Practicas SMD/Pentaho/practicas/Tabla plana/tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=371, W=371, U=0, E=0)
+2024-05-23 11:11:52.241 INFO  <tabla_plana - Select values> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Tabla plana\generar_ft_burgos.kjb  C:/Users/super/Desktop/3ºCurso 2023-2024/2ºCuatri/Practicas SMD/Pentaho/practicas/Tabla plana/tabla_plana.ktr]  Procesamiento finalizado (I=0, O=0, R=371, W=371, U=0, E=0)
+2024-05-23 11:11:52.265 INFO  <tabla_plana - Table output> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Tabla plana\generar_ft_burgos.kjb  C:/Users/super/Desktop/3ºCurso 2023-2024/2ºCuatri/Practicas SMD/Pentaho/practicas/Tabla plana/tabla_plana.ktr]  Procesamiento finalizado (I=0, O=371, R=371, W=371, U=0, E=0)
+2024-05-23 11:11:52.266 INFO  <Thread-638> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Tabla plana\generar_ft_burgos.kjb]  Starting entry [crear_tabla_donde]
+2024-05-23 11:11:52.276 INFO  <Thread-638> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Tabla plana\generar_ft_burgos.kjb]  Using run configuration [Pentaho local]
+2024-05-23 11:11:52.276 INFO  <Thread-638> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Tabla plana\generar_ft_burgos.kjb  C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Dimension Donde\create_ft_dim_donde.ktr]  Iniciado despacho de la transformaci�n [create_ft_donde]
+2024-05-23 11:11:52.333 INFO  <create_ft_donde - Ejecutar script SQL> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Tabla plana\generar_ft_burgos.kjb  C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Dimension Donde\create_ft_dim_donde.ktr]  Terminado la lectura de la consulta, cerrando conexi�n.
+2024-05-23 11:11:52.333 INFO  <create_ft_donde - Ejecutar script SQL> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Tabla plana\generar_ft_burgos.kjb  C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Dimension Donde\create_ft_dim_donde.ktr]  Procesamiento finalizado (I=0, O=0, R=0, W=1, U=0, E=0)
+2024-05-23 11:11:52.335 INFO  <Thread-638> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Tabla plana\generar_ft_burgos.kjb]  Starting entry [Generar_dimension_donde]
+2024-05-23 11:11:52.343 INFO  <Thread-638> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Tabla plana\generar_ft_burgos.kjb]  Using run configuration [Pentaho local]
+2024-05-23 11:11:52.344 INFO  <Thread-638> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Tabla plana\generar_ft_burgos.kjb  C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Dimension Donde\generar_dim_donde.ktr]  Iniciado despacho de la transformaci�n [generar_dim_donde]
+2024-05-23 11:11:52.389 INFO  <init of Salida Tabla.0 (Thread-686)> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Tabla plana\generar_ft_burgos.kjb  C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Dimension Donde\generar_dim_donde.ktr]  Connected to database [burgos-miguel] (commit=1000)
+2024-05-23 11:11:52.402 INFO  <generar_dim_donde - Entrada Tabla> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Tabla plana\generar_ft_burgos.kjb  C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Dimension Donde\generar_dim_donde.ktr]  Finished reading query, closing connection
+2024-05-23 11:11:52.403 INFO  <generar_dim_donde - Entrada Tabla> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Tabla plana\generar_ft_burgos.kjb  C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Dimension Donde\generar_dim_donde.ktr]  Procesamiento finalizado (I=371, O=0, R=0, W=371, U=0, E=0)
+2024-05-23 11:11:52.420 INFO  <generar_dim_donde - Salida Tabla> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Tabla plana\generar_ft_burgos.kjb  C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Dimension Donde\generar_dim_donde.ktr]  Procesamiento finalizado (I=0, O=371, R=371, W=371, U=0, E=0)
+2024-05-23 11:11:52.421 INFO  <Thread-638> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Tabla plana\generar_ft_burgos.kjb]  Starting entry [Crear_tabla_cuando]
+2024-05-23 11:11:52.432 INFO  <Thread-638> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Tabla plana\generar_ft_burgos.kjb]  Using run configuration [Pentaho local]
+2024-05-23 11:11:52.433 INFO  <Thread-638> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Tabla plana\generar_ft_burgos.kjb  C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Dimension Cuando\create_ft_cuando.ktr]  Iniciado despacho de la transformaci�n [create_ft_cuando]
+2024-05-23 11:11:52.494 INFO  <create_ft_cuando - Ejecutar script SQL> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Tabla plana\generar_ft_burgos.kjb  C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Dimension Cuando\create_ft_cuando.ktr]  Terminado la lectura de la consulta, cerrando conexi�n.
+2024-05-23 11:11:52.494 INFO  <create_ft_cuando - Ejecutar script SQL> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Tabla plana\generar_ft_burgos.kjb  C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Dimension Cuando\create_ft_cuando.ktr]  Procesamiento finalizado (I=0, O=0, R=0, W=1, U=0, E=0)
+2024-05-23 11:11:52.496 INFO  <Thread-638> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Tabla plana\generar_ft_burgos.kjb]  Starting entry [Generar_dimension_Cuando]
+2024-05-23 11:11:52.510 INFO  <Thread-638> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Tabla plana\generar_ft_burgos.kjb]  Using run configuration [Pentaho local]
+2024-05-23 11:11:52.511 INFO  <Thread-638> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Tabla plana\generar_ft_burgos.kjb  C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Dimension Cuando\generar_dim_cuando.ktr]  Iniciado despacho de la transformaci�n [generar_dim_cuando]
+2024-05-23 11:11:52.552 INFO  <init of Salida Tabla.0 (Thread-697)> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Tabla plana\generar_ft_burgos.kjb  C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Dimension Cuando\generar_dim_cuando.ktr]  Connected to database [burgos-miguel] (commit=1000)
+2024-05-23 11:11:52.561 INFO  <generar_dim_cuando - Entrada Tabla> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Tabla plana\generar_ft_burgos.kjb  C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Dimension Cuando\generar_dim_cuando.ktr]  Finished reading query, closing connection
+2024-05-23 11:11:52.561 INFO  <generar_dim_cuando - Entrada Tabla> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Tabla plana\generar_ft_burgos.kjb  C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Dimension Cuando\generar_dim_cuando.ktr]  Procesamiento finalizado (I=25, O=0, R=0, W=25, U=0, E=0)
+2024-05-23 11:11:52.564 INFO  <generar_dim_cuando - Strings cut> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Tabla plana\generar_ft_burgos.kjb  C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Dimension Cuando\generar_dim_cuando.ktr]  Procesamiento finalizado (I=0, O=0, R=25, W=25, U=0, E=0)
+2024-05-23 11:11:52.568 INFO  <generar_dim_cuando - Selecciona/Renombra valores> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Tabla plana\generar_ft_burgos.kjb  C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Dimension Cuando\generar_dim_cuando.ktr]  Procesamiento finalizado (I=0, O=0, R=25, W=25, U=0, E=0)
+2024-05-23 11:11:52.574 INFO  <generar_dim_cuando - Añadir constantes> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Tabla plana\generar_ft_burgos.kjb  C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Dimension Cuando\generar_dim_cuando.ktr]  Procesamiento finalizado (I=0, O=0, R=25, W=25, U=0, E=0)
+2024-05-23 11:11:52.578 INFO  <generar_dim_cuando - Calculadora> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Tabla plana\generar_ft_burgos.kjb  C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Dimension Cuando\generar_dim_cuando.ktr]  Procesamiento finalizado (I=0, O=0, R=25, W=25, U=0, E=0)
+2024-05-23 11:11:52.584 INFO  <generar_dim_cuando - Selecciona/Renombra valores 2> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Tabla plana\generar_ft_burgos.kjb  C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Dimension Cuando\generar_dim_cuando.ktr]  Procesamiento finalizado (I=0, O=0, R=25, W=25, U=0, E=0)
+2024-05-23 11:11:52.591 INFO  <generar_dim_cuando - Salida Tabla> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Tabla plana\generar_ft_burgos.kjb  C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Dimension Cuando\generar_dim_cuando.ktr]  Procesamiento finalizado (I=0, O=25, R=25, W=25, U=0, E=0)
+2024-05-23 11:11:52.592 INFO  <Thread-638> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Tabla plana\generar_ft_burgos.kjb]  Starting entry [Crear_tabla_hechos]
+2024-05-23 11:11:52.600 INFO  <Thread-638> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Tabla plana\generar_ft_burgos.kjb]  Using run configuration [Pentaho local]
+2024-05-23 11:11:52.600 INFO  <Thread-638> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Tabla plana\generar_ft_burgos.kjb  C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\crear_ft_hechos.ktr]  Iniciado despacho de la transformaci�n [crear_ft_hechos]
+2024-05-23 11:11:52.656 INFO  <crear_ft_hechos - Ejecutar script SQL> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Tabla plana\generar_ft_burgos.kjb  C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\crear_ft_hechos.ktr]  Terminado la lectura de la consulta, cerrando conexi�n.
+2024-05-23 11:11:52.657 INFO  <crear_ft_hechos - Ejecutar script SQL> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Tabla plana\generar_ft_burgos.kjb  C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\crear_ft_hechos.ktr]  Procesamiento finalizado (I=0, O=0, R=0, W=1, U=0, E=0)
+2024-05-23 11:11:52.660 INFO  <Thread-638> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Tabla plana\generar_ft_burgos.kjb]  Starting entry [Generar_dimension_Hechos]
+2024-05-23 11:11:52.669 INFO  <Thread-638> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Tabla plana\generar_ft_burgos.kjb]  Using run configuration [Pentaho local]
+2024-05-23 11:11:52.669 INFO  <Thread-638> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Tabla plana\generar_ft_burgos.kjb  C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  Iniciado despacho de la transformaci�n [generar_dimension_hechos]
+2024-05-23 11:11:52.720 INFO  <init of Salida Tabla.0 (Thread-710)> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Tabla plana\generar_ft_burgos.kjb  C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  Connected to database [burgos-miguel] (commit=1000)
+2024-05-23 11:11:52.733 INFO  <generar_dimension_hechos - Entrada Tabla Plana> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Tabla plana\generar_ft_burgos.kjb  C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  Finished reading query, closing connection
+2024-05-23 11:11:52.733 INFO  <generar_dimension_hechos - Entrada Tabla Plana> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Tabla plana\generar_ft_burgos.kjb  C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  Procesamiento finalizado (I=371, O=0, R=0, W=371, U=0, E=0)
+2024-05-23 11:11:52.780 INFO  <generar_dimension_hechos - lookup-cuando> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Tabla plana\generar_ft_burgos.kjb  C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  Procesamiento finalizado (I=371, O=0, R=371, W=371, U=0, E=0)
+2024-05-23 11:11:52.803 INFO  <generar_dimension_hechos - lookup-donde> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Tabla plana\generar_ft_burgos.kjb  C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  Procesamiento finalizado (I=371, O=0, R=371, W=371, U=0, E=0)
+2024-05-23 11:11:52.807 INFO  <generar_dimension_hechos - Selecciona/Renombra valores> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Tabla plana\generar_ft_burgos.kjb  C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  Procesamiento finalizado (I=0, O=0, R=371, W=371, U=0, E=0)
+2024-05-23 11:11:52.826 INFO  <generar_dimension_hechos - Salida Tabla> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Tabla plana\generar_ft_burgos.kjb  C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\generar_dimension_hechos.ktr]  Procesamiento finalizado (I=0, O=371, R=371, W=371, U=0, E=0)
+2024-05-23 11:11:52.828 INFO  <Thread-638> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Tabla plana\generar_ft_burgos.kjb]  Finished job entry [Generar_dimension_Hechos] (result=[true])
+2024-05-23 11:11:52.828 INFO  <Thread-638> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Tabla plana\generar_ft_burgos.kjb]  Finished job entry [Crear_tabla_hechos] (result=[true])
+2024-05-23 11:11:52.828 INFO  <Thread-638> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Tabla plana\generar_ft_burgos.kjb]  Finished job entry [Generar_dimension_Cuando] (result=[true])
+2024-05-23 11:11:52.828 INFO  <Thread-638> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Tabla plana\generar_ft_burgos.kjb]  Finished job entry [Crear_tabla_cuando] (result=[true])
+2024-05-23 11:11:52.828 INFO  <Thread-638> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Tabla plana\generar_ft_burgos.kjb]  Finished job entry [Generar_dimension_donde] (result=[true])
+2024-05-23 11:11:52.828 INFO  <Thread-638> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Tabla plana\generar_ft_burgos.kjb]  Finished job entry [crear_tabla_donde] (result=[true])
+2024-05-23 11:11:52.828 INFO  <Thread-638> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Tabla plana\generar_ft_burgos.kjb]  Finished job entry [tabla_plana] (result=[true])
+2024-05-23 11:11:52.829 INFO  <Thread-638> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Tabla plana\generar_ft_burgos.kjb]  Finished job entry [create ft_burgos] (result=[true])
+2024-05-23 11:11:52.829 WARN  <Thread-638> [C:\Users\super\Desktop\3ºCurso 2023-2024\2ºCuatri\Practicas SMD\Pentaho\practicas\Tabla plana\generar_ft_burgos.kjb]  Job execution finished
